@@ -1,5 +1,6 @@
 **Series**
-Flexible binary operators
+
+* Flexible binary operators
 
 **DataFrame**
 
