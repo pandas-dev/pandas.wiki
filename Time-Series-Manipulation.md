@@ -7,6 +7,9 @@ This page shall list
 * required functionality
 * link to already developed code as input
 
+Maybe that needed functionality already exists with pandas.
+In this case, useful examples are needed.
+
 # Workflows
 Please list your workflows below in order to enable fellow developers to consider your use case.
 
