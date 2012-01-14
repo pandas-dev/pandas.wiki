@@ -20,7 +20,10 @@ The following functions from the scikit shall be ported to pandas:
 * [Loading a TimeSeries from a text file](http://pytseries.sourceforge.net/core.timeseries.io.html#loading-a-timeseries-from-a-text-file) for conveniently read a timeseries from a ASCII file.
 * [convert_to_annual](http://pytseries.sourceforge.net/generated/scikits.timeseries.extras.convert_to_annual.html#scikits-timeseries-extras-convert-to-annual). E.g. for easily taking annual averages considering leap days.
 * Easy [save time series to HDF](http://pytseries.sourceforge.net/lib.database.html#pytables-hdf5)
+* [Plotting with automatic tick and label formatting](http://pytseries.sourceforge.net/lib.plotting.html)
+* [Reporting ](http://pytseries.sourceforge.net/lib.report.html) that considers lag, offset, nodata, date formatting, leap year, aggregated years.
 
-1. [convert_to_annual](http://pytseries.sourceforge.net/generated/scikits.timeseries.extras.convert_to_annual.html#scikits-timeseries-extras-convert-to-annual).
-1. dasdas
+# Additional functionality
 
+Following functionality could be added for convenient timeseries manipulation:
+* support for aggregated series: e.g. long-term averages of hourly data
