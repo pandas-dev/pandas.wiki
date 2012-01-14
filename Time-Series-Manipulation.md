@@ -26,4 +26,5 @@ The following functions from the scikit shall be ported to pandas:
 # Additional functionality
 
 Following functionality could be added for convenient timeseries manipulation:
+
 * support for aggregated series: e.g. long-term averages of hourly data
