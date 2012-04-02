@@ -1,4 +1,4 @@
-# Purpose
+# scikits.timeseries integration
 
 It has been [agreed upon on the Mailing List](http://old.nabble.com/Status-of-TimeSeries-SciKit-to32139728.html), that functionality of the [TimeSeries Scikit](http://pytseries.sourceforge.net/) into Pandas.
 This page shall list
