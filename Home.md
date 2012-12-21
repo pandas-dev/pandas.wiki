@@ -1,3 +1,1 @@
-Welcome to the pandas wiki!
-
-[[Documentation TODO]]
+The documentation can be found on the pandas [homepage](http://pandas.pydata.org/).
