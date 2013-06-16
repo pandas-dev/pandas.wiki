@@ -11,7 +11,7 @@ Again, looking at the [docs on builtin exceptions](http://docs.python.org/2/libr
 
 ### Using Pandas-provided Exception
 
-Currently, there is only `PandasError`.
+There are a number of exceptions sprinkled throughout...maybe we'll get to documenting all of them.
 
 #### Using PandasError
 
