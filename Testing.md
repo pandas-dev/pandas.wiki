@@ -4,7 +4,7 @@ Important: make sure to document failure conditions (and use the `assertRaisesRe
 
 Generally, it's not acceptable to just check that something raises `Exception`, because that tends to mask a lot of errors. For example, if a function's signature changes between releases, you could be catching the wrong kind of error altogether.
 
-Another element that is helpful is to use `assertRaisesRegexp` from `pandas.util.testing`, which allows you to specify a regular expression to match against.  The call signature is nearly the same as `assertRaises`, but it adds an extra positional argument E.g.
+Another element that is helpful is to use `assertRaisesRegexp` (coming very soon) from `pandas.util.testing`, which allows you to specify a regular expression to match against.  The call signature is nearly the same as `assertRaises`, but it adds an extra positional argument E.g.
 ```python
 assertRaisesRegexp(TypeError, 'literal', int, 'XYZ')
 # or another common possibility (originally was PandasError, now changed.)
