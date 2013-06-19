@@ -5,3 +5,4 @@ Useful [Cookbook] (http://pandas.pydata.org/pandas-docs/dev/cookbook.html) recip
 Developers
   * [Contributing] (https://github.com/pydata/pandas/wiki/Contributing)
   * [Tips & Tricks] (https://github.com/pydata/pandas/wiki/Tips-&-Tricks)
+  * [Testing] (https://github.com/pydata/pandas/wiki/Testing)
