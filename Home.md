@@ -6,3 +6,4 @@ Developers
   * [Contributing] (https://github.com/pydata/pandas/wiki/Contributing)
   * [Tips & Tricks] (https://github.com/pydata/pandas/wiki/Tips-&-Tricks)
   * [Testing] (https://github.com/pydata/pandas/wiki/Testing)
+  * [Documentation] (https://github.com/pydata/pandas/wiki/Documenting-new-features-and-bug-fixes)
