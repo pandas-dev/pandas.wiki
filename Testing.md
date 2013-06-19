@@ -5,6 +5,9 @@ import unittest
 import pandas.util.testing as tm
 ```
 
+#### Additional imports
+When creating a subclass of `unittest.TestCase` there are useful instance methods such as `self.assertEqual(a, b)` that allow you to test the equality of two objects. These are not available *as functions* in the Python standard library. However, these methods are available as functions in the `nose.tools` module. To use `self.assertEqual(a, b)` in a function you would put `from nose.tools import assert_equal` and then call it wherever you need it.
+
 Important: make sure to document failure conditions (and use the `assertRaisesRegexp` where necessary to make it clearer *which* exception you want to get).
 
 ### Testing using a File
