@@ -1,4 +1,20 @@
+### Typical Imports
+```python
+import nose
+import unittest
+import pandas.util.testing as tm
+```
+
 Important: make sure to document failure conditions (and use the `assertRaisesRegexp` where necessary to make it clearer *which* exception you want to get).
+
+### Testing using a File
+
+This context manager allows safe read/write access to a temporary file, with a generated filename (or your filename if provided). The file will be automatically deleted when the context block is exited.
+
+```python
+with tm.ensure_clean('my_file_path') as path:
+    # do something with the path
+```
 
 ### Testing for Exceptions
 
