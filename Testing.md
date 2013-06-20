@@ -3,7 +3,7 @@
 import nose
 import unittest
 import pandas.util.testing as tm
-from pandas.util.testing import makeCustomDataFrame as mkdf
+from pandas.util.testing import makeCustomDataframe as mkdf
 ```
 
 ### Making your tests behave well
