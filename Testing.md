@@ -139,3 +139,10 @@ Finally, if you pass it a warning class, it will check that the *specific* class
         ...
     AssertionError: Did not see expected warning of class 'UserWarning'.
 ```
+
+### Hook up travis-ci
+
+We use travis for testings the entire library across various python versions. If you [hook up your fork](http://about.travis-ci.org/docs/user/getting-started/) to run travis, then it is displayed prominently whether your pull request passes or fails the testing suite. This is incredibly helpful.
+
+If it shows that it passes, great! We can consider merging.  
+If there's a failure, this let's you and us know there is something wrong, and needs some attention before it can be considered for merging.
