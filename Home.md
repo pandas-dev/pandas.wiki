@@ -1,6 +1,6 @@
-Main Pandas user [documetation](http://pandas.pydata.org/).
+Main Pandas user [documentation](http://pandas.pydata.org/).
 
-Useful [Cookbook] (http://pandas.pydata.org/pandas-docs/dev/cookbook.html) recipes
+Useful [Cookbook] (http://pandas.pydata.org/pandas-docs/dev/cookbook.html) recipes.
 
 Developers
   * [Contributing] (https://github.com/pydata/pandas/wiki/Contributing)
