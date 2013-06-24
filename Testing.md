@@ -1,3 +1,5 @@
+First off - thank you for writing test cases - they're really important in developing pandas!
+
 ### Typical Imports
 ```python
 import nose
@@ -15,7 +17,7 @@ from pandas.util.testing import makeCustomDataframe as mkdf
 3. using smaller test cases where it makes sense (for example, if you're testing a `numexpr` evaluation, you can generally just set `expr._MIN_ELEMENTS = 0` and go ahead, rather than needing to test on a frame of at least 10K elements).
 4. making sure to skip tests (or even test files) if a required import is not available.
 
-In addition, stylistically, the preference is to group multiple related tests under one test function and *not* to use the generator functionality of nose in order to keep the actual # of tests small. (@jreback / @cpcloud, does this reflect your opinion accurately?)
+In addition, stylistically, the preference is to group multiple related tests under one test function and *not* to use the generator functionality of nose in order to keep the actual # of tests small.
 
 E.g.:
 
@@ -55,7 +57,7 @@ assertRaisesRegexp(TypeError, 'constructor', DataFrame, 1)
 
 ### Handling tests requiring network connectivity
 
-In general, network tests are finicky. All tests that involve networking *must* be marked as "network", either by using the `network` decorator or the `with_connectivity_check` decorator from `pandas.util.testing`.Unless you *absolutely* need to test that a function/method correctly handles connectivity errors, you should use the `network` decorator, which will catch all `IOError`s (which includes `URLError`). If you believe that your test case will only fail if you simply aren't connected to the internet, you can use the `with_connectivity_test` to check:
+**Please run your tests without an internet connection before submitting a PR!** (it's really important that your tests *not* fail when you have no internet connection (i.e., they should skip with out a network connection). In general, network tests are finicky. All tests that involve networking *must* be marked as "network", either by using the `network` decorator or the `with_connectivity_check` decorator from `pandas.util.testing`.Unless you *absolutely* need to test that a function/method correctly handles connectivity errors, you should use the `network` decorator, which will catch all `IOError`s (which includes `URLError`). If you believe that your test case will only fail if you simply aren't connected to the internet, you can use the `with_connectivity_test` to check:
 
 ```python
 >>> @with_connectivity_check
