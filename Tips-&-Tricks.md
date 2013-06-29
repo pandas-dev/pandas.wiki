@@ -40,3 +40,20 @@ git fetch upstream
 git rebase --interactive upstream/master
 ```
 This tip allows you to rebase relative to `upstream/master` which allows you to do squash commits from the point at which your fork diverged from pandas upstream
+
+## Nose
+### Exclude a particular test (e.g., a test that's failing you don't care about)
+```sh
+nosetests -Isome_test_name
+```
+### Fail fast (on first failure - useful with git bisect)
+```sh
+nosetests -x
+```
+### Run with ids (and just re-run tests that failed)
+```sh
+# stores ids
+nosetests --with-ids
+# runs only tests that previously failed 
+nosetests --failed
+```
