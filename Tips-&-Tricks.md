@@ -57,3 +57,18 @@ nosetests --with-ids
 # runs only tests that previously failed 
 nosetests --failed
 ```
+
+## Misc
+### Reading from a url
+```python
+from pandas.io.common import urlopen
+with urlopen('http://www.google.com') as url:
+    raw_text = url.read()
+```
+
+### Reading a file named `file.txt` that's inside of a zip file named `file.zip`
+```python
+from pandas.io.common import ZipFile
+with ZipFile('file.zip') as zf:
+    raw_text = zf.read('file.txt')
+```
