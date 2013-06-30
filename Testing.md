@@ -142,6 +142,21 @@ Finally, if you pass it a warning class, it will check that the *specific* class
     AssertionError: Did not see expected warning of class 'UserWarning'.
 ```
 
+### Reading from either a URL or zip file
+#### Reading from a url
+```python
+from pandas.io.common import urlopen
+with urlopen('http://www.google.com') as url:
+    raw_text = url.read()
+```
+
+#### Reading a file named `file.txt` that's inside of a zip file named `file.zip`
+```python
+from pandas.io.common import ZipFile
+with ZipFile('file.zip') as zf:
+    raw_text = zf.read('file.txt')
+```
+
 ### Hook up travis-ci
 
 We use travis for testings the entire library across various python versions. If you [hook up your fork](http://about.travis-ci.org/docs/user/getting-started/) to run travis, then it is displayed prominently whether your pull request passes or fails the testing suite. This is incredibly helpful.
