@@ -1,3 +1,7 @@
+#### Reporting an Issue
+Often times you may find a bug, come across some quirk of `pandas` that you think can be improved or think of a feature that would be very helpful. In these cases it is *extremely helpful* if you post a [minimal reproducible example](http://sscce.org/) to demonstrate the issue/bug/feature request. If you do this, then the issue will get resolved much faster than if you post your code but not the data being used in the code. You absolutely **do not** have to post your original data, but please post some data that demonstrates the same issue that anyone who wants to can use to reproduce the issue.
+
+#### Submitting a Pull Request (commonly referred to as a PR around these parts)
 One common hurdle that first-time contributors and/or people without much `git` experience do is they merge upstream commits into their own branch (myself [@cpcloud] included). This can lead to confusion on the part of the contributor and it makes the history cluttered. The best way to avoid this is to constantly keep up with `upstream` changes. This may sound like a pain, but 1) it will get your contribution merged faster by pandas core developers and 2) it's really not that bad once you get used to it. `git` makes most things very explicit and thus forces you make sure you know exactly what you are doing.
 
 The best way to go about doing this is to do something like the following (assuming you've checked out the pandas repository):
