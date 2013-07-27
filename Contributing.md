@@ -31,4 +31,6 @@ This will replay your commits on top of the latest pandas git master or do nothi
 
 Occasionally this will lead to merge conflicts. You must resolve these before submitting a PR. Most of the time a merge conflict can be resolved by simply looking at the `git diff` of the two files that are in conflict and keeping the changes that you want. Keep this in mind when you get the itch to do a PEP8 hurricane across many different files in the repository.
 
+Make sure you remove merge conflict markers!
+
 You are now ready to submit your PR!
