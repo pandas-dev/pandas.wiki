@@ -1,4 +1,3 @@
-
 ## Cross-compatible code
 Not all functions are available between versions. It's important to write code that will be compatible from Python 2.6 through the most recent version of Python 3.
 
@@ -30,10 +29,10 @@ Import it from `compat`, note that `cStringIO` can be more limited in functional
 * `callable` - not available in Python 3.0 - Python 3.2
 * `long` - doesn't exist in Python 3 (it's just int), import from `pandas.compat`
 
-### Date parsing with `parse_date` (and `dateutil` <= 1.5)
+#### Date parsing with `parse_date` (and `dateutil` <= 1.5)
 Need to import `parse_date` from `compat` to handle versions of dateutil that don't play nice with unicode.
 
-## Imports (aim for absolute)
+### Imports (aim for absolute)
 In Python 3, everything is an absolute import, so doing something like: `import string` will import the string module rather than `string.py` in the same directory.  As much as possible, you should try to write out absolute imports that show the whole import chain from toplevel pandas.  In test code, it might be easier to just reference local variables with relative imports (that start with `.`) for clarity, but in other code better to be explicit.
 
 ```python
