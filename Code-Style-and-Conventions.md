@@ -28,6 +28,7 @@ Import it from `compat`, note that `cStringIO` can be more limited in functional
 #### Other pairings
 * `callable` - not available in Python 3.0 - Python 3.2
 * `long` - doesn't exist in Python 3 (it's just int), import from `pandas.compat`
+* `__builtin__` (2) vs. `builtins` (3) - changed name for builtins. import `builtins` from `pandas.compat`
 
 #### Date parsing with `parse_date` (and `dateutil` <= 1.5)
 Need to import `parse_date` from `compat` to handle versions of dateutil that don't play nice with unicode.
@@ -39,7 +40,7 @@ In Python 3, everything is an absolute import, so doing something like: `import 
 # cross compatible and preferred
 import pandas.core.common as com
 
-# FAILS in Python 3
+# may FAIL in Python 3
 import common
 
 # okay in test code
