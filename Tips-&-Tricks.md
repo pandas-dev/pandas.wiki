@@ -41,6 +41,22 @@ git rebase --interactive upstream/master
 ```
 This tip allows you to rebase relative to `upstream/master` which allows you to do squash commits from the point at which your fork diverged from pandas upstream
 
+## Making your `git` life easier when hacking on `pandas`
+### list your global `git` config values
+```sh
+git config --list --global
+```
+
+### don't clobber file permissions
+```sh
+git config --global core.filemode false
+```
+
+### keep the line endings the same as the input file, i.e., don't convert them to *your* platform
+```sh
+git config --global core.autocrlf input
+```
+
 ## Nose
 ### Exclude a particular test (e.g., a test that's failing you don't care about)
 ```sh
