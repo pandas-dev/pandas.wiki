@@ -16,6 +16,7 @@ try:
 except ImportError:
     raise nose.SkipTest("message why this test is being skipped")
 ```
+**Note**: We *implore* you to write a message in the `raise nose.SkipTest` statement/expression so that when testing we can see why things were skipped without having to go back and look at the code. See below for a way to print out skipped tests after running `nosetests`.
 
 ## Nose
 ### Exclude a particular test (e.g., a test that's failing you don't care about)
@@ -32,6 +33,12 @@ nosetests -x
 nosetests --with-ids
 # runs only tests that previously failed 
 nosetests --failed
+```
+
+### Print out skipped tests and their messages
+```sh
+nosetests -w pandas --with-xunit --xunit-file=/tmp/nosetests.xml
+ci/print_skipped.py /tmp/nosetests.xml
 ```
 
 ## Misc
