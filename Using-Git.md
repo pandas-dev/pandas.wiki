@@ -1,4 +1,3 @@
-## Git
 ### add the pandas remote repository to your fork and name it upstream
 ```sh
 git remote add upstream git://github.com/pydata/pandas
