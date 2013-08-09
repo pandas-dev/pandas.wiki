@@ -14,7 +14,7 @@ import nose
 try:
     import a_module
 except ImportError:
-    raise nose.SkipTest
+    raise nose.SkipTest("message why this test is being skipped")
 ```
 
 ## Nose
