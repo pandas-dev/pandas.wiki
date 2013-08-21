@@ -62,23 +62,39 @@ from the `pandas` directory.
 
 **Q:** What are the criteria for acceptance of a PR?
 
-**A:** 
+**A:** First and foremost, your fix _**must not break any existing functionality**_, one indicator of this is that your Travis build passes. Second, just give it some time. Everyone is busy and @wesm has not (yet?) amassed a `pandas` development army.
 
-**Q:** Do I need to file an issue first?
+**Q:** Do I need to open an issue first?
 
-**A:**
+**A:** Not necessarily. If you want to submit a documentation change, e.g., a typo fix, then opening an issue is not necessary.
 
 ## Coding Style 
 
 **Q:** What level of commenting is accepted?
 
-**A:** The common sense level. Don't overdo it on the comments, and make sure you 
+**A:** The common sense level. Don't overdo it on the comments, and make sure if you *do* comment that your comments explain *what* your code is doing, not *how* it is doing it (that's what code is for).
+
+Obligatory example:
+
+BAD:
+
+```python
+# increment i
+i += 1
+```
+
+GOOD:
+
+```python
+# add a person to the person count
+i += 1
+```
 
 ## Debugging
 
 **Q:** How can I debug without adding loads of `print` statements/calls everywhere?
 
-**A:** You can use the Python standard library's `pdb` and set a breakpoint put `import pdb; pdb.set_trace()` at the line where you want to stop. [`ipdb`](https://github.com/gotcha/ipdb) is `pdb` with tab-completion and a few other bells and whistles, making debugging less painful. There's also [`ipdbplugin`](https://github.com/flavioamieiro/nose-ipdb) which allows you to drop into `ipdb` from [`nose`](https://github.com/nose-devs/nose) when a test fails via
+**A:** You can use the Python standard library's `pdb` and set a breakpoint. Put `import pdb; pdb.set_trace()` at the line where you want to stop. [`ipdb`](https://github.com/gotcha/ipdb) is `pdb` with tab-completion and a few other bells and whistles, making debugging less painful. There's also [`ipdbplugin`](https://github.com/flavioamieiro/nose-ipdb) which allows you to drop into `ipdb` from [`nose`](https://github.com/nose-devs/nose) when a test fails via
 
 ```sh
 nosetests --ipdb # or --ipdb-failures
@@ -98,7 +114,7 @@ nosetests --ipdb # or --ipdb-failures
 
 **Q:** Why don't test functions have a docstring?
 
-**A:** If your tests are self-contained and not sprawling ecosystems of spaghetti then having a docstring is redundant. Also, the test name is usually (and should be!) very descriptive. Remember there's no character limit for variable names. We're not using FORTRAN.
+**A:** If your tests are self-contained and aren't [sprawling ecosystems of spaghetti](http://cdn.memegenerator.net/instances/250x250/26336623.jpg) then having a docstring is redundant. Also, the test name is usually (and should be!) very descriptive. Remember there's no character limit for variable names. We're not using FORTRAN.
 
 **Q:** `DataFrame`s and other `pandas` objects often many properties/methods. What is the level of detail that I should consider when I'm writing my test(s)?
 
@@ -110,7 +126,7 @@ nosetests --ipdb # or --ipdb-failures
 
 ## Complexity
 
-* Some core modules (e.g. io/parsers.py) seem to have grown into very high complexity. It is very time consuming to find out what is done where just for fixing a small bug.
+* Some modules (e.g. io/parsers.py) seem to have grown into very high complexity. It is very time consuming to find out what is done where just for fixing a small bug.
  * a splitting into several modules would be good
  * more in-code comments telling why something is done and under which condition and for what expected result.
 
