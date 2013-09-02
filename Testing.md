@@ -47,12 +47,13 @@ with tm.ensure_clean('my_file_path') as path:
 
 Generally, it's not acceptable to just check that something raises `Exception`, because that tends to mask a lot of errors. For example, if a function's signature changes between releases, you could be catching the wrong kind of error altogether. Going forward, the goal is to have no test cases that pass if `Exception` or a subclass is raised (we're not quite there yet).
 
-Another element that is helpful is to use `assertRaisesRegexp` (coming very soon) from `pandas.util.testing`, which allows you to specify a regular expression to match against.  The call signature is nearly the same as `assertRaises`, but it adds an extra positional argument E.g.
+Another element that is helpful is to use `assertRaisesRegexp` from `pandas.util.testing`. It lets you be very explicit with what you expect (and prevents hiding errors like changing signatures, etc.)
 
 ```python
-assertRaisesRegexp(TypeError, 'literal', int, 'XYZ')
-# or another common possibility (originally was PandasError, now changed.)
-assertRaisesRegexp(TypeError, 'constructor', DataFrame, 1)
+with tm.assertRaises(ValueError):
+   raise ValueError("an error")
+with tm.assertRaisesRegexp(TypeError, 'invalid literal'):
+   int('abc')
 ```
 
 ### Handling tests requiring network connectivity
