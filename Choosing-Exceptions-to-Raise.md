@@ -11,18 +11,6 @@ Again, looking at the [docs on builtin exceptions](http://docs.python.org/2/libr
 
 ### Using Pandas-provided Exception
 
-There are a number of exceptions sprinkled throughout...maybe we'll get to documenting all of them.
-
-#### Using PandasError
-
-Try to limit `PandasError` usage to cases where it
-really is something specific to Pandas (like this error from `pandas/core/format.py`):
-
-```python
-    # validate mi options
-    if self.has_mi_columns:
-        if cols is not None:
-            raise PandasError("cannot specify cols with a multi_index on the columns")
-```
+Unless you see a very specific need (like using Exceptions to signal or an error that just doesn't fit in any other way), you should use builtin exceptions.
 
 
