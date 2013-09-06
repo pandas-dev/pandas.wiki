@@ -44,7 +44,7 @@ This can sometimes leave ugly messages like `Merged foo from bar` (but not alway
 
 `git rebase`
 ------------
-`git rebase` allows you to change the history of a repository. Changning the history is not necessarily a good thing (some people hate it) if you've pushed to a remote that a bunch of people depend on. For pandas pull requests, it's usually okay to rebase since very few people (if any) are going to base code off of your PR. Trolling the pandas repo, you'll see much talk about "I'll squash spam after I zip up the foo bar that does baz". This is just letting the core devs know that you're going to get rid of commits that are very small and/or have commit messages that are meaningful.
+`git rebase` allows you to change the history of a repository. Changning the history is not necessarily a good thing (some people hate it) if you've pushed to a remote that a bunch of people depend on. For pandas pull requests, it's usually okay to rebase since very few people (if any) are going to base code off of your PR. Trolling the pandas repo, you'll see much talk about "I'll squash spam after I zip up the foo bar that does baz". This is just letting the core devs know that you're going to get rid of commits that are very small and/or have commit messages that are not meaningful.
 
 Another thing you probably want to do on occasion is and right before you declare that your PR is run the commands
 
