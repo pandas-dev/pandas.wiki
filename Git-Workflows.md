@@ -12,8 +12,8 @@ My pandas workflow usually goes something like this:
 7. Throughout the dev process I'm constantly doing `git fetch && git rebase upstream/master`, although recently I've toned that down a bit and I've started to just do it when I need to.
 8. I also use `git log` all the time. Since the standard `git log` is a bit too verbose I use [scm_breeze](https://github.com/ndbroadbent/scm_breeze) and it has a gorgeous standard `git log` (as long as you've set `git config --global color.ui auto`!)
 
-A short aside on the `git merge` vs `git rebase` "controversy":
-
+`git merge` and `git rebase`
+----------------------------
 `git merge <a-branch-name>` will take the union of the commits of the branch that you're currently on and the branch named `a-branch-name`. `git merge` is nice when you want to create a branch off of another branch and then you want to go back to your original branch and bring the changes from the branch you've just made changes in. 
 
 For example,
