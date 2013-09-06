@@ -53,7 +53,7 @@ git fetch upstream
 git rebase upstream/master
 ```
 
-**If a core developer ask you to rebase on top of master, this is what we mean.**
+**If a core developer asks you to rebase on top of master, this is what we mean.**
 
 Those commands will speed up the merging of your PR by making *you* deal with merge conflicts. Your changes are going to be most familiar to you and thus will be resolved faster than if someone who doesn't why you did what you did tries to resolve the conflicts. Note that if you made changes to `pandas/doc/source/release.rst` and changes have occurred upstream then you'll almost always get a merge conflict from that. Those are pretty much unavoidable, so don't be scared when you get one. Just remove the conflict markers keeping your addition to `release.rst` *along with the lines that created the conflict*.
 
