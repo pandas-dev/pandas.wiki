@@ -1,6 +1,3 @@
-Choosing Exceptions to Raise
-============================
-
 This is an opinionated (start) to a guide to using Exceptions in Pandas. 
 
 **Overall:** use [builtin exceptions](http://docs.python.org/2/library/exceptions.html) wherever possible and *avoid* using `raise Exception`!
