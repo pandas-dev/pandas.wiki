@@ -8,7 +8,7 @@ This is an opinionated (start) to a guide to using Exceptions in Pandas.
 * `TypeError` - wrong number of arguments, mutually exclusive arguments - sidenote: *don't* raise `TypeError` if you're doing arithmetic.  It's much better to return NotImplemented, which will cause Python to try the `_r*` methods.  If both return `NotImplemented`, you'll get `TypeError: unsupported operand type(s) for <op>: '<type1>' and '<type2>'`
 * Grey error for `ValueError` and `TypeError` - incompatible dtypes, wrong option (i.e., if something can have three values, `'a', 'b', and 'c'` and you pass `'d'` should that be `TypeError` or `ValueError`.  If it's really that there are only a few options, probably better to go for `TypeError`
 * `KeyError` - anything that has to do with mapping lookups
-* `IndexError` - lookup that tries to go out of range of sequence (e.g., `[][5]`)
+* `IndexError` - lookup that tries to go out of range of sequence (e.g., `[1, 2][5]`)
 * `IOError` - broad error class that covers most failures of IO (duh...but it's important to differentiate, can be helpful for telling whether to clean something up, etc.)
 
 ### AssertionErrors and assert
@@ -29,6 +29,10 @@ if <condition>:
     raise AssertionError(<msg>)
 ```
 instead of `assert <condition>, <msg>`. My assumption is that this is because, in those places, we believe that those should only be internal errors, but we're not sure if the external API can trigger them. Since `assert` statements are stripped out when you run `python -O`, a decision was made to change them all to `AssertionError`s. Hopefully as we expand the test suite, we can decide to go back to assert statements which more clearly indicate which things are part of the internal contract and which are actually things that don't get checked anywhere else (and therefore should be a different kind of error).
+
+### A note on testing
+
+If you add something that can raise an Exception of any kind, make sure you've added a test case for it. (the exception to this are AssertionErrors, which shouldn't be reachable with the public API.  If you test for `TypeError`, be sure to use `pandas.util.testing.assertRaisesRegexp` to check that you're getting the `TypeError` you expect (it's very easy for TypeError tests to actually catch wrong number of required arguments, incorrect keyword arguments, or other changes to signature).
 
 
 ### Using Pandas-provided Exceptions
