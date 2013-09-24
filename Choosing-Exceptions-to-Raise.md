@@ -6,7 +6,7 @@ This is an opinionated (start) to a guide to using Exceptions in Pandas.
 
 * `ValueError` - passed a value of the right type, but it's not compatible (e.g., incompatibly-shaped objects).
 * `TypeError` - wrong number of arguments, mutually exclusive arguments - sidenote: *don't* raise `TypeError` if you're doing arithmetic.  It's much better to return NotImplemented, which will cause Python to try the `_r*` methods.  If both return `NotImplemented`, you'll get `TypeError: unsupported operand type(s) for <op>: '<type1>' and '<type2>'`
-* Grey error for `ValueError` and `TypeError` - incompatible dtypes, wrong option (i.e., if something can have three values, `'a', 'b', and 'c'` and you pass `'d'` should that be `TypeError` or `ValueError`.  If it's really that there are only a few options, probably better to go for `TypeError`
+* Grey area for `ValueError` and `TypeError` - incompatible dtypes, wrong option (i.e., if something can have three values, `'a', 'b', and 'c'` and you pass `'d'` should that be `TypeError` or `ValueError`.  If it's really that there are only a few options, probably better to go for `TypeError`
 * `KeyError` - anything that has to do with mapping lookups
 * `IndexError` - lookup that tries to go out of range of sequence (e.g., `[1, 2][5]`)
 * `IOError` - broad error class that covers most failures of IO (duh...but it's important to differentiate, can be helpful for telling whether to clean something up, etc.)
