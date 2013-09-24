@@ -10,7 +10,7 @@ The sphinx syntax for that is:
 Awesome documentation for awesome new feature!
 ```
 
-This will put the text *New in version 0.13.* wherever you put the Sphinx directive.
+This will put the text *New in version 0.13.0* wherever you put the Sphinx directive.
 
 ### Whatsnew
 
