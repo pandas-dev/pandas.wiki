@@ -1,4 +1,4 @@
-The following was found by http://nbviewer.ipython.org/urls/gist.github.com/JanSchulz/6874142/raw/f6d2a5472a0b1369bd112701913da83ab6827f21/pandas_api.ipynb (and changing all context to pandas in api.rst)
+The following was found by http://nbviewer.ipython.org/urls/gist.github.com/JanSchulz/6874142/raw/fadef84066d89b3ceb7532e762ed06d87904f3c4/pandas_api.ipynb (and changing all context to pandas in api.rst)
 
 * pandas.DataFrame.all:
 * pandas.DataFrame.as_blocks:
