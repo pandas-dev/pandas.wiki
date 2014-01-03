@@ -24,7 +24,7 @@ and bump the version if required (Following established practice, which may chan
 
 ### After a release
 - Immediately after a final release a cooldown period (min. two weeks) is in effect, giving 
-the users who didn't respond to the RC call-to-test to report show-stopper bugs.
+the users who didn't respond to the RC call-to-test time to report show-stopper bugs.
 - If during the cooldown period major regressions are reported, prepare for a 0.x.1 release.
 This ensures that a stable version is available to users during the next release cycle.
 send a mail to pandas-dev to update all contributors.
