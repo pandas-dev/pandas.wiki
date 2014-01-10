@@ -8,11 +8,14 @@ to a new milestone.
 - Make sure the builds are green across all platforms we monitor: linux, windows, 
 sparc (debian), and freebsd. Although the latter platforms have a small user base,
 they're invaluable in flagging incorrect assumptions made in code.
+- Make sure a fresh (clear caches) build of the docs succeds.
+- Review Experimental features from previous releases and see what's
+ready to mark as stable. Update docstring/docs as necessary and document in
+release notes. Make sure Experimental features are documented as such 
+in the release notes/docs.
 - Prior to a final release an RC should have been released and announced, followed
 by a suitable period (min. two weeks) for bug reports to come in. Once the bug rate
 drops off, release the next RC or ship the final.
-- Once the first RC is released, a feature-freeze is in effect until the final is released,
-bug fixes and harmless cleanups only.
 
 ### When releasing:
 - In `setup.py` update the version strings as needed and set ISRELEASED.
@@ -23,6 +26,8 @@ and bump the version if required (Following established practice, which may chan
 - Follow up to make sure binaries are made available, and an ANN is sent to the mailing list.
 
 ### After a release
+- Once the first RC is released, a feature-freeze is in effect until the final is released,
+bug fixes and harmless cleanups only.
 - Immediately after a final release a cooldown period (min. two weeks) is in effect, giving 
 the users who didn't respond to the RC call-to-test time to report show-stopper bugs.
 - If during the cooldown period major regressions are reported, prepare for a 0.x.1 release.
