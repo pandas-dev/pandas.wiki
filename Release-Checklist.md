@@ -18,6 +18,8 @@ by a suitable period (min. two weeks) for bug reports to come in. Once the bug r
 drops off, release the next RC or ship the final.
 
 ### When releasing:
+- run `python setup.py sdist`, uninstall cython and make a test install of the tarball to ensure
+cython is not required for installation from tarball/pypi.
 - In `setup.py` update the version strings as needed and set ISRELEASED.
 - tag the commit using an annotated tag. follow established pattern for tags.
 Rememeber to push the tag along with the commit. Make sure you don't push unintended tags.
@@ -33,7 +35,7 @@ the users who didn't respond to the RC call-to-test time to report show-stopper 
 - If during the cooldown period major regressions are reported, prepare for a 0.x.1 release.
 This ensures that a stable version is available to users during the next release cycle.
 send a mail to pandas-dev to update all contributors.
-- Once the cool down period is over, start merging PRs pending for the new cycle.
+- Once the cool down period is over, start merging PRs peding for the new cycle.
 
 
 
