@@ -36,6 +36,6 @@ the users who didn't respond to the RC call-to-test time to report show-stopper 
 This ensures that a stable version is available to users during the next release cycle.
 send a mail to pandas-dev to update all contributors.
 - Once the cool down period is over, start merging PRs peding for the new cycle.
-
+- Rotate the stable/dev docs on website, update pdf.
 
 
