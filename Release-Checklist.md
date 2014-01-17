@@ -26,7 +26,7 @@ cython is not required for installation from tarball/pypi (now also part of trav
 - tag the commit using an annotated tag. follow established pattern for tags.
 Rememeber to push the tag along with the commit. Make sure you don't push unintended tags.
 - Follow the release commit immediately with a commit that sets ISRELEASED=False,
-and bump the version if required (Following established practice, which may change).
+and sets up a new empty doc/v0.x.y.z for the next expected version.
 - Upload windows binaries and pdf documentation to GH releases under the tag.
 - Update the website, rotate docs, etc'
 - Send an ANN to the mailing list.
