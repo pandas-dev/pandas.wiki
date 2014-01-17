@@ -1,6 +1,8 @@
 ### Before a new release
 - Send a headsup to pandas-dev at least a few days beforehand to give all insterested
-parties time to raise issues.
+parties time to raise issues. Similarly, open a pre-release issue and solicit 
+concerns/issues from commiters and friends of the project about tagging the release
+within a few days.
 - Make sure whatsnew and release.rst are synchronized and cover
 the changes made during the release cycle.
 - clear the bug queue, move everything which will not be part of the release
@@ -19,13 +21,16 @@ drops off, release the next RC or ship the final.
 
 ### When releasing:
 - run `python setup.py sdist`, uninstall cython and make a test install of the tarball to ensure
-cython is not required for installation from tarball/pypi.
+cython is not required for installation from tarball/pypi (now also part of travis scripts, but check).
 - In `setup.py` update the version strings as needed and set ISRELEASED.
 - tag the commit using an annotated tag. follow established pattern for tags.
 Rememeber to push the tag along with the commit. Make sure you don't push unintended tags.
 - Follow the release commit immediately with a commit that sets ISRELEASED=False,
 and bump the version if required (Following established practice, which may change).
-- Follow up to make sure binaries are made available, and an ANN is sent to the mailing list.
+- Upload windows binaries and pdf documentation to GH releases under the tag.
+- Update the website, rotate docs, etc'
+- Send an ANN to the mailing list.
+- Send an async request to pandas-dev to get the binaries/tarball up on pypi. Follow up.
 
 ### After a release
 - Once the first RC is released, a feature-freeze is in effect until the final is released,
@@ -35,7 +40,7 @@ the users who didn't respond to the RC call-to-test time to report show-stopper 
 - If during the cooldown period major regressions are reported, prepare for a 0.x.1 release.
 This ensures that a stable version is available to users during the next release cycle.
 send a mail to pandas-dev to update all contributors.
-- Once the cool down period is over, start merging PRs peding for the new cycle.
-- Rotate the stable/dev docs on website, update pdf.
+- Once the cool down period is over, start merging PRs pending for the new cycle.
+
 
 
