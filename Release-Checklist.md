@@ -41,6 +41,8 @@ the users who didn't respond to the RC call-to-test time to report show-stopper 
 This ensures that a stable version is available to users during the next release cycle.
 send a mail to pandas-dev to update all contributors.
 - Once the cool down period is over, start merging PRs pending for the new cycle.
-
+- Review shipped versions of big dependencies (numpy, scipy, etc) for the big distros,
+adjust env versions of travis to make sure we have coverage for the common env users
+run pandas in.
 
 
