@@ -27,9 +27,12 @@ cython is not required for installation from tarball/pypi (now also part of trav
 Rememeber to push the tag along with the commit. Make sure you don't push unintended tags.
 - Follow the release commit immediately with a commit that sets ISRELEASED=False,
 and sets up a new empty doc/v0.x.y.z for the next expected version.
-- Upload windows binaries and pdf documentation to GH releases under the tag.
-- Update the website, rotate docs, etc'
-- Send an ANN to the mailing list.
+- Upload windows binaries to GH releases under the tag.
+- Update the website, rotate docs, etc'.
+- Make sure pdf and zipped HTML of the docs for the released version are available 
+through the links on the docs website (header of doc index page). And that the version string
+on the docs is correct. (remember only `setup.py develop` updates `pandas/version.py`)
+- Send an ANN to the mailing list. include links to both release notes and whatsnew.
 - Send an async request to pandas-dev to get the binaries/tarball up on pypi. Follow up.
 
 ### After a release
