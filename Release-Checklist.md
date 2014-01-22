@@ -28,7 +28,7 @@ Rememeber to push the tag along with the commit. Make sure you don't push uninte
 - Follow the release commit immediately with a commit that sets ISRELEASED=False,
 and sets up a new empty doc/v0.x.y.z for the next expected version.
 - Upload windows binaries to GH releases under the tag.
-- Update the website, rotate docs, etc'.
+- Update the website and front page (https://github.com/pydata/pandas-website), rotate docs, etc'.
 - Make sure pdf and zipped HTML of the docs for the released version are available 
 through the links on the docs website (header of doc index page). And that the version string
 on the docs is correct. (remember only `setup.py develop` updates `pandas/version.py`)
