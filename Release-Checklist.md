@@ -18,6 +18,8 @@ in the release notes/docs.
 - Prior to a final release an RC should have been released and announced, followed
 by a suitable period (min. two weeks) for bug reports to come in. Once the bug rate
 drops off, release the next RC or ship the final.
+- Commit a PEP8 storm. At release is the most reasonable time to do it and
+some ocassional anti-entropy helps.
 
 ### When releasing:
 - run `python setup.py sdist`, uninstall cython and make a test install of the tarball to ensure
