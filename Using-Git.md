@@ -1,3 +1,7 @@
+For a well-done graphical introduction to Git, check this out:
+
+http://pcottle.github.io/learnGitBranching/
+
 ### add the pandas remote repository to your fork and name it upstream
 ```sh
 git remote add upstream git://github.com/pydata/pandas
