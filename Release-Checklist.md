@@ -28,7 +28,7 @@ master and give feedback early.
 - run `python setup.py sdist`, uninstall cython and make a test install of the tarball to ensure
 cython is not required for installation from tarball/pypi (now also part of travis scripts, but check).
 - In `setup.py` update the version strings as needed and set ISRELEASED.
-- In release notes/whatsnew, update release date.
+- In release notes/whatsnew, update release date and run a spell check.
 - tag the commit using an annotated tag. follow established pattern for tags.
 Rememeber to push the tag along with the commit. Make sure you don't push unintended tags.
 - Follow the release commit immediately with a commit that sets ISRELEASED=False,
