@@ -164,3 +164,10 @@ We use travis for testings the entire library across various python versions. If
 
 If it shows that it passes, great! We can consider merging.  
 If there's a failure, this let's you and us know there is something wrong, and needs some attention before it can be considered for merging.
+
+Sometimes Travis will say a change failed for reasons unrelated to your pull request. For example there could be a build error or network error. To get Travis to retest your pull request, do the following:
+
+```
+git commit --amend -C HEAD
+git push origin <yourbranch> -f
+```
