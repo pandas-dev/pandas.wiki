@@ -10,7 +10,8 @@ to a new milestone.
 - Make sure the builds are green across all platforms we monitor: linux, windows, 
 sparc (debian), and freebsd. Although the latter platforms have a small user base,
 they're invaluable in flagging incorrect assumptions made in code.
-- Make sure a fresh (clear caches) build of the docs succeds.
+- Make sure a fresh (clear caches) build of the docs succeeds.
+- Do a vbench comparison against previous releases to catch perf regressions.
 - Review Experimental features from previous releases and see what's
 ready to mark as stable. Update docstring/docs as necessary and document in
 release notes. Make sure Experimental features are documented as such 
