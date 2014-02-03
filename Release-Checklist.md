@@ -48,6 +48,7 @@ run pandas in.
 - Specify expected date for next release.
 - Include links to pypi, binaries, docs, whatsnew and full release notes.
 - Include a summary count of commits included in the release by contributor.
+  `git log v0.13.0.. --format='%an#%s' |  grep -v Merge | grep -Po '^.+?(?=#)' |sort | uniq -c | sort -nr`
 
 ### Release engineering 
 - Before a major release, we do an RC. 
