@@ -1,58 +1,65 @@
 ### Before a new release
-- Send a headsup to pandas-dev at least a few days beforehand to give all insterested
-parties time to raise issues. Similarly, open a pre-release issue and solicit 
-concerns/issues from commiters and friends of the project about tagging the release
-within a few days.
-- Make sure whatsnew and release.rst are synchronized and cover
-the changes made during the release cycle.
 - clear the bug queue, move everything which will not be part of the release
 to a new milestone.
 - Make sure the builds are green across all platforms we monitor: linux, windows, 
-sparc (debian), and freebsd. Although the latter platforms have a small user base,
-they're invaluable in flagging incorrect assumptions made in code.
-- Make sure a fresh (clear caches) build of the docs succeeds.
+sparc (debian), and freebsd. 
 - Do a vbench comparison against previous releases to catch perf regressions.
 - Review Experimental features from previous releases and see what's
 ready to mark as stable. Update docstring/docs as necessary and document in
 release notes. Make sure Experimental features are documented as such 
 in the release notes/docs.
-- Prior to a final release an RC should have been released and announced, followed
-by a suitable period (min. two weeks) for bug reports to come in. Once the bug rate
-drops off, release the next RC or ship the final.
-- Commit a PEP8 storm. At release is the most reasonable time to do it and
-some ocassional anti-entropy helps.
-- If there are vetted new feature PRs queued for the next major release, add an "Upcoming Features"
-section to the ANN and "what's new", including GH PR number to encourage users to test 
-master and give feedback early.
-
-### When releasing:
+- Clean up release.rst and whatsnew.rst, make sure no all needed commits are documented.
+run a spellcheck. 
+- Run a full doc build and make sure everything is clean: 
+  `./make.py clean; ./make.py; ./make.py zip_html;  ./make.py forced_latex`
+  Check the output, check whatsnew and release.rst for formatting errors.
 - run `python setup.py sdist`, uninstall cython and make a test install of the tarball to ensure
 cython is not required for installation from tarball/pypi (now also part of travis scripts, but check).
-- In `setup.py` update the version strings as needed and set ISRELEASED.
-- In release notes/whatsnew, update release date and run a spell check.
-- tag the commit using an annotated tag. follow established pattern for tags.
-Rememeber to push the tag along with the commit. Make sure you don't push unintended tags.
-- Follow the release commit immediately with a commit that sets ISRELEASED=False,
-and sets up a new empty doc/v0.x.y.z for the next expected version.
-- Upload windows binaries to GH releases under the tag.
-- Update the website and front page (https://github.com/pydata/pandas-website), rotate docs, etc'.
-- Make sure pdf and zipped HTML are available through the website links.
-  - Check that the version string are correct. (only running setup.py updates `pandas/version.py`)
+- Open a pre-release issue and mention related parties. Send a headsup to pandas-dev.
+  This should be at least a few days to a week before the release.
+
+### When releasing:
+- Call a hold on master in the pre-release issue before you start.
+- In `setup.py` update the version strings as needed and set `ISRELEASED=True`.
+- In release notes/whatsnew, update release date.
+- Make the RLS commit.
+- Tag the commit using an annotated tag. `git tag -a v0.y.z -m "Version 0.y.z`
+- In `setup.py` update the version strings as needed and set `ISRELEASED=Fals`,
+setup up a new empty doc/v0.x.y.z for the next expected version. and make a new
+commit to start the new cycle.
+- Double check everything. Once you push the commit there's no changing history.
+- Push the commits. remember to push the tag as well. Double check on github and make
+sure the tag shows up.- Review shipped versions of big dependencies (numpy, scipy, etc) for the big distros,
+adjust env versions of travis to make sure we have coverage for the common env users
+run pandas in.
+
+
+- Build the release commit. Build the docs.
+- Rotate docs on website server, archive the new version and update dev/stable docs.
+- Update the website and front page (index.html and getpanas.html) (https://github.com/pydata/pandas-website ??)
+- Make sure the pdf and zipped HTML links on the documentation front page are available.
+  - Check that the version string are correct. (only ru- Review shipped versions of big dependencies (numpy, scipy, etc) for the big distros,
+adjust env versions of travis to make sure we have coverage for the common env users
+run pandas in.
+
+nning setup.py updates `pandas/version.py`)
   - check that the pdf bookmarks are correct (latex requires multiple passes).
 - Send an ANN to the mailing list. include links to both release notes and whatsnew.
 - Send an async request to pandas-dev to get the binaries/tarball up on pypi. Follow up.
 
-### After a release
-- Once the first RC is released, a feature-freeze is in effect until the final is released,
-bug fixes and harmless cleanups only.
-- Immediately after a final release a cooldown period (min. two weeks) is in effect, giving 
-the users who didn't respond to the RC call-to-test time to report show-stopper bugs.
-- If during the cooldown period major regressions are reported, prepare for a 0.x.1 release.
-This ensures that a stable version is available to users during the next release cycle.
-send a mail to pandas-dev to update all contributors.
-- Once the cool down period is over, start merging PRs pending for the new cycle.
+# The announcement
+- Include highlights, important changes and and preview upcoming features in the next release.
+- Specify expected date for next release.
+- Include links to pypi, binaries, docs, whatsnew and full release notes.
+- Include a summary count of commits included in the release by contributor.
+
+### Release engineering 
+- Before a major release, we do an RC. 
+- after the RC there is a feature freeze in effect.
+- When a major version is release, a cooldown period is in effect. No breaking changes
+allowed until a bugfix release is out or the team decides to skip doing it. (Wait minimum two-three
+ weeks after major release to gather critical bug reports).
 - Review shipped versions of big dependencies (numpy, scipy, etc) for the big distros,
 adjust env versions of travis to make sure we have coverage for the common env users
 run pandas in.
-
 
