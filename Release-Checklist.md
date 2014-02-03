@@ -11,7 +11,7 @@ in the release notes/docs.
 - Clean up release.rst and whatsnew.rst, make sure no all needed commits are documented.
 run a spellcheck. 
 - Run a full doc build and make sure everything is clean: 
-  `./make.py clean; ./make.py; ./make.py zip_html;  ./make.py forced_latex`
+  `./make.py clean; ./make.py; ./make.py zip_html;  ./make.py latex_forced`
   Check the output, check whatsnew and release.rst for formatting errors.
 - run `python setup.py sdist`, uninstall cython and make a test install of the tarball to ensure
 cython is not required for installation from tarball/pypi (now also part of travis scripts, but check).
