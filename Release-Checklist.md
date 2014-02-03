@@ -38,11 +38,7 @@ run pandas in.
 - Rotate docs on website server, archive the new version and update dev/stable docs.
 - Update the website and front page (index.html and getpanas.html) (https://github.com/pydata/pandas-website ??)
 - Make sure the pdf and zipped HTML links on the documentation front page are available.
-  - Check that the version string are correct. (only ru- Review shipped versions of big dependencies (numpy, scipy, etc) for the big distros,
-adjust env versions of travis to make sure we have coverage for the common env users
-run pandas in.
-
-nning setup.py updates `pandas/version.py`)
+  - Check that the version string are correct. 
   - check that the pdf bookmarks are correct (latex requires multiple passes).
 - Send an ANN to the mailing list. include links to both release notes and whatsnew.
 - Send an async request to pandas-dev to get the binaries/tarball up on pypi. Follow up.
