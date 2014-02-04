@@ -57,7 +57,17 @@ git rebase upstream/master
 
 **If a core developer asks you to rebase on top of master, this is what we mean.**
 
-Those commands will speed up the merging of your PR by making *you* deal with merge conflicts. Your changes are going to be most familiar to you and thus will be resolved faster than if someone who doesn't know why you did what you did tries to resolve the conflicts. Note that if you made changes to `pandas/doc/source/release.rst` and changes have occurred upstream then you'll almost always get a merge conflict from that. Those are pretty much unavoidable, so don't be scared when you get one. Just remove the conflict markers keeping your addition to `release.rst` *along with the lines that created the conflict*.
+Squashing and reordering commits is done with interactive rebases:
+
+```sh
+git rebase -i upstream/master
+```
+
+A editor will pop up which lists all commits line by line. You can reorder them (just move the lines up&down), edit individual commits (prefix the commit with `edit` instead of `pick`), remove commits (simple delete the line) or squash them together (combine that commit with the commit in the line above -> Use `squash` to edit the commit message for the resulting commit or `fixup` to only use the commit message of the above commit). 
+
+For example, if you found a small error in an earlier commit, you can do the small fix, commit with a simple commit message (`git commit -m "fixup for xyz"`) and then use `git rebase -i upstream/master` to a) move the fixup commit line directly after the commit which had the error and then b) prefix that fixup commit line with `fixup` (or `f`) instead of `pick` to squash that commit into the previous one.
+
+Rebasing will speed up the merging of your PR by making *you* deal with merge conflicts. Your changes are going to be most familiar to you and thus will be resolved faster than if someone who doesn't know why you did what you did tries to resolve the conflicts. Note that if you made changes to `pandas/doc/source/release.rst` and changes have occurred upstream then you'll almost always get a merge conflict from that. Those are pretty much unavoidable, so don't be scared when you get one. Just remove the conflict markers keeping your addition to `release.rst` *along with the lines that created the conflict*.
 
 The people around pandas have been very patient and helpful with my (lack of) knowledge about `git` especially @y-p. If you're confused about something, even after reading the wiki and searching around for an answer, don't hesitate to ask. We won't bite :smile:
 
