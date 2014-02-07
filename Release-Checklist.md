@@ -32,11 +32,9 @@ commit to start the new cycle.
 sure the tag shows up.- Review shipped versions of big dependencies (numpy, scipy, etc) for the big distros,
 adjust env versions of travis to make sure we have coverage for the common env users
 run pandas in.
-
-
-- Build the release commit. Build the docs.
-- Rotate docs on website server, archive the new version and update dev/stable docs.
-- Update the website and front page (index.html and getpanas.html) (https://github.com/pydata/pandas-website ??)
+- Build the release commit and build the docs.
+- Upload new docs to website server, archive a copy of the new version in the appropriate dir.
+- Update pandas-website with blurbs and links, push to GH, upload to website server.
 - Make sure the pdf and zipped HTML links on the documentation front page are available.
   - Check that the version string are correct. 
   - check that the pdf bookmarks are correct (latex requires multiple passes).
