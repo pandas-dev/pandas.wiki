@@ -39,7 +39,8 @@ run pandas in.
   - Check that the version string are correct. 
   - check that the pdf bookmarks are correct (latex requires multiple passes).
 - Send an ANN to the mailing list. include links to both release notes and whatsnew.
-- Send an async request to pandas-dev to get the binaries/tarball up on pypi. Follow up.
+- Create and upload to PyPi: python setup.py sdist --formats=zip,gztar upload
+- Download from gohkle site the windows binaries and upload to PyPi
 
 # The announcement
 - Include highlights, important changes and and preview upcoming features in the next release.
