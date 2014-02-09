@@ -47,7 +47,7 @@ run pandas in.
 - Include links to pypi, binaries, docs, whatsnew and full release notes.
 - Include a summary count of commits included in the release by contributor.
   `git log v0.13.0.. --format='%an#%s' |  grep -v Merge | grep -Po '^.+?(?=#)' |sort | uniq -c | sort -nr`
-
+- send announcements to pydata@googlegroups.com, and numpy-discussion@scipy.org
 ### Release engineering 
 - Before a major release, we do an RC. 
 - after the RC there is a feature freeze in effect.
@@ -57,4 +57,3 @@ allowed until a bugfix release is out or the team decides to skip doing it. (Wai
 - Review shipped versions of big dependencies (numpy, scipy, etc) for the big distros,
 adjust env versions of travis to make sure we have coverage for the common env users
 run pandas in.
-
