@@ -45,7 +45,7 @@ run pandas in.
 # The announcement
 - Include highlights, important changes and and preview upcoming features in the next release.
 - Specify expected date for next release.
-- Include links to pypi, binaries, docs, whatsnew and full release notes.
+- Include links to pypi, binaries, docs, whatsnew and full release notes. Sample here: https://groups.google.com/forum/#!topic/pydata/bp8bioTbDWM
 - Include a summary count of commits included in the release by contributor.
   `git log v0.13.0.. --format='%an#%s' |  grep -v Merge | grep -Po '^.+?(?=#)' |sort | uniq -c | sort -nr`
 - send announcements to pydata@googlegroups.com, and numpy-discussion@scipy.org
