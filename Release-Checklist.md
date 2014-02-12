@@ -39,8 +39,8 @@ run pandas in.
   - Check that the version string are correct. 
   - check that the pdf bookmarks are correct (latex requires multiple passes).
 - Send an ANN to the mailing list. include links to both release notes and whatsnew.
-- Create and upload to PyPi: python setup.py sdist --formats=zip,gztar upload
-- Download from gohkle site the windows binaries and upload to PyPi
+- Create and upload to PyPi: ``python setup.py sdist --formats=zip,gztar upload``. It may be necessary to first register, ``python setup.py register``, which creates the ``.pypirc`` permissions file.
+- Download from http://www.lfd.uci.edu/~gohlke/pythonlibs/#pandas the windows binaries and upload to PyPi
 
 # The announcement
 - Include highlights, important changes and and preview upcoming features in the next release.
