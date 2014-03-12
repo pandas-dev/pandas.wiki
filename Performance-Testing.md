@@ -19,7 +19,7 @@ New Dependencies
 Also note that you need to have sqlite3 working with python.
 
 Writing a good vbench
-~~~~~~~~~~~~~~~~~~~~~
+---------------------
 
 A set of related benchmarks go together in a module (a `.py` file).
 See `vb_suite/indexing.py` for an example.
@@ -62,8 +62,8 @@ except NameError:
     date_range = DateRange
 ```
 
-Pre-PR
--------
+Pre-Pull Request
+----------------
 
 Most contributors don't need to worry about writing a vbench or running the full suite against the project's entire history.
 If you are ever asked to run a vbench, change your directory to `pandas/vb_suite` and run
