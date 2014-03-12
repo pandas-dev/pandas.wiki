@@ -14,7 +14,7 @@ New Dependencies
 * [`sqlalchemy`](https://pypi.python.org/pypi/SQLAlchemy)
 * [`gitpython`](https://pypi.python.org/pypi/GitPython/)
 * [`psutil`](https://pypi.python.org/pypi/psutil)
-* [`affinity ](https://pypi.python.org/pypi/affinity)
+* [`affinity`](https://pypi.python.org/pypi/affinity)
 
 Also note that you need to have sqlite3 working with python.
 
