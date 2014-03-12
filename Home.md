@@ -12,6 +12,7 @@
 - [Contributing](/pydata/pandas/wiki/Contributing)
 - [Code Style and Conventions](/pydata/pandas/wiki/Code-Style-and-Conventions)
 - [Testing](/pydata/pandas/wiki/Testing)
+- [Performance Testing](/pydata/pandas/wiki/Performance-Testing)
 - [Documenting new features and bug fixes](/pydata/pandas/wiki/Documenting-new-features-and-bug-fixes)
 - [Using Git](/pydata/pandas/wiki/Using-Git)
 - [Choosing Exceptions to Raise](/pydata/pandas/wiki/Choosing-Exceptions-to-Raise)
