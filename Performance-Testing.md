@@ -66,7 +66,7 @@ Pre-Pull Request
 ----------------
 
 Most contributors don't need to worry about writing a vbench or running the full suite against the project's entire history.
-If you are ever asked to run a vbench, change your directory to `pandas/vb_suite` and run
+If you are ever asked to run a vbench, change your directory to the root pandas directory and run
 
 ```
 ./test_perf.sh -b master -t HEAD
