@@ -16,7 +16,7 @@
 - [Documenting new features and bug fixes](/pydata/pandas/wiki/Documenting-new-features-and-bug-fixes)
 - [Using Git](/pydata/pandas/wiki/Using-Git)
 - [Choosing Exceptions to Raise](/pydata/pandas/wiki/Choosing-Exceptions-to-Raise)
-- [Tips &amp; Tricks for pandas dev](/pydata/pandas/wiki/Tips-&amp;-Tricks-for-pandas-dev)
+- [Tips &amp; Tricks for pandas dev](/pydata/pandas/wiki/Tips-&-Tricks-for-pandas-dev)
 - [Git Workflows](/pydata/pandas/wiki/Git-Workflows)
 - [Pandas Development FAQ](/pydata/pandas/wiki/Pandas-Development-FAQ)
 
