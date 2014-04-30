@@ -3,7 +3,7 @@ If a commit can't be merged directly, say because of a conflict in the release n
 Example: User `user` had a PR to merge branch `branch` into master. 
 
 ```
-git checkout -b user branch master
+git checkout -b user-branch master
 git pull git://github.com/user/pandas.git branch
 ```
 
