@@ -21,4 +21,5 @@
 - [Pandas Development FAQ](/pydata/pandas/wiki/Pandas-Development-FAQ)
 
 ### For maintainers
+- [Merging Commits](/pydata/pandas/wiki/Merging-Commits)
 - [Release Checklist](/pydata/pandas/wiki/Release-Checklist)
