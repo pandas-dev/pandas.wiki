@@ -2,14 +2,14 @@ If a PR can't be merged directly, say because of a conflict in the release notes
 
 Example: User `user` opened a PR to merge branch `branch` into master.
 
-```
+```git
 git checkout -b user-branch master
 git pull git://github.com/user/pandas.git branch
 ```
 
 Now rebase on to master (make sure to fetch upstream first).
 
-```
+```git
 git fetch upstream
 git rebase -i master
 ```
@@ -19,7 +19,7 @@ You'll probably need to finish the rebase with `git rebase --continue`.
 
 Then
 
-```
+```git
 git checkout master
 git merge branch
 git push upstream master
