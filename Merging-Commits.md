@@ -11,7 +11,7 @@ Now rebase on to master (make sure to fetch upstream first).
 
 ```git
 git fetch upstream
-git rebase -i master
+git rebase -i upstream/master
 ```
 
 and make your changes necessary for the merge, say fixing that conflict in `release.rst`.
