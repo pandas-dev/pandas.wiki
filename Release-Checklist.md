@@ -48,7 +48,8 @@ run pandas in.
 - Include links to pypi, binaries, docs, whatsnew and full release notes. Sample here: https://groups.google.com/forum/#!topic/pydata/bp8bioTbDWM
 - Include a summary count of commits included in the release by contributor.
   `git log v0.13.0.. --format='%an#%s' |  grep -v Merge | grep -Po '^.+?(?=#)' |sort | uniq -c | sort -nr`
-- send announcements to pydata@googlegroups.com, and numpy-discussion@scipy.org
+- send announcements to pydata@googlegroups.com, numpy-discussion@scipy.org, python-announce-list@python.org, scipy-user@scipy.org
+
 ### Release engineering 
 - Before a major release, we do an RC. 
 - after the RC there is a feature freeze in effect.
