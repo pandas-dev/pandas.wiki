@@ -18,13 +18,19 @@ cython is not required for installation from tarball/pypi (now also part of trav
 - Open a pre-release issue and mention related parties. Send a headsup to pandas-dev.
   This should be at least a few days to a week before the release.
 
+### Release candidate
+- Make the RLS commit, bumping to the new released tag (major and/or minor), set the qualifier to ``RC``
+- Tag the commit using an annotated tag. `git tag -a v0.y.zrc -m "Version 0.y.zrc`
+- `python setup.py sdist --formats=zip,gztar`` & generate windows binaries. Upload to ``pandas@pandas.pydata.org``
+- Send out a release candidate announcement similar to below.
+
 ### When releasing:
 - Call a hold on master in the pre-release issue before you start.
 - In `setup.py` update the version strings as needed and set `ISRELEASED=True`.
 - In release notes/whatsnew, update release date.
 - Make the RLS commit.
 - Tag the commit using an annotated tag. `git tag -a v0.y.z -m "Version 0.y.z`
-- In `setup.py` update the version strings as needed and set `ISRELEASED=Fals`,
+- In `setup.py` update the version strings as needed and set `ISRELEASED=False`,
 setup up a new empty doc/v0.x.y.z for the next expected version. and make a new
 commit to start the new cycle.
 - Double check everything. Once you push the commit there's no changing history.
