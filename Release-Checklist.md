@@ -23,6 +23,7 @@ cython is not required for installation from tarball/pypi (now also part of trav
 - Tag the commit using an annotated tag. `git tag -a v0.y.zrc -m "Version 0.y.zrc`
 - `python setup.py sdist --formats=zip,gztar`` & generate windows binaries. Upload to ``pandas@pandas.pydata.org``
 - Send out a release candidate announcement similar to below.
+- Sample: https://groups.google.com/forum/#!searchin/pydata/pandas$200.13.0$20release/pydata/OHutLByJvK0/_Y6pD66eefwJ
 
 ### When releasing
 - Call a hold on master in the pre-release issue before you start.
@@ -51,7 +52,8 @@ run pandas in.
 ### The announcement
 - Include highlights, important changes and and preview upcoming features in the next release.
 - Specify expected date for next release.
-- Include links to pypi, binaries, docs, whatsnew and full release notes. Sample here: https://groups.google.com/forum/#!topic/pydata/bp8bioTbDWM
+- Include links to pypi, binaries, docs, whatsnew and full release notes. Samples here: https://groups.google.com/forum/#!topic/pydata/bp8bioTbDWM,
+https://groups.google.com/forum/#!searchin/pydata/pandas$20release/pydata/g-8q58WZNvs/La7b5FvPP04J
 - Include a summary count of commits included in the release by contributor.
   `git log v0.13.0.. --format='%an#%s' |  grep -v Merge | grep -Po '^.+?(?=#)' |sort | uniq -c | sort -nr`
 - send announcements to pydata@googlegroups.com, numpy-discussion@scipy.org, python-announce-list@python.org, scipy-user@scipy.org
