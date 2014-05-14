@@ -24,7 +24,7 @@ cython is not required for installation from tarball/pypi (now also part of trav
 - `python setup.py sdist --formats=zip,gztar`` & generate windows binaries. Upload to ``pandas@pandas.pydata.org``
 - Send out a release candidate announcement similar to below.
 
-### When releasing:
+### When releasing
 - Call a hold on master in the pre-release issue before you start.
 - In `setup.py` update the version strings as needed and set `ISRELEASED=True`.
 - In release notes/whatsnew, update release date.
