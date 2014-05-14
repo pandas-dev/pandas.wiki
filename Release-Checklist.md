@@ -48,7 +48,7 @@ run pandas in.
 - Create and upload to PyPi: ``python setup.py sdist --formats=zip,gztar upload``. It may be necessary to first register, ``python setup.py register``, which creates the ``.pypirc`` permissions file.
 - Download from http://www.lfd.uci.edu/~gohlke/pythonlibs/#pandas the windows binaries and upload to PyPi
 
-# The announcement
+### The announcement
 - Include highlights, important changes and and preview upcoming features in the next release.
 - Specify expected date for next release.
 - Include links to pypi, binaries, docs, whatsnew and full release notes. Sample here: https://groups.google.com/forum/#!topic/pydata/bp8bioTbDWM
