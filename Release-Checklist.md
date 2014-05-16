@@ -22,7 +22,7 @@ cython is not required for installation from tarball/pypi (now also part of trav
 - Make the RLS commit, bumping to the new released tag (major and/or minor), set the qualifier to ``RC``
 - Tag the commit using an annotated tag. `git tag -a v0.y.zrc -m "Version 0.y.zrc`
 - `python setup.py sdist --formats=zip,gztar`` & generate windows binaries. Upload to ``pandas@pandas.pydata.org``
-- Send out a release candidate announcement similar to below.
+- Send out a release candidate announcement similar to below (except for the python-announce list)
 - Sample: https://groups.google.com/forum/#!searchin/pydata/pandas$200.13.0$20release/pydata/OHutLByJvK0/_Y6pD66eefwJ, http://numpy-discussion.10968.n7.nabble.com/ANN-Scipy-0-14-0-release-candidate-1-td37231.html
 
 ### When releasing
