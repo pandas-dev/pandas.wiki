@@ -19,7 +19,7 @@ cython is not required for installation from tarball/pypi (now also part of trav
   This should be at least a few days to a week before the release.
 
 ### Release candidate
-- Make the RLS commit, bumping to the new released tag (major and/or minor), set the qualifier to ``rc1``
+- Make the RLS commit, bumping to the new released tag (major and/or minor), set ``ISRELEASED=True``, set the qualifier to ``rc1``
 - Tag the commit using an annotated tag. `git tag -a v0.y.zrc1 -m "Version 0.y.zrc1`
 - push the RLS commit!
 - ``python setup.py sdist --formats=zip,gztar`` & generate windows binaries. Upload to ``pandas@pandas.pydata.org``
