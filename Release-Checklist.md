@@ -24,9 +24,9 @@ cython is not required for installation from tarball/pypi (now also part of trav
 - `python setup.py sdist --formats=zip,gztar`` & generate windows binaries. Upload to ``pandas@pandas.pydata.org``
 - Send out a release candidate announcement similar to below (except for the python-announce list)
 - Sample:   
-* https://groups.google.com/forum/#!searchin/pydata/pandas00.13.00release/pydata/OHutLByJvK0/_Y6pD66eefwJ
-* http://numpy-discussion.10968.n7.nabble.com/ANN-Scipy-0-14-0-release-candidate-1-td37231.html
-* https://groups.google.com/forum/#!topic/numpy/AT3nOQAK5l4
+  * https://groups.google.com/forum/#!searchin/pydata/pandas00.13.00release/pydata/OHutLByJvK0/_Y6pD66eefwJ
+  * http://numpy-discussion.10968.n7.nabble.com/ANN-Scipy-0-14-0-release-candidate-1-td37231.html
+  * https://groups.google.com/forum/#!topic/numpy/AT3nOQAK5l4
 
 ### When releasing
 - Call a hold on master in the pre-release issue before you start.
