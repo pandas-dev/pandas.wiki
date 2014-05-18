@@ -55,3 +55,6 @@ from pandas.io.common import ZipFile
 with ZipFile('file.zip') as zf:
     raw_text = zf.read('file.txt')
 ```
+
+### Enabling Deprecations when running tests
+You can set the environment variable ``PANDAS_TESTING_MODE`` to ``deprecate`` to show any ``DeprecationWarning`` message. This is enabled in the travis builds for numpy 1.9 (and evenutally for the python 3.4 build).
