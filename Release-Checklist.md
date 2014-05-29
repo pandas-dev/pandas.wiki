@@ -30,6 +30,7 @@ cython is not required for installation from tarball/pypi (now also part of trav
   * https://groups.google.com/forum/#!searchin/pydata/pandas00.13.00release/pydata/OHutLByJvK0/_Y6pD66eefwJ
   * http://numpy-discussion.10968.n7.nabble.com/ANN-Scipy-0-14-0-release-candidate-1-td37231.html
   * https://groups.google.com/forum/#!topic/numpy/AT3nOQAK5l4
+  * https://groups.google.com/forum/#!searchin/pydata/ANN/pydata/7RT82JwDmbg/Pdw3MssGN3gJ
 - push an ``ISRELEASED=False`` commit
 
 ### When releasing
