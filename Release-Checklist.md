@@ -26,11 +26,10 @@ cython is not required for installation from tarball/pypi (now also part of trav
 - Create a new github release: https://github.com/pydata/pandas/releases, and upload
 - Send out a release candidate announcement similar to below (except for the python-announce list)
 - Samples:   
-  * https://groups.google.com/forum/#!topic/pydata/Bx8oiSAZwOc
-  * https://groups.google.com/forum/#!searchin/pydata/pandas00.13.00release/pydata/OHutLByJvK0/_Y6pD66eefwJ
+  * http://groups.google.com/forum/#!topic/pydata/Bx8oiSAZwOc
+  * http://groups.google.com/forum/#!searchin/pydata/pandas00.13.00release/pydata/OHutLByJvK0/_Y6pD66eefwJ
   * http://numpy-discussion.10968.n7.nabble.com/ANN-Scipy-0-14-0-release-candidate-1-td37231.html
-  * https://groups.google.com/forum/#!topic/numpy/AT3nOQAK5l4
-  * https://groups.google.com/forum/#!searchin/pydata/ANN/pydata/7RT82JwDmbg/Pdw3MssGN3gJ
+  * http://groups.google.com/forum/#!topic/numpy/AT3nOQAK5l4
 - push an ``ISRELEASED=False`` commit
 
 ### When releasing
@@ -64,6 +63,7 @@ run pandas in.
 - Samples here: 
   * https://groups.google.com/forum/#!topic/pydata/bp8bioTbDWM,
   * https://groups.google.com/forum/#!searchin/pydata/pandas$20release/pydata/g-8q58WZNvs/La7b5FvPP04J
+  * https://groups.google.com/forum/#!searchin/pydata/ANN/pydata/7RT82JwDmbg/Pdw3MssGN3gJ
 - Include a summary by contributor.
   `git log v0.13.0.. --format='%an#%s' |  grep -v Merge | grep -Po '^.+?(?=#)' |sort | uniq`
 - [OLD INCLUDE] Include a summary count of commits included in the release by contributor.
