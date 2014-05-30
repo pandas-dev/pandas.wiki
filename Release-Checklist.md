@@ -42,11 +42,9 @@ cython is not required for installation from tarball/pypi (now also part of trav
 setup up a new empty doc/v0.x.y.z for the next expected version. and make a new
 commit to start the new cycle.
 - Double check everything. Once you push the commit there's no changing history.
-- Push the commits ``--tags``. Double check on github and make
-sure the tag shows up.- Review shipped versions of big dependencies (numpy, scipy, etc) for the big distros,
-adjust env versions of travis to make sure we have coverage for the common env users
-run pandas in.
-- Build the release commit and build the docs.
+- Push the commits ``git push https://github.com/pydata/pandas.git master``
+- Push the tag! ``git push --tags https://github.com/pydata/pandas.git master``. 
+- Draft the release on github: ``https://github.com/pydata/pandas/releases``, this will cause folks (grokhle) to create the windows binaries and (matthew brett) to generate mac wheels
 - Upload new docs to website server, archive a copy of the new version in the appropriate dir.
 - Update pandas-website with blurbs and links, push to GH, upload to website server.
 - Make sure the pdf and zipped HTML links on the documentation front page are available.
