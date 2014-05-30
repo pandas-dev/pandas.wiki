@@ -54,7 +54,10 @@ commit to start the new cycle.
 - Make sure the pdf and zipped HTML links on the documentation front page are available.
   - Check that the version string are correct. 
   - check that the pdf bookmarks are correct (latex requires multiple passes).
-- Create and upload to PyPi: ``python setup.py sdist --formats=zip,gztar upload``. It may be necessary to first register, ``python setup.py register``, which creates the ``.pypirc`` permissions file.
+- Create and upload to PyPi
+  - ``git checkout <lastest_version>``
+  - ``python setup.py sdist --formats=zip,gztar upload``.
+  - It may be necessary to first register, ``python setup.py register``, which creates the ``.pypirc`` permissions file.
 - Download from http://www.lfd.uci.edu/~gohlke/pythonlibs/#pandas the windows binaries and upload to PyPi
 - Close the Milestone on github
 
