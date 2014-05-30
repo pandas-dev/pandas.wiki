@@ -42,7 +42,7 @@ cython is not required for installation from tarball/pypi (now also part of trav
 setup up a new empty doc/v0.x.y.z for the next expected version. and make a new
 commit to start the new cycle.
 - Double check everything. Once you push the commit there's no changing history.
-- Push the commits. remember to push the tag as well. Double check on github and make
+- Push the commits ``--tags``. Double check on github and make
 sure the tag shows up.- Review shipped versions of big dependencies (numpy, scipy, etc) for the big distros,
 adjust env versions of travis to make sure we have coverage for the common env users
 run pandas in.
