@@ -77,6 +77,11 @@ commit to start the new cycle.
   * https://groups.google.com/forum/#!searchin/pydata/ANN/pydata/7RT82JwDmbg/Pdw3MssGN3gJ
 - send announcements to pydata@googlegroups.com, numpy-discussion@scipy.org, python-announce-list@python.org, scipy-user@scipy.org
 
+### Update pandas-website
+- login ``pandas.pydata.org``
+- update ``getpandas.html`` and ``index.html`` for current versions
+- restart web service ``python upload.py`` from ``~/www``
+
 ### Release engineering 
 - Before a major release, we do an RC. 
 - after the RC there is a feature freeze in effect.
