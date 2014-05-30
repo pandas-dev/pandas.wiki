@@ -48,7 +48,7 @@ commit to start the new cycle.
 - Double check everything. Once you push the commit there's no changing history.
 - Push the commits ``git push https://github.com/pydata/pandas.git master``
 - Push the tag! ``git push --tags https://github.com/pydata/pandas.git master``. 
-- Draft the release on github: ``https://github.com/pydata/pandas/releases``, this will cause folks (grokhle) to create the windows binaries and (matthew brett) to generate mac wheels
+- This will cause a new release on github: ``https://github.com/pydata/pandas/releases``, which will cause folks (grokhle) to create the windows binaries and (matthew brett) to generate mac wheels. Edit the release to have the ANN message.
 - Upload new docs to website server, archive a copy of the new version in the appropriate dir.
 - Update pandas-website with blurbs and links, push to GH, upload to website server.
 - Make sure the pdf and zipped HTML links on the documentation front page are available.
@@ -56,6 +56,7 @@ commit to start the new cycle.
   - check that the pdf bookmarks are correct (latex requires multiple passes).
 - Create and upload to PyPi: ``python setup.py sdist --formats=zip,gztar upload``. It may be necessary to first register, ``python setup.py register``, which creates the ``.pypirc`` permissions file.
 - Download from http://www.lfd.uci.edu/~gohlke/pythonlibs/#pandas the windows binaries and upload to PyPi
+- Close the Milestone on github
 
 ### The announcement
 - Make sure everything is in place
