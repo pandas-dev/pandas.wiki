@@ -34,6 +34,10 @@ cython is not required for installation from tarball/pypi (now also part of trav
 
 ### When releasing
 - Call a hold on master in the pre-release issue before you start.
+- Include a summary by contributor in release notes:
+  `git log v0.13.0.. --format='%an#%s' |  grep -v Merge | grep -Po '^.+?(?=#)' |sort | uniq`
+- [OLD INCLUDE] Include a summary count of commits included in the release by contributor.
+  `git log v0.13.0.. --format='%an#%s' |  grep -v Merge | grep -Po '^.+?(?=#)' |sort | uniq -c | sort -nr`
 - In `setup.py` update the version strings as needed and set `ISRELEASED=True`.
 - In release notes/whatsnew, update release date.
 - Make the RLS commit.
@@ -61,15 +65,12 @@ commit to start the new cycle.
 - Send an ANN to the mailing list. include links to both release notes and whatsnew.
 - Include highlights, important changes and and preview upcoming features in the next release.
 - Specify expected date for next release.
-- Include links to pypi, binaries, docs, whatsnew and full release notes. 
+- Include links to pypi, binaries, docs, whatsnew and full release notes.
+- Include a Thanks section
 - Samples here: 
   * https://groups.google.com/forum/#!topic/pydata/bp8bioTbDWM,
   * https://groups.google.com/forum/#!searchin/pydata/pandas$20release/pydata/g-8q58WZNvs/La7b5FvPP04J
   * https://groups.google.com/forum/#!searchin/pydata/ANN/pydata/7RT82JwDmbg/Pdw3MssGN3gJ
-- Include a summary by contributor.
-  `git log v0.13.0.. --format='%an#%s' |  grep -v Merge | grep -Po '^.+?(?=#)' |sort | uniq`
-- [OLD INCLUDE] Include a summary count of commits included in the release by contributor.
-  `git log v0.13.0.. --format='%an#%s' |  grep -v Merge | grep -Po '^.+?(?=#)' |sort | uniq -c | sort -nr`
 - send announcements to pydata@googlegroups.com, numpy-discussion@scipy.org, python-announce-list@python.org, scipy-user@scipy.org
 
 ### Release engineering 
