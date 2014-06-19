@@ -19,6 +19,7 @@
 - [Tips &amp; Tricks for pandas dev](/pydata/pandas/wiki/Tips-&-Tricks-for-pandas-dev)
 - [Git Workflows](/pydata/pandas/wiki/Git-Workflows)
 - [Pandas Development FAQ](/pydata/pandas/wiki/Pandas-Development-FAQ)
+- [Windows](/pydata/pandas/wiki/Building-On-Windows)
 
 ### For maintainers
 - [Merging Commits](/pydata/pandas/wiki/Merging-Commits)
