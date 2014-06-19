@@ -1,0 +1,1 @@
+http://cowboyprogrammer.org/building-python-wheels-for-windows/
