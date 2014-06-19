@@ -1,4 +1,4 @@
 How to build pandas (and other extensions on windows!)
 
-- http://cowboyprogrammer.org/building-python-wheels-for-windows/
-- https://github.com/pydata/pandas/tree/master/scripts/windows_builder
+- [Tutorial on Building on Windows](http://cowboyprogrammer.org/building-python-wheels-for-windows/)
+- [Pandas Windows Build Scripts](https://github.com/pydata/pandas/tree/master/scripts/windows_builder)
