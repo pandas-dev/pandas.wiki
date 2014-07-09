@@ -35,9 +35,9 @@ cython is not required for installation from tarball/pypi (now also part of trav
 ### When releasing
 - Call a hold on master in the pre-release issue before you start.
 - Include a summary by contributor in release notes:
-  `git log v0.13.0.. --format='%an#%s' |  grep -v Merge | grep -Po '^.+?(?=#)' |sort | uniq`
+  `git log v0.14.0.. --format='%an#%s' |  grep -v Merge | grep -Po '^.+?(?=#)' |sort | uniq`
 - [OLD INCLUDE] Include a summary count of commits included in the release by contributor.
-  `git log v0.13.0.. --format='%an#%s' |  grep -v Merge | grep -Po '^.+?(?=#)' |sort | uniq -c | sort -nr`
+  `git log v0.14.0.. --format='%an#%s' |  grep -v Merge | grep -Po '^.+?(?=#)' |sort | uniq -c | sort -nr`
 - In `setup.py` update the version strings as needed and set `ISRELEASED=True`.
 - In release notes/whatsnew, update release date.
 - Make the RLS commit.
