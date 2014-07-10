@@ -43,7 +43,7 @@ cython is not required for installation from tarball/pypi (now also part of trav
 - Make the RLS commit.
 - Tag the commit using an annotated tag. `git tag -a v0.14.1 -m "Version 0.14.1"`
 - In `setup.py` update the version strings as needed and set `ISRELEASED=False`,
-setup up a new empty doc/v0.15.0.txt for the next expected version. and make a new
+setup up a new empty ``doc/v0.15.0.txt`` for the next expected version. and make a new
 commit to start the new cycle.
 - Double check everything. Once you push the commit there's no changing history.
 - Push the commits ``git push https://github.com/pydata/pandas.git master``
