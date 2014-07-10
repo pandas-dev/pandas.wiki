@@ -38,8 +38,8 @@ cython is not required for installation from tarball/pypi (now also part of trav
   `git log v0.14.0.. --format='%an#%s' |  grep -v Merge | grep -Po '^.+?(?=#)' |sort | uniq | nawk '{ print "- " $0 }'`
 - [OLD INCLUDE] Include a summary count of commits included in the release by contributor.
   `git log v0.14.0.. --format='%an#%s' |  grep -v Merge | grep -Po '^.+?(?=#)' |sort | uniq -c | sort -nr`
-- In `setup.py` update the version strings as needed and set `ISRELEASED=True`.
 - In release notes/whatsnew, update release date.
+- In `setup.py` update the version strings as needed and set `ISRELEASED=True`.
 - Make the RLS commit.
 - Tag the commit using an annotated tag. `git tag -a v0.14.1 -m "Version 0.14.1"`
 - In `setup.py` update the version strings as needed and set `ISRELEASED=False`,
