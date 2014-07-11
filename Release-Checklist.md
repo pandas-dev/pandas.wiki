@@ -61,6 +61,7 @@ commit to start the new cycle.
   - Hide the release until the windows binaries are available, then show it.
 - Download from: http://www.lfd.uci.edu/~gohlke/pythonlibs/#pandas the windows binaries and upload to PyPi
 - Download mac wheels from: https://nipy.bic.berkeley.edu/scipy_installers/
+- Upload binaries/wheels (when available) to PyPi & github.
 - Close the Milestone on github
 
 ### Update pandas-website
