@@ -58,6 +58,7 @@ commit to start the new cycle.
   - ``git checkout <lastest_version>``
   - ``python setup.py sdist --formats=zip,gztar upload``.
   - It may be necessary to first register, ``python setup.py register``, which creates the ``.pypirc`` permissions file.
+  - Hide the release until the windows binaries are available, then show it.
 - Download from http://www.lfd.uci.edu/~gohlke/pythonlibs/#pandas the windows binaries and upload to PyPi
 - Close the Milestone on github
 
