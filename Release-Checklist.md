@@ -65,6 +65,7 @@ commit to start the new cycle.
 - Close the Milestone on github
 
 ### Update pandas-website
+- NOTE: this should be fixed to use github and the only edit the ``.rst``
 - login ``pandas.pydata.org``
 - update ``getpandas.html``, ``index.html``, ``community.html``, ``talks.html`` for current versions
 - restart web service ``python upload.py`` from ``~/www``
