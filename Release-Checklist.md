@@ -67,7 +67,7 @@ commit to start the new cycle.
 ### Update pandas-website
 - NOTE: this should be fixed to use: https://github.com/pydata/pandas-website, and then only edit the ``.rst`` (currently this is NOT synced)
 - login ``pandas.pydata.org``
-- update ``getpandas.html``, ``index.html``, ``community.html``, ``talks.html``, "developer.html" for current versions
+- update ``getpandas.html``, ``index.html``, ``community.html``, ``talks.html``, ``developer.html`` for current versions
 - restart web service ``python upload.py`` from ``~/www``
 
 ### The announcement
