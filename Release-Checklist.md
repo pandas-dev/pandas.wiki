@@ -26,8 +26,8 @@ cython is not required for installation from tarball/pypi (now also part of trav
 - Create a new github release: https://github.com/pydata/pandas/releases, and upload
 - Send out a release candidate announcement similar to below (except for the python-announce list)
 - Samples:   
-  * http://groups.google.com/forum/#!topic/pydata/Bx8oiSAZwOc
-  * http://groups.google.com/forum/#!searchin/pydata/pandas00.13.00release/pydata/OHutLByJvK0/_Y6pD66eefwJ
+  * [0.14rc1](http://groups.google.com/forum/#!topic/pydata/Bx8oiSAZwOc)
+  * [0.13rc1](http://groups.google.com/forum/#!searchin/pydata/pandas00.13.00release/pydata/OHutLByJvK0/_Y6pD66eefwJ)
   * http://numpy-discussion.10968.n7.nabble.com/ANN-Scipy-0-14-0-release-candidate-1-td37231.html
   * http://groups.google.com/forum/#!topic/numpy/AT3nOQAK5l4
 - push an ``ISRELEASED=False`` commit
