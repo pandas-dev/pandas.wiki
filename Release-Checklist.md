@@ -81,7 +81,8 @@ commit to start the new cycle.
 - Include links to pypi, binaries, docs, whatsnew and full release notes.
 - Include a Thanks section
 - Samples here: 
-  * https://groups.google.com/forum/#!topic/pydata/wHM435aVjUw
+  * [0.14.1](https://groups.google.com/forum/#!topic/pydata/kTDutuXEBs0)
+  * [0.14.0](https://groups.google.com/forum/#!topic/pydata/wHM435aVjUw)
   * https://groups.google.com/forum/#!topic/pydata/bp8bioTbDWM,
   * https://groups.google.com/forum/#!searchin/pydata/pandas$20release/pydata/g-8q58WZNvs/La7b5FvPP04J
   * https://groups.google.com/forum/#!searchin/pydata/ANN/pydata/7RT82JwDmbg/Pdw3MssGN3gJ
