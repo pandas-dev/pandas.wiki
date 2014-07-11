@@ -66,7 +66,7 @@ commit to start the new cycle.
 
 ### Update pandas-website
 - login ``pandas.pydata.org``
-- update ``getpandas.html`` and ``index.html`` for current versions
+- update ``getpandas.html``, ``index.html``, ``community.html``, ``talks.html`` for current versions
 - restart web service ``python upload.py`` from ``~/www``
 
 ### The announcement
