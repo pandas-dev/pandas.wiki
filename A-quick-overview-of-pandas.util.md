@@ -10,7 +10,7 @@ This page will document useful dev tools in `pandas.util`.  **TODO** since I don
 
 If your PR renames a keyword argument or adds a new kwarg to a function such that the functionality of an existing kwarg is superseded, the old kwarg should be removed from the function's API and replaced with the `@deprecate_kwarg(old_arg_name, new_arg_name)` decorator, which will convert the old kwarg into the new one with a `DeprecationWarning` at call time.
 
-If the values passed to the old keyword don't match the arguments to the new one, [once #7991 is merged] you can use the `mapping` keyword argument to `deprecate_keyword` to translate.  For instance, suppose you want to refactor this:
+If the values passed to the old keyword don't match the arguments to the new one, you can use the `mapping` keyword argument to `deprecate_keyword` to translate.  For instance, suppose you want to refactor this:
 ```python
 def frob(thingum, do_foo=True):
     """
