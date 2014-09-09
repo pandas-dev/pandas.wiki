@@ -40,7 +40,7 @@ def frob(thingum, do='bar'):
 
     ...
 ```
-This is a backward-incompatible change, but it can be made compatible with a single line:
+This is a backward-incompatible change, but it can be made compatible (well, almost&mdash; note the new default!) with a single line:
 ```python
 @deprecate_kwarg('do_foo', 'do', mapping={True: 'foo', False: 'baz'})
 def frob(thingum, do='bar'):
@@ -57,6 +57,6 @@ def frob(thingum, do='bar'):
     ...
 ```
 
-Be aware that when passing a dict to `mapping`, missing values will pass through unchanged.  If you need to do something more complicated, or your inputs aren't hashable, you can pass a callable to `mapping` instead.  In this case you will need to do your own input validation.
+Be aware that when passing a dict to `mapping`, missing values will pass through unchanged.  If you need to do something more complicated, or your inputs aren't hashable, you can pass a callable to `mapping` instead.  In this case you will need / be able to do your own input validation.
 
 When you deprecate a keyword argument, it's a good idea to add a test to make sure that the warning is being generated and arguments are being converted properly, especially if you passed a mapping to `deprecate_kwarg`. 
