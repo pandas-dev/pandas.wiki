@@ -2,6 +2,14 @@ For a well-done graphical introduction to Git, check this out:
 
 http://pcottle.github.io/learnGitBranching/
 
+### Create a fork and a local clone
+
+You will need your own fork to work on the code. Go to the https://github.com/pydata/pandas and hit the fork button. You will want to clone your fork to your machine:
+
+```sh
+git clone https://github.com/pydata/pandas.git
+```
+
 ### add the pandas remote repository to your fork and name it upstream
 ```sh
 git remote add upstream git://github.com/pydata/pandas
@@ -24,6 +32,16 @@ git fetch upstream
 git rebase --interactive upstream/master
 ```
 This tip allows you to rebase relative to `upstream/master` which allows you to do squash commits from the point at which your fork diverged from pandas upstream
+
+### Pushing your changes and create a Pull Request (PR)
+
+Push your commits to your own fork:
+
+```sh
+git push origin
+```
+
+To create a PR from there, see https://help.github.com/articles/creating-a-pull-request
 
 ### working on top of a branch that might be rebased
 **NOTE: This *only* applies if you are working on a branch *other* than master, which could be rebased by its current owner.** If you're working off of a topic branch that might be rebased by others, you might want to keep closer track of where you started and the end of your commits so you can rebase painlessly.
