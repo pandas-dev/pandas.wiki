@@ -73,3 +73,8 @@ If you are ever asked to run a vbench, change your directory to the root pandas 
 ```
 
 You can optionally restrict the run to certain files with the `-r` paramater.
+
+Troubleshooting
+---------------
+
+- If you get a `KeyError`: check that you rebased your branch on master
