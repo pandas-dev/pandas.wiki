@@ -82,6 +82,8 @@ The purpose is to allow the appropriate users to be 'cc-d' as needed in an easy 
   - @sinhrks 
 - replace
   - @cpcloud 
+- interpolate
+  - @TomAugspurger 
 - Index/Series
   - @sinhrks
   - @jreback
