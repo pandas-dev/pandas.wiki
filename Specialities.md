@@ -4,29 +4,80 @@ The purpose is to allow the appropriate users to be 'cc-d' as needed in an easy 
 
  If you are not included and think you should be / need changing / updating. Pls update. This is especially important for non-core devs as this is generally the only way to see new issues (unless you are watching the entire repo).
 
+### IO
 - JSON
-- Internals
-  - @jreback
+  - @Komnomnomnom
+- Stata
+  - @bashtage
+- HTML
   - @cpcloud 
-  - @jorisvandenbossche   
-  - @immerrr
-- Numeric / Algos
-  - @seth-p
-- Categorical
-  - @JanSchulz
-- Visualization
-  - @sinhrks
-  - @TomAugspurger 
+- Excel
+  - @neirbowj
+  - @jtratner 
+- CSV Parsers
+  - @amras1
+- Latex
+  - @hayd 
+  - @shoyer
 - SQL
   - @jorisvandenbossche 
   - @danielballan 
   - @hayd 
   - @mangecoeur
-artemyk 
+  - @timmie artemyk 
 - HDF5 / PyTables
   - @jreback
-- Excel
-  - @neirbowj
-  - @jtratner 
+
+### Timeseries
+- Timezone Fun
+  - @rockg 
+  - @ischwabacher
+- Offsets
+  - @bjonen 
+  - @cancan101
+- tseries.Holidays
+  - @rockg
+  - @MichaelWS 
+  - @cancan101
+
+### Top-level
+- Numeric / Algos
+  - @seth-p
+- Docs
+  - @jorisvandenbossche 
+- Visualization
+  - @sinhrks
+  - @TomAugspurger 
+- Performance
+  - @immerrr
+  - @jreback  
+  - @bjonen 
+- Output Formatting
+  - @onesandzeroes 
+  - @bjonen 
+
+### Internals
+- Internals
+  - @jreback
+  - @cpcloud 
+  - @jorisvandenbossche   
+  - @immerrr
+  - @shoyer
+- Categorical
+  - @JanSchulz
+- Groupby
+  - @hayd 
+  - @jreback 
+- Indexing
+  - @immerrr
+  - @jreback
+- Reshaping
+  - @hayd 
+  - @TomAugspurger 
+  - @sinhrks 
 - replace
   - @cpcloud 
+- Index/Series
+  - @sinhrks
+  - @jreback
+  - @shoyer
