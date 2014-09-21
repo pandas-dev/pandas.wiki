@@ -24,7 +24,7 @@ The purpose is to allow the appropriate users to be 'cc-d' as needed in an easy 
   - @danielballan 
   - @hayd 
   - @mangecoeur
-  - @timmie artemyk 
+  - @artemyk 
 - HDF5 / PyTables
   - @jreback
 
@@ -40,7 +40,7 @@ The purpose is to allow the appropriate users to be 'cc-d' as needed in an easy 
   - @rockg
   - @MichaelWS 
   - @cancan101
-
+ 
 ### Top-level
 - Numeric / Algos
   - @seth-p
