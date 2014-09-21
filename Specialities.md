@@ -8,14 +8,15 @@ The purpose is to allow the appropriate users to be 'cc-d' as needed in an easy 
 - Internals
   - @jreback
   - @cpcloud 
-  - @jorisvandenbossche  
+  - @jorisvandenbossche   
   - @immerrr
 - Numeric / Algos
   - @seth-p
 - Categorical
   - @JanSchulz
 - Visualization
-  - @sinhrks, @TomAugspurger 
+  - @sinhrks
+  - @TomAugspurger 
 - SQL
   - @jorisvandenbossche 
   - @danielballan 
