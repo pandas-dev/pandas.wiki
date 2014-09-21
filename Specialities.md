@@ -31,7 +31,8 @@ The purpose is to allow the appropriate users to be 'cc-d' as needed in an easy 
 ### Timeseries
 - Timezone Fun
   - @rockg 
-  - @ischwabacher
+  - @ischwabacher 
+  - @adamgreenhall
 - Offsets
   - @bjonen 
   - @cancan101
@@ -43,11 +44,15 @@ The purpose is to allow the appropriate users to be 'cc-d' as needed in an easy 
 ### Top-level
 - Numeric / Algos
   - @seth-p
+  - @behzadnouri 
+  - @jaimefrio 
 - Docs
   - @jorisvandenbossche 
 - Visualization
   - @sinhrks
   - @TomAugspurger 
+  - @shoyer
+  - @onesandzeroes
 - Performance
   - @immerrr
   - @jreback  
