@@ -18,6 +18,16 @@ cython is not required for installation from tarball/pypi (now also part of trav
 - Open a pre-release issue and mention related parties. Send a headsup to pandas-dev.
   This should be at least a few days to a week before the release.
 
+### Updating pandas-website
+- clone the repo: ``https://github.com/pydata/pandas-website.git``
+- update the ``.rst`` files and ``_themes/pydata/layout.html`` when adding a new version
+- commit and push
+- on the ``pydata.org`` server (can also push/pull from the server):
+  * go to ``/www/pandas``
+  * pull the repo
+  * build the docs: ``python make.py``
+  * refresh the server: ``python upload.py`` (it should update almost immediately)
+
 ### Release candidate
 - Make the RLS commit, bumping to the new released tag (major and/or minor), set ``ISRELEASED=True``, set the qualifier to ``rc1``
 - Tag the commit using an annotated tag. `git tag -a v0.y.zrc1 -m "Version 0.y.zrc1`
