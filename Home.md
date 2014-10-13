@@ -8,6 +8,10 @@
 - [Time Series Manipulation](/pydata/pandas/wiki/Time-Series-Manipulation)
 - [Frequency constants](/pydata/pandas/wiki/Proposed-Frequency-Conventions)
 
+### For Documentation Authors
+- [Contributing](https://github.com/pydata/pandas/blob/master/doc/README.rst)
+- [Sphinx Nuances](/pydata/pandas/wiki/Sphinx-Nuances)
+
 ### For Developers
 - [Contributing](/pydata/pandas/wiki/Contributing)
 - [Code Style and Conventions](/pydata/pandas/wiki/Code-Style-and-Conventions)
