@@ -99,12 +99,13 @@ commit to start the new cycle.
 - Include links to pypi, binaries, docs, whatsnew and full release notes.
 - Include a Thanks section
 - Samples here: 
+  * [0.15.0](https://groups.google.com/forum/#!topic/pydata/6tG903k02KU)
   * [0.14.1](https://groups.google.com/forum/#!topic/pydata/kTDutuXEBs0)
   * [0.14.0](https://groups.google.com/forum/#!topic/pydata/wHM435aVjUw)
   * [0.13.1](https://groups.google.com/forum/#!topic/pydata/bp8bioTbDWM)
   * [0.13.0](https://groups.google.com/forum/#!searchin/pydata/ANN/pydata/7RT82JwDmbg/Pdw3MssGN3gJ)
   * [0.11.0](https://groups.google.com/forum/#!searchin/pydata/pandas$20release/pydata/g-8q58WZNvs/La7b5FvPP04J)
-- send announcements to pydata@googlegroups.com, numpy-discussion@scipy.org, python-announce-list@python.org, scipy-user@scipy.org
+- send announcements to pydata@googlegroups.com, numpy-discussion@scipy.org, python-announce-list@python.org, scipy-user@scipy.org, pandas-dev@python.org
 
 ### Release engineering 
 - Before a major release, we do an RC. 
