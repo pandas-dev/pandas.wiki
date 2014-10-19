@@ -79,9 +79,13 @@ commit to start the new cycle.
 - Close the Milestone on github
 
 ### Update pandas-website
-- NOTE: see [here](https://github.com/pydata/pandas-website/issues/34) for an issue about why this is manual ATM.
+- clone ``pandas-website``
+- update ``_static\pydata\layout.html`` to include the new versions
+- update ``index.rst`` to highlite the new release
+- commit and push
 - login ``pandas.pydata.org``
-- update ``getpandas.html``, ``index.html``, ``community.html``, ``talks.html``, ``developer.html`` for current versions
+- pull in the changes
+- build the docs ``python make.py html``
 - restart web service ``python upload.py`` from ``~/www``
 
 ### The announcement
