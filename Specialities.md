@@ -21,6 +21,8 @@ The purpose is to allow the appropriate users to be 'cc-d' as needed in an easy 
 - Latex
   - @hayd 
   - @shoyer
+- Yahoo/Options
+  - @dstephens99 
 - SQL
   - @jorisvandenbossche 
   - @danielballan 
