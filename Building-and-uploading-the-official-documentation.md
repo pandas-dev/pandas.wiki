@@ -37,14 +37,17 @@ cd doc
 python make.py clean
 python make.py html
 python make.py zip_html
-```
-
-```
 python make.py latex_forced
 ```
-en dan pandas.pdf kopiëren naar de html map
 
 ### Upload the docs
 
+Then upload the built docs (example for 0.15.0 docs). You both upload to 'stable' and to the specific version tag:
+
+```
 python make.py upload_stable
-python make.py upload_previous 0.14.0
+python make.py upload_stable_pdf
+python make.py upload_previous 0.15.0
+```
+
+Depending on your access to the pydata server, you need to add `--user=username`.
