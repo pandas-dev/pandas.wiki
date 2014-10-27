@@ -2,20 +2,44 @@ Following steps for building and uploading the official online documentation whe
 
 ### Setting up an appropriate environment
 
-Supposing you are on linux (building the docs on Windows generates some extra errors)
+Supposing you are on linux (building the docs on Windows generates some extra errors), you need an environment with development version of pandas installed together with most of its optional dependencies (for the examples in the docs).
 
-In `/home/joris/scipy`:
+Example of the creation of such an environment using conda:
 
 ```
-conda create -n docs --file pandas-docs/requirements.txt
+conda create -n docs --file requirements.txt
 conda install setuptools
-cd pandas
+cd pandas # the folder with your local git clone of pandas
 python setup.py develop
 easy_install rpy2
 sudo apt-get install dvipng
 ```
+Notes:
 
-(om één of andere reden werkt dat laatste niet met `pip`)
+* `rpy2` and `dvipng` couldn't be installed with conda, but both are needed for building the docs.
+* The requirements.txt I used looks like:
+
+  ```
+numpy==1.8
+dateutil
+pytz
+numexpr
+cython
+sphinx==1.1.3
+pygments
+ipython
+matplotlib
+scipy
+lxml
+beautiful-soup
+html5lib
+pytables
+openpyxl==1.8.5
+xlrd
+xlwt
+xlsxwriter
+sqlalchemy
+  ```
 
 ### Checkout the released version
 
