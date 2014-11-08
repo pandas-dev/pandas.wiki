@@ -102,6 +102,7 @@ commit to start the new cycle.
 - Include links to pypi, binaries, docs, whatsnew and full release notes.
 - Include a Thanks section
 - Samples here: 
+  * [0.15.1](https://groups.google.com/forum/#!topic/pydata/NDY11PDTL9w)
   * [0.15.0](https://groups.google.com/forum/#!topic/pydata/6tG903k02KU)
   * [0.14.1](https://groups.google.com/forum/#!topic/pydata/kTDutuXEBs0)
   * [0.14.0](https://groups.google.com/forum/#!topic/pydata/wHM435aVjUw)
