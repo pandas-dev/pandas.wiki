@@ -66,7 +66,7 @@ commit to start the new cycle.
   - Download from [here](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pandas)
 - Mac Wheels
   - Rerun the travis build to create the mac wheels [here](https://travis-ci.org/MacPython/pandas-wheels)
-  - Download mac wheels from [here](https://nipy.bic.berkeley.edu/scipy_installers/)
+  - Download mac wheels from [here](http://wheels.scikit-image.org/)
   - Original reference to this process [here](https://groups.google.com/forum/#!topic/pydata/Bx8oiSAZwOc)
 - Upload new docs to website server, archive a copy of the new version in the appropriate dir.
 - Update pandas-website with blurbs and links, push to GH, upload to website server.
