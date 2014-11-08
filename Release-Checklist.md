@@ -47,7 +47,7 @@ cython is not required for installation from tarball/pypi (now also part of trav
 ### When releasing
 - Call a hold on master in the pre-release issue before you start.
 - Include a summary by contributor in release notes:
-  `git log v0.15.0.. --format='%an#%s' | grep -v Merge | gawk -F '#' '{ print $1 }' | sort | uniq`
+  `git log v0.15.0.. --format='%an#%s' | grep -v Merge | gawk -F '#' '{ print "- $1" }' | sort | uniq`
 - [OLD INCLUDE] Include a summary count of commits included in the release by contributor.
   `git log v0.15.0.. --format='%an#%s' |  grep -v Merge | grep -Po '^.+?(?=#)' |sort | uniq -c | sort -nr`
 - In release notes/whatsnew, update release date.
