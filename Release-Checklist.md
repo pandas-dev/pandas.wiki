@@ -61,6 +61,13 @@ commit to start the new cycle.
 - Push the commits ``git push https://github.com/pydata/pandas.git master``
 - Push the tag! ``git push --tags https://github.com/pydata/pandas.git master``. 
 - This will cause a new release on github: ``https://github.com/pydata/pandas/releases``, which will cause folks (grokhle) to create the windows binaries and (matthew brett) to generate mac wheels. Edit the release to have the ANN message.
+- Windows Builds
+  - Built automatically when the release is published (takes a couple of hours)
+  - Download from [here](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pandas)
+- Mac Wheels
+  - Rerun the travis build to create the mac wheels [here](https://travis-ci.org/MacPython/pandas-wheels)
+  - Download mac wheels from [here](https://nipy.bic.berkeley.edu/scipy_installers/)
+  - Original reference to this process [here](https://groups.google.com/forum/#!topic/pydata/Bx8oiSAZwOc)
 - Upload new docs to website server, archive a copy of the new version in the appropriate dir.
 - Update pandas-website with blurbs and links, push to GH, upload to website server.
 - Make sure the pdf and zipped HTML links on the documentation front page are available.
@@ -71,9 +78,6 @@ commit to start the new cycle.
   - ``python setup.py sdist --formats=zip,gztar upload``.
   - It may be necessary to first register, ``python setup.py register``, which creates the ``.pypirc`` permissions file.
   - Hide the release until the windows binaries are available, then show it.
-- Download from: http://www.lfd.uci.edu/~gohlke/pythonlibs/#pandas the windows binaries and upload to PyPi
-- Download mac wheels, see [here](https://groups.google.com/forum/#!topic/pydata/Bx8oiSAZwOc)
-  * Rerun the travis build to create the mac wheels [here](https://travis-ci.org/MacPython/pandas-wheels)
 - Upload binaries/wheels (when available) to PyPi & github.
 - Close the Milestone on github
 
