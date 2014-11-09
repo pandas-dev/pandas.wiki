@@ -1,13 +1,3 @@
-### External links
-- [Website](http://pandas.pydata.org/)
-- [Stable Version Docs](http://pandas.pydata.org/pandas-docs/stable) | [What's new](http://pandas.pydata.org/pandas-docs/stable/whatsnew.html) | [API reference](http://pandas.pydata.org/pandas-docs/stable/api.html)
-- [Devel Version Docs](http://pandas.pydata.org/pandas-docs/dev) | [What's new](http://pandas.pydata.org/pandas-docs/dev/whatsnew.html) 
-
-### Reference
-- [Pandas Cookbook](/pydata/pandas/wiki/Cookbook)
-- [Time Series Manipulation](/pydata/pandas/wiki/Time-Series-Manipulation)
-- [Frequency constants](/pydata/pandas/wiki/Proposed-Frequency-Conventions)
-
 ### For Documentation Authors
 - [Contributing](https://github.com/pydata/pandas/blob/master/doc/README.rst)
 - [Sphinx Nuances](/pydata/pandas/wiki/Sphinx-Nuances)
