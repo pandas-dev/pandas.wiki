@@ -44,6 +44,8 @@ The purpose is to allow the appropriate users to be 'cc-d' as needed in an easy 
   - @rockg
   - @MichaelWS 
   - @cancan101
+- dateutil
+  - @dbew
  
 ### Top-level
 - Numeric / Algos
