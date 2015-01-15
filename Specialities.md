@@ -14,6 +14,7 @@ The purpose is to allow the appropriate users to be 'cc-d' as needed in an easy 
 - Excel
   - @neirbowj
   - @jtratner 
+  - XlsxWriter: @jmcnamara 
 - CSV Parsers
   - @mdmueller
   - @selasley 
