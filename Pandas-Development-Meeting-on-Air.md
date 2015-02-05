@@ -7,5 +7,5 @@ This is a vague brainstorm of all possible topics we could discuss on a future P
   - issue labeling, closing, milestone, .. practices (eg see [#8963](https://github.com/pydata/pandas/issues/8963)
   - release management
 - future vision, larger features we would want
-- 
+
 
