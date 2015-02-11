@@ -10,4 +10,5 @@ This is a vague brainstorm of all possible topics we could discuss on a future P
   - release management
 - future vision, larger features we would want
   - an indexer for looking up nearest values? [#9258](https://github.com/pydata/pandas/issues/9258)
+  - smoothing over the index/columns distinction (e.g., [#8162](https://github.com/pydata/pandas/issues/8162))
 
