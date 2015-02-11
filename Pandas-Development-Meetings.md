@@ -2,11 +2,12 @@ This is a vague brainstorm of all possible topics we could discuss on a future P
 
 - Short introduction of ourselves
 - Some debatable PRs/issues that could need some more real-time discussion?
-  - ``unique`` API: defined order or not?
+  - ``unique`` API: defined order or not? [#9346]
+  - label-based slicing with not-included labels [#8613]
 - How do we want to deal with 'related' (sub)packages? See the discussion on pandas-datareader ([#8961](https://github.com/pydata/pandas/issues/8961)) or ROOT io ([#9387](https://github.com/pydata/pandas/issues/9378))
 - Core dev workflow things:
   - issue labeling, closing, milestone, .. practices (eg see [#8963](https://github.com/pydata/pandas/issues/8963)
   - release management
 - future vision, larger features we would want
-
+  - an indexer for looking up nearest values? [#9258]
 
