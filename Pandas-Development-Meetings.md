@@ -9,6 +9,7 @@ This is a vague brainstorm of all possible topics we could discuss on a future P
   - issue labeling, closing, milestone, .. practices (eg see [#8963](https://github.com/pydata/pandas/issues/8963)
   - release management
   - formal internals documentation (package layout on the filesystem, Blocks/BlockManagers)
+  - using [gitter](https://gitter.im/pydata/pandas)
 - future vision, larger features we would want
   - an indexer for looking up nearest values? [#9258](https://github.com/pydata/pandas/issues/9258)
   - smoothing over the index/columns distinction (e.g., [#8162](https://github.com/pydata/pandas/issues/8162))
