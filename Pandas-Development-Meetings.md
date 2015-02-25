@@ -1,3 +1,5 @@
+Notes from a first meeting (2015-02-25): https://docs.google.com/document/d/1tGbTiYORHiSPgVMXawiweGJlBw5dOkVJLY-licoBmBU/edit
+
 This is a vague brainstorm of all possible topics we could discuss on a future Pandas Development meeting. So go ahead and complement it with your ideas:
 
 - Take notes?
