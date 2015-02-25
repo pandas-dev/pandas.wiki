@@ -1,5 +1,6 @@
 This is a vague brainstorm of all possible topics we could discuss on a future Pandas Development meeting. So go ahead and complement it with your ideas:
 
+- Take notes?
 - Short introduction of ourselves
 - Some debatable PRs/issues that could need some more real-time discussion?
   - ``unique`` API: defined order or not? [#9346](https://github.com/pydata/pandas/issues/9346)
@@ -13,4 +14,4 @@ This is a vague brainstorm of all possible topics we could discuss on a future P
 - future vision, larger features we would want
   - an indexer for looking up nearest values? [#9258](https://github.com/pydata/pandas/issues/9258)
   - smoothing over the index/columns distinction (e.g., [#8162](https://github.com/pydata/pandas/issues/8162))
-
+- Do we want to do this more? On which time basis?
