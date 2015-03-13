@@ -31,7 +31,11 @@ git rebase upstream/master
 git fetch upstream
 git rebase --interactive upstream/master
 ```
-This tip allows you to rebase relative to `upstream/master` which allows you to do squash commits from the point at which your fork diverged from pandas upstream
+This tip allows you to rebase relative to `upstream/master` which allows you to do squash commits from the point at which your fork diverged from pandas upstream.  This can also be done with
+```sh
+git rebase -i HEAD~#
+```
+where # is the number of previous commits to combine.
 
 ### Pushing your changes and create a Pull Request (PR)
 
@@ -42,6 +46,11 @@ git push origin
 ```
 
 To create a PR from there, see https://help.github.com/articles/creating-a-pull-request
+
+To push subsequent commits to the remote repository from that branch use:
+```sh
+git push -f
+```
 
 ### working on top of a branch that might be rebased
 **NOTE: This *only* applies if you are working on a branch *other* than master, which could be rebased by its current owner.** If you're working off of a topic branch that might be rebased by others, you might want to keep closer track of where you started and the end of your commits so you can rebase painlessly.
