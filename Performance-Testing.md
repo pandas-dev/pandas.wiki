@@ -10,10 +10,10 @@ WARNING: `vbench` is not yet compatible with python3.
 New Dependencies
 ----------------
 
-* [`vbench`](https://github.com/pydata/vbench)
-* [`sqlalchemy`](https://pypi.python.org/pypi/SQLAlchemy)
-* [`gitpython`](https://pypi.python.org/pypi/GitPython/)
-* [`psutil`](https://pypi.python.org/pypi/psutil)
+* [`vbench`](https://github.com/pydata/vbench) -- pip install git+https://github.com/pydata/vbench
+* [`sqlalchemy`](https://pypi.python.org/pypi/SQLAlchemy) -- pip install sqlalchemy
+* [`gitpython`](https://pypi.python.org/pypi/GitPython/) -- pip install gitpython
+* [`psutil`](https://pypi.python.org/pypi/psutil) -- pip install psutil
 * [`affinity`](https://pypi.python.org/pypi/affinity)
 
 Also note that you need to have sqlite3 working with python.
@@ -72,7 +72,9 @@ If you are ever asked to run a vbench, change your directory to the root pandas 
 ./test_perf.sh -b master -t HEAD
 ```
 
-You can optionally restrict the run to certain files with the `-r` paramater.
+You can optionally restrict the run to certain files with the `-r` parameter which can take a regular expression.  Running the full test suite can take up to an hour and use up to 3GB of RAM.
+
+Usually it is sufficient to paste a subset of the results into the pull request to show that the committed changes to not cause any unexpected performance regressions.
 
 Troubleshooting
 ---------------
