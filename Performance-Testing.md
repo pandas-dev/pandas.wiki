@@ -62,8 +62,8 @@ except NameError:
     date_range = DateRange
 ```
 
-Pre-Pull Request
-----------------
+Running Tests Pre-Pull Request
+------------------------------
 
 Most contributors don't need to worry about writing a vbench or running the full suite against the project's entire history.
 If you are ever asked to run a vbench, change your directory to the root pandas directory and run
