@@ -48,15 +48,15 @@ cython is not required for installation from tarball/pypi (now also part of trav
 ### When releasing
 - Call a hold on master in the pre-release issue before you start.
 - Include a summary by contributor in release notes:
-  `git log v0.15.2.. --format='%an#%s' | grep -v Merge | gawk -F '#' '{ print "- " $1 }' | sort | uniq`
+  `git log v0.16.0.. --format='%an#%s' | grep -v Merge | gawk -F '#' '{ print "- " $1 }' | sort | uniq`
 - [OLD INCLUDE] Include a summary count of commits included in the release by contributor.
-  `git log v0.15.2.. --format='%an#%s' |  grep -v Merge | grep -Po '^.+?(?=#)' |sort | uniq -c | sort -nr`
+  `git log v0.16.0.. --format='%an#%s' |  grep -v Merge | grep -Po '^.+?(?=#)' |sort | uniq -c | sort -nr`
 - In release notes/whatsnew, update release date.
 - In `setup.py` update the version strings as needed and set `ISRELEASED=True`.
 - Make the RLS commit.
 - Tag the commit using an annotated tag. `git tag -a v0.16.0 -m "Version 0.16.0"` (this tags the latest commit which should be the RLS commit)
 - In `setup.py` update the version strings as needed and set `ISRELEASED=False`,
-setup up a new empty ``doc/v0.16.1.txt`` for the next expected version. and make a new
+setup up a new empty ``doc/v0.17.0.txt`` for the next expected version. and make a new
 commit to start the new cycle.
 - Double check everything. Once you push the commit there's no changing history.
 - Push the commits ``git push https://github.com/pydata/pandas.git master``
