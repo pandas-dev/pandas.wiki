@@ -20,6 +20,7 @@ The purpose is to allow the appropriate users to be 'cc-d' as needed in an easy 
   - @selasley 
 - Google BQ
   - @jacobschaer
+  - @sean-schaefer
 - Latex
   - @hayd 
   - @shoyer
