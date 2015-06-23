@@ -5,13 +5,10 @@ Not all functions are available between versions. It's important to write code t
 Before [#4384](https://github.com/pydata/pandas/pull/4384), `pandas` depended on the `2to3` tool to ensure that the codebase was Python 2 *and* 3 compatible. This is not the case anymore. That means that you should be careful about writing code that is Python 2 and Python 3 compatible. To that end, there are new internal functions that abstract away the details of the API changes between Python 2.6 - Python 3.X in 
 `pandas.util.compat` (which incorporates much of the `six` module).
 
-#### string handling/unicode/`u` literal/`u()`
-* Unicode strings: `u"some word"` --> `u("some word")`
+#### string handling/unicode
+* Unicode strings: `u"some word"` (no need to use ``compat.u``)
 * Checks for string types: `basestring` --> `compat.string_types`
 * Conversion to unicode (Python 3 this is just `str`): `unicode` --> `compat.text_type`
-
-The changes to unicode and literals in Python 3 are too broad to cover here. Basics: if you would create something like `u"some unicode string"`, instead you should import `u` and use `u("some unicode words")` instead. Check out the Python 3 docs for more on the changes.
-
 
 #### `range`, `zip`, `map`, `filter`, and `reduce`
 `range`, `zip`, `map`, and `filter` changed from producing `list`s to iterators in Python 3. For compatibility, you should generally import these functions from `pandas.compat`, which will mean that they use the iterator form in both Python 2 and Python 3. If you want the list form (i.e., `2.X` behavior, you can use `lrange`, `lzip`, `lmap`, and `lfilter`, which have the same call structure, but wrapped in the list constructor in Python 3. [reduce moved from builtins to `functools`]
