@@ -18,7 +18,7 @@ git remote add upstream git://github.com/pydata/pandas
 
 ### pull in the latest upstream changes without merging
 ```sh
-git fecth upstream master
+git fetch upstream master
 ```
 
 ### fetch changes from upstream and rebase off of latest upstream/master changes
