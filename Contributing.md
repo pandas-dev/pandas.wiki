@@ -1,1 +1,1 @@
-Pls refer to the Contributing Guilds in the pandas documentation [here](http://pandas.pydata.org/pandas-docs/stable/contributing.html)
+Please refer to the [Contributing Guilde](http://pandas.pydata.org/pandas-docs/stable/contributing.html) in the pandas documentation.
