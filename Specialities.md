@@ -18,6 +18,7 @@ The purpose is to allow the appropriate users to be 'cc-d' as needed in an easy 
 - CSV Parsers
   - @mdmueller
   - @selasley 
+  - @evanpw
 - Google BQ
   - @jacobschaer
   - @sean-schaefer
