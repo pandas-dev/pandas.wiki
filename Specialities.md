@@ -24,6 +24,7 @@ The purpose is to allow the appropriate users to be 'cc-d' as needed in an easy 
 - Google BQ
   - @jacobschaer
   - @sean-schaefer
+  - @parthea1
 - Latex
   - @hayd 
   - @shoyer
