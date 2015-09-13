@@ -19,6 +19,8 @@ The purpose is to allow the appropriate users to be 'cc-d' as needed in an easy 
   - @mdmueller
   - @selasley 
   - @evanpw
+- S3
+  - @stephen-hoover
 - Google BQ
   - @jacobschaer
   - @sean-schaefer
