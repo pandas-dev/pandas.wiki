@@ -6,9 +6,9 @@ The purpose is to allow the appropriate users to be 'cc-d' as needed in an easy 
 
 ### IO
 - JSON
-  - @Komnomnomnom
+  @Komnomnomnom
 - Stata
-  - @bashtage
+  @bashtage
 - HTML
   - @cpcloud 
 - msgpack
@@ -28,6 +28,7 @@ The purpose is to allow the appropriate users to be 'cc-d' as needed in an easy 
   - @jacobschaer
   - @sean-schaefer
   - @parthea1
+  - @aaront
 - Latex
   - @hayd 
   - @shoyer
