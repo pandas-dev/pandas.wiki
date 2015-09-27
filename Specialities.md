@@ -11,6 +11,8 @@ The purpose is to allow the appropriate users to be 'cc-d' as needed in an easy 
   - @bashtage
 - HTML
   - @cpcloud 
+- msgpack
+  - @kawochen 
 - Excel
   - @neirbowj
   - @jtratner 
