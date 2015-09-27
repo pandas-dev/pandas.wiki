@@ -6,105 +6,130 @@ The purpose is to allow the appropriate users to be 'cc-d' as needed in an easy 
 
 ### IO
 - JSON
-  @Komnomnomnom
+  * @Komnomnomnom
 
 - Stata
-  @bashtage
+  * @bashtage
 
 - HTML
-  - @cpcloud 
+  * @cpcloud
+ 
 - msgpack
-  - @kawochen 
+  * @kawochen 
+
 - Excel
-  - @neirbowj
-  - @jtratner 
-  - @jmcnamara
-  - @chris-b1  
+  * @neirbowj
+  * @jtratner 
+  * @jmcnamara
+  * @chris-b1  
+
 - CSV Parsers
-  - @mdmueller
-  - @selasley 
-  - @evanpw
+  * @mdmueller
+  * @selasley 
+  * @evanpw
+
 - S3
-  - @stephen-hoover
+  * @stephen-hoover
+
 - Google BQ
-  - @jacobschaer
-  - @sean-schaefer
-  - @parthea1
-  - @aaront
+  * @jacobschaer
+  * @sean-schaefer
+  * @parthea1
+  * @aaront
+
 - Latex
-  - @hayd 
-  - @shoyer
-- Yahoo/Options
+  * @hayd 
+  * @shoyer
+
+- Datareader
   - @dstephens99 
+
 - SQL
-  - @jorisvandenbossche 
-  - @danielballan 
-  - @hayd 
-  - @mangecoeur
-  - @artemyk 
+  * @jorisvandenbossche 
+  * @danielballan 
+  * @hayd 
+  * @mangecoeur
+  * @artemyk 
+
 - HDF5 / PyTables
-  - @jreback
+  * @jreback
 
 ### Timeseries
 - Timezone Fun
-  - @rockg 
-  - @ischwabacher 
-  - @adamgreenhall
+  * @rockg 
+  * @ischwabacher 
+  * @adamgreenhall
+
 - Offsets
-  - @bjonen 
-  - @cancan101
+  * @bjonen 
+  * @cancan101
+  * @sinhrks
+
 - tseries.Holidays
-  - @rockg
-  - @MichaelWS 
-  - @cancan101
+  * @rockg
+  * @MichaelWS 
+  * @cancan101
+
 - dateutil
-  - @dbew
+  * @dbew
  
 ### Top-level
 - Numeric / Algos
-  - @seth-p
-  - @behzadnouri 
-  - @jaimefrio 
+  * @seth-p
+  * @behzadnouri 
+  * @jaimefrio 
+
 - Docs
-  - @jorisvandenbossche 
+  * @jorisvandenbossche 
+
 - Visualization
-  - @sinhrks
-  - @TomAugspurger 
-  - @shoyer
-  - @onesandzeroes
+  * @sinhrks
+  * @TomAugspurger 
+  * @shoyer
+  * @onesandzeroes
 - Performance
-  - @immerrr
-  - @jreback  
-  - @bjonen 
+  * @immerrr
+  * @jreback  
+  * @bjonen
+  * @behzadnouri 
+ 
 - Output Formatting
-  - @onesandzeroes 
-  - @bjonen 
+  * @onesandzeroes 
+  * @bjonen 
 
 ### Internals
 - Internals
-  - @jreback
-  - @cpcloud 
-  - @jorisvandenbossche   
-  - @immerrr
-  - @shoyer
+  * @jreback
+  * @cpcloud 
+  * @jorisvandenbossche   
+  * @immerrr
+  * @shoyer
+  * @sinhrks
+
 - Categorical
-  - @JanSchulz
+  * @JanSchulz
+
 - Groupby
-  - @hayd 
-  - @jreback 
+  * @hayd 
+  * @jreback 
+
 - Indexing
-  - @immerrr
-  - @jreback
-  - @shoyer
+  * @immerrr
+  * @jreback
+  * @shoyer
+
 - Reshaping
-  - @hayd 
-  - @TomAugspurger 
-  - @sinhrks 
+  * @hayd 
+  * @TomAugspurger 
+  * @sinhrks 
+
 - replace
-  - @cpcloud 
+  * @cpcloud 
+
 - interpolate
-  - @TomAugspurger 
+  * @TomAugspurger 
+
 - Index/Series
-  - @sinhrks
-  - @jreback
-  - @shoyer
+  * @sinhrks
+  * @jreback
+  * @shoyer
