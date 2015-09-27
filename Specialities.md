@@ -7,8 +7,10 @@ The purpose is to allow the appropriate users to be 'cc-d' as needed in an easy 
 ### IO
 - JSON
   @Komnomnomnom
+
 - Stata
   @bashtage
+
 - HTML
   - @cpcloud 
 - msgpack
