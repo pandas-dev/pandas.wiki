@@ -42,7 +42,7 @@ The purpose is to allow the appropriate users to be 'cc-d' as needed in an easy 
   * @shoyer
 
 - Datareader
-  - @dstephens99 
+  - @davidastephens 
 
 - SQL
   * @jorisvandenbossche 
