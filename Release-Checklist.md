@@ -54,10 +54,12 @@ cython is not required for installation from tarball/pypi (now also part of trav
 - Include a summary by contributor in release notes:  
   `cat commits | gawk -F '#' '{ print "- " $1 }' | sort | uniq`
 - Stats
-  * Include a summary count of commits included in the release by contributor:  
-    `cat commits | gawk -F '#' '{ print $1 }' | sort | uniq -c | sort -nr`
+  * Number of authors:  
+    `cat commits | gawk -F '#' '{ print $1 }' | sort | uniq | wc -l`
   * Total commits:  
     `cat commits | gawk -F '#' '{ print $1 }'| wc -l`
+  * Include a summary count of commits included in the release by contributor:  
+    `cat commits | gawk -F '#' '{ print $1 }' | sort | uniq -c | sort -nr`
 - In release notes/whatsnew, update release date.
 - In `setup.py` update the version strings as needed and set `ISRELEASED=True`.
 - Make the RLS commit.
