@@ -2,8 +2,8 @@
 - clear the bug queue, move everything which will not be part of the release
 to a new milestone.
 - Make sure the builds are green across all platforms we monitor: linux, windows, 
-sparc (debian), and freebsd. 
-- Do a vbench comparison against previous releases to catch perf regressions.
+macosx. 
+- Do an asv comparison against previous releases to catch perf regressions.
 - Review Experimental features from previous releases and see what's
 ready to mark as stable. Update docstring/docs as necessary and document in
 release notes. Make sure Experimental features are documented as such 
@@ -45,7 +45,6 @@ cython is not required for installation from tarball/pypi (now also part of trav
   * [0.13rc1](http://groups.google.com/forum/#!searchin/pydata/pandas00.13.00release/pydata/OHutLByJvK0/_Y6pD66eefwJ)
   * [scipy 0.14rc](http://numpy-discussion.10968.n7.nabble.com/ANN-Scipy-0-14-0-release-candidate-1-td37231.html)
   * [numpy 1.6rc](http://groups.google.com/forum/#!topic/numpy/AT3nOQAK5l4)
-- push an ``ISRELEASED=False`` commit
 
 ### When releasing
 - Call a hold on master in the pre-release issue before you start.
@@ -55,11 +54,8 @@ cython is not required for installation from tarball/pypi (now also part of trav
   `cat commits | gawk -F '#' '{ print "- " $1 }' | sort | uniq`
 - Stats run [release_stats.sh](https://github.com/pydata/pandas/blob/master/release_stats.sh)
 - In release notes/whatsnew, update release date.
-- In `setup.py` update the version strings as needed and set `ISRELEASED=True`.
-- Make the RLS commit.
-- Tag the commit using an annotated tag. `git tag -a v0.16.2 -m "Version 0.16.2"` (this tags the latest commit which should be the RLS commit)
-- In `setup.py` update the version strings as needed and set `ISRELEASED=False`,
-setup up a new empty ``doc/v0.17.0.txt`` for the next expected version. and make a new
+- Tag using an annotated tag. `git tag -a v0.17.0 -m "Version 0.17.0"`
+- Setup up a new empty ``doc/v0.17.1.txt`` for the next expected version. and make a new
 commit to start the new cycle.
 - Double check everything. Once you push the commit there's no changing history.
 - Push the commits ``git push https://github.com/pydata/pandas.git master``
