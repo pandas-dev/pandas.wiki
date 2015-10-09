@@ -77,6 +77,7 @@ commit to start the new cycle.
   - ``git checkout <lastest_version>``
   - ``python setup.py sdist --formats=zip,gztar upload``.
   - It may be necessary to first register, ``python setup.py register``, which creates the ``.pypirc`` permissions file.
+  - you can use ``twine`` to upload all of the wheels
   - Hide the release until the windows binaries are available, then show it.
 - Upload binaries/wheels (when available) to PyPi & github.
 - Close the Milestone on github
