@@ -25,6 +25,6 @@ git merge branch
 git push upstream master
 ```
 
-It should just be a fast forward merge. Don't force push to master. Note the merge commit hash and link to it when closing the pull request with a "Merged via <commit hash>"
+It should just be a fast forward merge. Don't force push to master. Note the merge commit hash and link to it when closing the pull request with a "Merged via `<commit hash>`"
 
-You'll only want to use method this for small changes like a typo in the docstring.
+You'll only want to use this method for small changes like a typo in the docstring.
