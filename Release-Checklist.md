@@ -13,7 +13,7 @@ run a spellcheck.
 - Run a full doc build and make sure everything is clean: 
   `./make.py clean; ./make.py; ./make.py zip_html;  ./make.py latex_forced`
   Check the output, check whatsnew and release.rst for formatting errors.
-- run `python setup.py sdist`, uninstall cython and make a test install of the tarball to ensure
+- run `build_dist`, uninstall cython and make a test install of the tarball to ensure
 cython is not required for installation from tarball/pypi (now also part of travis scripts, but check).
 - Open a pre-release issue and mention related parties. Send a headsup to pandas-dev.
   This should be at least a few days to a week before the release.
@@ -73,11 +73,10 @@ commit to start the new cycle.
 - Make sure the pdf and zipped HTML links on the documentation front page are available.
   - Check that the version string are correct. 
   - check that the pdf bookmarks are correct (latex requires multiple passes).
-- Create and upload to PyPi
-  - ``git checkout <lastest_version>``
-  - ``python setup.py clean sdist --formats=zip,gztar upload``.
-  - It may be necessary to first register, ``python setup.py register``, which creates the ``.pypirc`` permissions file.
-  - you can use ``twine`` to upload all of the wheels
+- Create, this generates a ``dist/`` with the built *.c and files
+  - ``build_dist.sh``.
+- Upload
+  - you can use ``twine`` to upload tarballs and all of the wheels
   - Hide the release until the windows binaries are available, then show it.
 - Upload binaries/wheels (when available) to PyPi & github.
 - Close the Milestone on github
