@@ -13,7 +13,7 @@ run a spellcheck.
 - Run a full doc build and make sure everything is clean: 
   `./make.py clean; ./make.py; ./make.py zip_html;  ./make.py latex_forced`
   Check the output, check whatsnew and release.rst for formatting errors.
-- run `build_dist`, uninstall cython and make a test install of the tarball to ensure
+- run ``build_dist.sh``, uninstall cython and make a test install of the tarball to ensure
 cython is not required for installation from tarball/pypi (now also part of travis scripts, but check).
 - Open a pre-release issue and mention related parties. Send a headsup to pandas-dev.
   This should be at least a few days to a week before the release.
