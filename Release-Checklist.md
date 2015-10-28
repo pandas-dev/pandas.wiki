@@ -75,7 +75,6 @@ commit to start the new cycle.
   - check that the pdf bookmarks are correct (latex requires multiple passes).
 - Create and upload to PyPi
   - ``git checkout <lastest_version>``
-  - ``make clean``
   - ``python setup.py sdist --formats=zip,gztar upload``.
   - It may be necessary to first register, ``python setup.py register``, which creates the ``.pypirc`` permissions file.
   - you can use ``twine`` to upload all of the wheels
