@@ -76,7 +76,7 @@ commit to start the new cycle.
 - Create, this generates a ``dist/`` with the built *.c and files
   - ``build_dist.sh``.
 - Upload
-  - you can use ``twine`` to upload tarballs and all of the wheels
+  - you can use ``twine upload *`` to upload tarballs and all of the wheels
   - Hide the release until the windows binaries are available, then show it.
 - Upload binaries/wheels (when available) to PyPi & github.
 - Close the Milestone on github
