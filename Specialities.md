@@ -10,6 +10,7 @@ The purpose is to allow the appropriate users to be 'cc-d' as needed in an easy 
 
 - Stata
   * @bashtage
+  * @kshedden 
 
 - HTML
   * @cpcloud
