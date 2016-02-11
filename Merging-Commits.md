@@ -3,7 +3,7 @@ The repository includes `scripts/merge-py.py`, which will cherry-pick and squash
 Run the script with
 
 ```bash
-python2 script/merge-pr.py
+python2 scripts/merge-py.py
 ```
 
 and provide the pull request number you are merging.
