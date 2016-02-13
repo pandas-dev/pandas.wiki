@@ -29,8 +29,8 @@ cython is not required for installation from tarball/pypi (now also part of trav
   * refresh the server: ``python upload.py`` (it should update almost immediately)
 
 ### Release candidate
-- Make a commit with 'RLS: v0.y.zrc1'.
-- Tag the commit using an annotated tag. `git tag -a v0.y.zrc1 -m "Version 0.y.zrc1`
+- Make an empty commit: `git commit --allow -empty -m 'RLS: v0.18.0rc1'`
+- Tag the commit using an annotated tag. `git tag -a v0.18.0rc1 -m "Version 0.18.0rc1"
 - push the RLS commit!
 - Push the tag! ``git push --tags https://github.com/pydata/pandas.git master``.
 - ``build_dist.sh`` & generate windows binaries. / generate conda packages
@@ -49,13 +49,14 @@ cython is not required for installation from tarball/pypi (now also part of trav
 ### When releasing
 - Call a hold on master in the pre-release issue before you start.
 - Get commits since last release:  
-  `git log v0.16.2.. --format='%an#%s' | grep -v Merge > commits`
+  `git log v0.17.1.. --format='%an#%s' | grep -v Merge > commits`
 - Include a summary by contributor in release notes:  
   `cat commits | gawk -F '#' '{ print "- " $1 }' | sort | uniq`
 - Stats run [release_stats.sh](https://github.com/pydata/pandas/blob/master/release_stats.sh)
 - In release notes/whatsnew, update release date.
-- Tag using an annotated tag. `git tag -a v0.17.0 -m "Version 0.17.0"`
-- Setup up a new empty ``doc/v0.17.1.txt`` for the next expected version. and make a new
+- Make an empty commit: `git commit --allow -empty -m 'RLS: v0.18.0'`
+- Tag using an annotated tag. `git tag -a v0.18.0 -m "Version 0.18.0"`
+- Setup up a new empty ``doc/v0.18.1.txt`` for the next expected version. and make a new
 commit to start the new cycle.
 - Double check everything. Once you push the commit there's no changing history.
 - Push the commits ``git push https://github.com/pydata/pandas.git master``
