@@ -1,1 +1,1 @@
-testing
+numpy/scipy page to steal things: https://github.com/scipy/scipy/wiki/GSoC-2016-project-ideas
