@@ -26,6 +26,7 @@
 - [Pandas Development FAQ](/pydata/pandas/wiki/Pandas-Development-FAQ)
 - [Windows](/pydata/pandas/wiki/Building-On-Windows)
 - [Specialities](https://github.com/pydata/pandas/wiki/Specialities)
+- [Google Summer of Code](https://github.com/pydata/pandas/wiki/Google-Summer-of-Code)
 
 ### For maintainers
 - [Merging Commits](/pydata/pandas/wiki/Merging-Commits)
