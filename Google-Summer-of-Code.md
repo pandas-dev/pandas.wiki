@@ -45,3 +45,5 @@ Start on your proposal early, post a draft to the mailing list and iterate based
 - support for non-ns dtypes
 
 ## pd.String dtype
+
+## unit dtype / support
