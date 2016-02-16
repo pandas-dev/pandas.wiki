@@ -24,8 +24,6 @@ Start on your proposal early, post a draft to the mailing list and iterate based
 
 # Projects
 
-## libpandas refactor
-
 ## sparse enhancement / fixes
 
 ## IO
@@ -56,3 +54,6 @@ Start on your proposal early, post a draft to the mailing list and iterate based
 
 ## Advanced level bug fixes / enhancements
 [here](https://github.com/pydata/pandas/issues?q=is%3Aopen+is%3Aissue+label%3A%22Difficulty+Advanced%22)
+
+## libpandas refactor
+internal refactor of pandas preserving the user-facing API and the developer API (numpy). requires a deep knowledge of c++ and pandas internals.
