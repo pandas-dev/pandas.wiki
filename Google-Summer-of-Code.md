@@ -25,57 +25,97 @@ Start on your proposal early, post a draft to the mailing list and iterate based
 # Projects
 
 ## sparse enhancement / fixes
-- implement some missing features in sparse, see [here](https://github.com/pydata/pandas/issues?q=is%3Aopen+is%3Aissue+label%3ASparse)
-- intermediate level project
+| **Difficulty** | **Involves**  |
+| ------------- | -------------- |
+| Intermediate | python, cython| 
+implement some missing features in sparse, see [here](https://github.com/pydata/pandas/issues?q=is%3Aopen+is%3Aissue+label%3ASparse)
 
 ## weights support in most stat functions
-- see issue [here](https://github.com/pydata/pandas/issues/10030)
-- basically adding a ``weights`` arg for things like ``.mean``, etc.
-- can be a beginner level project, requires python and some cython knowledge
+| **Difficulty** | **Involves**  |
+| ------------- | -------------- |
+| Novice | python, cython| 
+see issue [here](https://github.com/pydata/pandas/issues/10030), basically adding a ``weights`` arg for things like ``.mean``, etc.
 
 ## IO
+| **Difficulty** | **Involves**  |
+| ------------- | -------------- |
+| Intermediate | python, cython, cyavor, parquet-cpp | 
 adding input-output connectors & support for ``to_*`` and ``from_*`` for these binary formats (to use existing libraries to actually read/write; this item is for integration/shipping within pandas). requires some knowledge of the outside library and a bit of pandas internals.
 - avro support
 - parquet support
 - BSON?
 
 ## numba
+| **Difficulty** | **Involves**  |
+| ------------- | -------------- |
+| Intermediate | python, cython, numba | 
 - construction of a general interface (possibly via a ``numba`` extension), to allow automatic direction of code to ``numba`` via ``.apply``
 - use Ahead-of-time to generate code for groupby (and other algos), rather than direct templating
 - requires some pandas internal knowledge as well as familiarity with ``numba``
 
 ## period
+| **Difficulty** | **Involves**  |
+| ------------- | -------------- |
+| Advanced | python, cython | 
 - implement as sub-class of ``IntervalIndex``
 - make a first class extension dtype
 - deep knowledge of pandas internals is needed
 
 ## datetime
+| **Difficulty** | **Involves**  |
+| ------------- | -------------- |
+| Advanced | python, cython | 
 - support for non-ns dtypes
 - deep knowledge of pandas internals is needed. helpful to understand ``numpy`` dtype mechanisms.
 
 ## ``pd.String`` dtype
+| **Difficulty** | **Involves**  |
+| ------------- | -------------- |
+| Advanced | python, cython | 
 - construct a new dtype to support string operations (moved from ``object``)
 - understanding of ``Categorical`` is required
 - deep knowledge of pandas internals is needed. helpful to understand ``numpy`` dtype mechanisms.
 
 ## enhance meta-data propogation
-- allow more meta-data to be attached to pandas objects and propogate in the common cases
+| **Difficulty** | **Involves**  |
+| ------------- | -------------- |
+| Advanced | python | 
+allow more meta-data to be attached to pandas objects and propogate in the common cases
 
 ## ``Panel`` / ``xarray`` integration
+| **Difficulty** | **Involves**  |
+| ------------- | -------------- |
+| Intermediate | python, pandas, xarray | 
 - flesh out additional features that are needed to fully support ``Panel`` operations and implement in ``xarray``.
 - see if can port some selected operations from ``xarray`` back to pandas.
 
 ## unit dtype / support
+| **Difficulty** | **Involves**  |
+| ------------- | -------------- |
+| Intermediate | python, pandas, matplotlib | 
 - deep knowledge of pandas internals is needed. helpful to understand ``numpy`` dtype mechanisms.
+- collaboration with ``matplotlib`` is possible here
 
 ## Novice level bug fixes / enhancements
+| **Difficulty** | **Involves**  |
+| ------------- | -------------- |
+| Novice | python, pandas | 
 [here](https://github.com/pydata/pandas/issues?q=is%3Aopen+is%3Aissue+label%3A%22Difficulty+Novice%22)
 
 ## Intermediate level bug fixes / enhancements
+| **Difficulty** | **Involves**  |
+| ------------- | -------------- |
+| Novice | python, pandas | 
 [here](https://github.com/pydata/pandas/issues?q=is%3Aopen+is%3Aissue+label%3A%22Difficulty+Intermediate%22)
 
 ## Advanced level bug fixes / enhancements
+| **Difficulty** | **Involves**  |
+| ------------- | -------------- |
+| Advanced | python, pandas, cython | 
 [here](https://github.com/pydata/pandas/issues?q=is%3Aopen+is%3Aissue+label%3A%22Difficulty+Advanced%22)
 
 ## libpandas refactor
+| **Difficulty** | **Involves**  |
+| ------------- | -------------- |
+| Advanced| python, pandas, c++ | 
 internal refactor of pandas preserving the user-facing API and the developer API (numpy). requires a deep knowledge of c++ and pandas internals.
