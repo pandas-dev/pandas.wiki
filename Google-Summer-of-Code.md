@@ -27,24 +27,39 @@ Start on your proposal early, post a draft to the mailing list and iterate based
 ## sparse enhancement / fixes
 
 ## IO
+adding input-output connectors & support for ``to_*`` and ``from_*`` for these binary formats (to use existing libraries to actually read/write; this item is for integration/shipping within pandas). requires some knowledge of the outside library and a bit of pandas internals.
 - avro support
 - parquet support
 - BSON?
 
 ## numba
-- general interface
-- use AOT to generate code for groupby (and other algos), rather than direct templating
+- construction of a general interface (possibly via a ``numba`` extension), to allow automatic direction of code to ``numba`` via ``.apply``
+- use Ahead-of-time to generate code for groupby (and other algos), rather than direct templating
+- requires some pandas internal knowledge as well as familiarity with ``numba``
 
 ## period
-- implement as sub-class of IntervalIdex
+- implement as sub-class of ``IntervalIndex``
 - make a first class extension dtype
+- deep knowledge of pandas internals is needed
 
 ## datetime
 - support for non-ns dtypes
+- deep knowledge of pandas internals is needed. helpful to understand ``numpy`` dtype mechanisms.
 
-## pd.String dtype
+## ``pd.String`` dtype
+- construct a new dtype to support string operations (moved from ``object``)
+- understanding of ``Categorical`` is required
+- deep knowledge of pandas internals is needed. helpful to understand ``numpy`` dtype mechanisms.
+
+## enhance meta-data propogation
+- allow more meta-data to be attached to pandas objects and propogate in the common cases
+
+## ``Panel`` / ``xarray`` integration
+- flesh out additional features that are needed to fully support ``Panel`` operations and implement in ``xarray``.
+- see if can port some selected operations from ``xarray`` back to pandas.
 
 ## unit dtype / support
+- deep knowledge of pandas internals is needed. helpful to understand ``numpy`` dtype mechanisms.
 
 ## Novice level bug fixes / enhancements
 [here](https://github.com/pydata/pandas/issues?q=is%3Aopen+is%3Aissue+label%3A%22Difficulty+Novice%22)
