@@ -25,6 +25,13 @@ Start on your proposal early, post a draft to the mailing list and iterate based
 # Projects
 
 ## sparse enhancement / fixes
+- implement some missing features in sparse, see [here](https://github.com/pydata/pandas/issues?q=is%3Aopen+is%3Aissue+label%3ASparse)
+- intermediate level project
+
+## weights support in most stat functions
+- see issue [here](https://github.com/pydata/pandas/issues/10030)
+- basically adding a ``weights`` arg for things like ``.mean``, etc.
+- can be a beginner level project, requires python and some cython knowledge
 
 ## IO
 adding input-output connectors & support for ``to_*`` and ``from_*`` for these binary formats (to use existing libraries to actually read/write; this item is for integration/shipping within pandas). requires some knowledge of the outside library and a bit of pandas internals.
