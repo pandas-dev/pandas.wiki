@@ -1,5 +1,3 @@
-numpy/scipy page to steal things: https://github.com/scipy/scipy/wiki/GSoC-2016-project-ideas
-
 # Introduction
 
 This is the GSoC'16 ideas page for pandas. pandas is a Python package providing fast, flexible, and expressive data structures designed to make working with “relational” or “labeled” data both easy and intuitive. It aims to be the fundamental high-level building block for doing practical, real world data analysis in Python. Additionally, it has the broader goal of becoming the most powerful and flexible open source data analysis / manipulation tool available in any language. It has become a centerpiece of the PyData stack.
