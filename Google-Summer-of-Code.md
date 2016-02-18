@@ -41,23 +41,23 @@ see issue [here](https://github.com/pydata/pandas/issues/10030), basically addin
 | ------------- | -------------- |
 | Intermediate | python, cython, cyavor, parquet-cpp | 
 Adding input-output connectors & support for ``to_*`` and ``from_*`` for these binary formats (to use existing libraries to actually read/write; this item is for integration/shipping within pandas). requires some knowledge of the outside library and a bit of pandas internals. These libraries will pandas interact better with some of the big data eco-system. These could be done as multiple independent projects.
-1) avro support
-2) parquet support
-3) BSON?
+- avro support
+- parquet support
+- BSON?
 
 ## numba
 | **Difficulty** | **Involves**  |
 | ------------- | -------------- |
 | Intermediate | python, cython, numba | 
-1) Construction of a general interface (possibly via a ``numba`` extension), to allow automatic direction of code to ``numba`` via ``.apply``s.
-2) Ahead-of-time to generate code for groupby (and other algos), rather than direct templating. These are two separate projects and requires some pandas internal knowledge as well as familiarity with ``numba``
+- Construction of a general interface (possibly via a ``numba`` extension), to allow automatic direction of code to ``numba`` via ``.apply``s.
+- Ahead-of-time to generate code for groupby (and other algos), rather than direct templating. These are two separate projects and requires some pandas internal knowledge as well as familiarity with ``numba``
 
 ## period
 | **Difficulty** | **Involves**  |
 | ------------- | -------------- |
 | Advanced | python, cython | 
-1) implement as sub-class of ``IntervalIndex``
-2) make an extension dtype, and integrate as a first class object in the pandas.
+- Implement as sub-class of ``IntervalIndex``
+- Make an extension dtype, and integrate as a first class object in the pandas.
 A pretty deep knowledge of pandas internals is needed. This could actually be two separate somewhat independent projects.
 
 ## datetime
