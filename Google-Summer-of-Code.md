@@ -40,10 +40,11 @@ see issue [here](https://github.com/pydata/pandas/issues/10030), basically addin
 | **Difficulty** | **Involves**  |
 | ------------- | -------------- |
 | Intermediate | python, cython, cyavor, parquet-cpp | 
-Adding input-output connectors & support for ``to_*`` and ``from_*`` for these binary formats (to use existing libraries to actually read/write; this item is for integration/shipping within pandas). requires some knowledge of the outside library and a bit of pandas internals. These libraries will pandas interact better with some of the big data eco-system. These could be done as multiple independent projects.
+Adding input-output connectors & support for ``to_*`` and ``from_*`` for these binary formats (to use existing libraries to actually read/write; this item is for integration/shipping within pandas). Requires some knowledge of the outside library and a bit of pandas internals. These libraries will allow pandas to interact better with some of the big data eco-system. These could be done as multiple independent projects.
 - avro support
 - parquet support
 - BSON?
+- RData
 
 ## numba
 | **Difficulty** | **Involves**  |
