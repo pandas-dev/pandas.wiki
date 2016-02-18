@@ -1,6 +1,8 @@
 # Introduction
 
-This is the GSoC'16 ideas page for pandas. pandas is a Python package providing fast, flexible, and expressive data structures designed to make working with “relational” or “labeled” data both easy and intuitive. It aims to be the fundamental high-level building block for doing practical, real world data analysis in Python. Additionally, it has the broader goal of becoming the most powerful and flexible open source data analysis / manipulation tool available in any language. It has become a centerpiece of the PyData stack.
+This is the GSoC'16 ideas page for pandas.
+
+pandas is a Python package providing fast, flexible, and expressive data structures designed to make working with “relational” or “labeled” data both easy and intuitive. It aims to be the fundamental high-level building block for doing practical, real world data analysis in Python. Additionally, it has the broader goal of becoming the most powerful and flexible open source data analysis / manipulation tool available in any language. It has become a centerpiece of the PyData stack.
 
 This page lists a number of ideas for Google Summer of Code projects for pandas, plus gives some pointers for potential GSoC students on how to get started with contributing and putting together their application.
 
@@ -18,7 +20,7 @@ We expect from students that they're at least comfortable with Python (intermedi
 
 Potential candidates should to take a look at the guidelines on how to contribute to pandas, see the documentations [here](http://pandas.pydata.org/pandas-docs/stable/contributing.html). Making a small enhancement/bugfix/documentation fix/etc (does not need to be related to your proposal) to pandas before applying for the GSoC is a requirement from the PSF; it can help you get some idea how things would work during the GSoC.
 
-Start on your proposal early, post a draft to the mailing list and iterate based on the feedback you receive. This will not only improve the quality of your proposal, but also help you find a suitable mentor.
+Start on your proposal early, post a draft to the [mailing list](https://groups.google.com/forum/#!forum/pydata) and iterate based on the feedback you receive. This will not only improve the quality of your proposal, but also help you find a suitable mentor.
 
 # Projects
 
