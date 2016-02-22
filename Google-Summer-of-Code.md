@@ -28,7 +28,7 @@ Start on your proposal early, post a draft to the [mailing list](https://groups.
 | **Difficulty** | **Involves**  |
 | ------------- | -------------- |
 | Intermediate | python, cython, c, c++| 
-Add ``to_r_data_set``, ``from_r_data_set`` or similar, a performant interface to reading/writing R datasets directly (to/from disk). Some references [here](https://github.com/ahvigil/picklr), and [here](https://github.com/JuliaStats/DataFrames.jl/blob/master/src/RDA.jl), and [here](https://github.com/WizardMac/ReadStat), and a conversation [here](https://twitter.com/gvwilson/status/700425965130928128). Couple of issues to deal with. ``picklr`` is not license compatible, though uses ``xdr`` which would be nice as its a built in python module. Whereas ``ReadStat`` would need substantial wrapping. Might be easy to translate the julia code almost directly to cython.
+Add ``to_r_data_set``, ``from_r_data_set`` or similar, a performant interface to reading/writing R datasets directly (to/from disk). Some references [here](https://github.com/ahvigil/picklr), and [here](https://github.com/JuliaStats/DataFrames.jl/blob/master/src/RDA.jl), and [here](https://github.com/WizardMac/ReadStat), and conversations [here](https://twitter.com/gvwilson/status/700425965130928128) and [here](https://stat.ethz.ch/pipermail/r-devel/2007-August/046724.html). Couple of issues to deal with. ``picklr`` is not license compatible, though uses ``xdr`` which would be nice as its a built in python module. Whereas ``ReadStat`` would need substantial wrapping. Might be easy to translate the julia code almost directly to cython.
 
 ## sparse enhancement / fixes
 | **Difficulty** | **Involves**  |
