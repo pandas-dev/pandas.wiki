@@ -12,7 +12,7 @@ Pandas participates in GSoC 2016 under the umbrella of Python Software Foundatio
 
 PSF student guidelines: http://wiki.python.org/moin/SummerOfCode/Expectations
 
-Advice on writing a proposal (written with the Mailman project in mind, but generally applicable)
+Advice on writing a proposal (written with the Mailman project in mind, but generally applicable): http://wiki.list.org/DEV/SPAM
 
 We expect from students that they're at least comfortable with Python (intermediate level). Some projects may also require Cython or C/C++ skills. Knowing how to use Git is also important; this can be learned before the official start of GSoC if needed though.
 
