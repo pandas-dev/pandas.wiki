@@ -71,7 +71,7 @@ A pretty deep knowledge of pandas internals is needed. This could actually be tw
 | **Difficulty** | **Involves**  |
 | ------------- | -------------- |
 | Advanced | python, cython | 
-Support for non-ns dtypes. This requires deep knowledge of pandas internals is needed. It would be helpful to understand ``numpy`` dtype mechanisms.
+Support for non-ns dtypes. This requires deep knowledge of pandas internals is needed. It would be helpful to understand ``numpy`` dtype mechanisms. A master issue is [here](https://github.com/pydata/pandas/issues/12480)
 
 ## ``pd.String`` dtype
 | **Difficulty** | **Involves**  |
