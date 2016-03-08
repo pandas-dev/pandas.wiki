@@ -59,6 +59,7 @@ cython is not required for installation from tarball/pypi (now also part of trav
 - Tag using an annotated tag. `git tag -a v0.18.0 -m "Version 0.18.0"`
 - Setup up a new empty ``doc/v0.18.1.txt`` for the next expected version. and make a new
 commit to start the new cycle.
+- Update for new version strings in ``ci/appveyor.recipe/meta.yaml``
 - Double check everything. Once you push the commit there's no changing history.
 - Push the commits ``git push https://github.com/pydata/pandas.git master``
 - Push the tag! ``git push --tags https://github.com/pydata/pandas.git master``. 
