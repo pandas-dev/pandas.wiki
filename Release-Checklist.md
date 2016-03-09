@@ -37,6 +37,7 @@ cython is not required for installation from tarball/pypi (now also part of trav
 - Create a new github release: https://github.com/pydata/pandas/releases, and upload
 - Send out a release candidate announcement similar to below (except for the python-announce list)
 - Samples:
+  * [0.18rc2](https://groups.google.com/forum/#!topic/pydata/XiyF7kpozqk)
   * [0.18rc1](https://groups.google.com/forum/#!topic/pydata/izaTcjLmY1g)
   * [0.17rc2](https://groups.google.com/forum/#!topic/pydata/k03SQiBG3jc)
   * [0.17rc1](https://groups.google.com/forum/#!topic/pydata/xeJWmewJboA)
