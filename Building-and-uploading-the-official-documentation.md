@@ -39,7 +39,8 @@ xlrd
 xlwt
 xlsxwriter
 sqlalchemy
-  ```
+statsmodels
+```
 
 ### Checkout the released version
 
