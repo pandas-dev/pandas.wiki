@@ -56,7 +56,7 @@ cython is not required for installation from tarball/pypi (now also part of trav
   `cat commits | gawk -F '#' '{ print "- " $1 }' | sort | uniq`
 - Stats run [release_stats.sh](https://github.com/pydata/pandas/blob/master/release_stats.sh)
 - In release notes/whatsnew, update release date.
-- Make an empty commit: `git commit --allow -empty -m 'RLS: v0.18.0'`
+- Make an empty commit: `git commit --allow-empty -m "RLS: v0.18.0"`
 - Tag using an annotated tag. `git tag -a v0.18.0 -m "Version 0.18.0"`
 - Setup up a new empty ``doc/v0.18.1.txt`` for the next expected version. and make a new
 commit to start the new cycle.
