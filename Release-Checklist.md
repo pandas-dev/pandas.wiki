@@ -58,9 +58,6 @@ cython is not required for installation from tarball/pypi (now also part of trav
 - In release notes/whatsnew, update release date.
 - Make an empty commit: `git commit --allow-empty -m "RLS: v0.18.0"`
 - Tag using an annotated tag. `git tag -a v0.18.0 -m "Version 0.18.0"`
-- Setup up a new empty ``doc/v0.18.1.txt`` for the next expected version. and make a new
-commit to start the new cycle.
-- Update for new version strings in ``ci/appveyor.recipe/meta.yaml``
 - Double check everything. Once you push the commit there's no changing history.
 - Push the commits ``git push https://github.com/pydata/pandas.git master``
 - Push the tag! ``git push --tags https://github.com/pydata/pandas.git master``. 
@@ -84,6 +81,11 @@ commit to start the new cycle.
   - Hide the release until the windows binaries are available, then show it.
 - Upload binaries/wheels (when available) to PyPi & github.
 - Close the Milestone on github
+
+### Start the new cycle
+- Setup up a new empty ``doc/v0.18.1.txt`` for the next expected version. and make a new
+commit to start the new cycle.
+- Update for new version strings in ``ci/appveyor.recipe/meta.yaml``
 
 ### Update pandas-website
 - clone ``pandas-website``
