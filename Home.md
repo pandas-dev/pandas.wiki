@@ -1,4 +1,4 @@
-### External links.
+### External links
 - [Website](http://pandas.pydata.org/)
 - [Stable Version Docs](http://pandas.pydata.org/pandas-docs/stable) | [What's new](http://pandas.pydata.org/pandas-docs/stable/whatsnew.html) | [API reference](http://pandas.pydata.org/pandas-docs/stable/api.html)
 - [Devel Version Docs](http://pandas.pydata.org/pandas-docs/dev) | [What's new](http://pandas.pydata.org/pandas-docs/dev/whatsnew.html) 
