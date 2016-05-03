@@ -53,21 +53,21 @@ cython is not required for installation from tarball/pypi (now also part of trav
 
 #### Update documentation
 - Get commits since last release:  
-  `git log v0.18.0.. --format='%an#%s' | grep -v Merge > commits`
+  `git log v0.18.1.. --format='%an#%s' | grep -v Merge > commits`
 - Include a summary by contributor in release notes:  
   `cat commits | gawk -F '#' '{ print "- " $1 }' | sort | uniq`
 - Stats run [release_stats.sh](https://github.com/pydata/pandas/blob/master/release_stats.sh)
 - In release notes/whatsnew, update release date.
 
 #### Tagging
-- Make an empty commit: `git commit --allow-empty -m "RLS: v0.18.1"`
-- Tag using an annotated tag. `git tag -a v0.18.1 -m "Version 0.18.1"`
+- Make an empty commit: `git commit --allow-empty -m "RLS: v0.18.2"`
+- Tag using an annotated tag. `git tag -a v0.18.2 -m "Version 0.18.2"`
 
 #### Testing
 ```
-conda create -n pandas_0.18.1_test python=2.7 pandas nose
-conda install -n pandas_0.18.1_test `(conda build conda.recipe --numpy 1.11 --python 2.7 -q --output)`
-source activate pandas_0.18.1_test
+conda create -n pandas_0.18.2_test python=2.7 pandas nose
+conda install -n pandas_0.18.2_test `(conda build conda.recipe --numpy 1.11 --python 2.7 -q --output)`
+source activate pandas_0.18.2_test
 import pandas as pd
 pd.test()
 ```
