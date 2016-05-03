@@ -64,8 +64,13 @@ cython is not required for installation from tarball/pypi (now also part of trav
 - Tag using an annotated tag. `git tag -a v0.18.1 -m "Version 0.18.1"`
 
 #### Testing
-- check ``pd.test()`` is clean (as this will use the released version)
-- ``conda build conda.recipe --numpy 1.11 --python 2.7``; install and test.
+```
+conda create -n pandas_0.18.1_test python=2.7 pandas nose
+conda install -n pandas_0.18.1_test `(conda build conda.recipe --numpy 1.11 --python 2.7 -q --output)`
+source activate pandas_0.18.1_test
+import pandas as pd
+pd.test()
+```
 - verify testing on windows
 - Double check everything. Once you push the commit there's no changing history.
 
