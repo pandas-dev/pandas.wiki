@@ -93,14 +93,16 @@ cython is not required for installation from tarball/pypi (now also part of trav
   - you can use ``twine upload *`` to upload tarballs and all of the wheels
   - Hide the release until the windows binaries are available, then show it.
 - Upload binaries/wheels (when available) to PyPi & github.
+
+#### Finish
 - Close the Milestone on github
 
-### Start the new cycle
+#### Start the new cycle
 - Setup up a new empty ``doc/v0.18.2.txt`` for the next expected version. and make a new
 commit to start the new cycle.
 - Update for new version strings in ``ci/appveyor.recipe/meta.yaml``
 
-### Update pandas-website
+#### Update pandas-website
 - clone ``pandas-website``
 - update ``_static\pydata\layout.html`` to include the new versions
 - update ``index.rst`` to highlite the new release
@@ -110,7 +112,7 @@ commit to start the new cycle.
 - build the docs ``python make.py html``
 - restart web service ``python upload.py`` from ``~/www``
 
-### The announcement
+#### The announcement
 - Make sure everything is in place
   - pypi binaries for windows, mac wheels, source
   - docs built and published
