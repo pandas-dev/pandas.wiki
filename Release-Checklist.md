@@ -50,18 +50,31 @@ cython is not required for installation from tarball/pypi (now also part of trav
 
 ### When releasing
 - Call a hold on master in the pre-release issue before you start.
+
+#### Update documentation
 - Get commits since last release:  
   `git log v0.18.0.. --format='%an#%s' | grep -v Merge > commits`
 - Include a summary by contributor in release notes:  
   `cat commits | gawk -F '#' '{ print "- " $1 }' | sort | uniq`
 - Stats run [release_stats.sh](https://github.com/pydata/pandas/blob/master/release_stats.sh)
 - In release notes/whatsnew, update release date.
+
+#### Tagging
 - Make an empty commit: `git commit --allow-empty -m "RLS: v0.18.1"`
 - Tag using an annotated tag. `git tag -a v0.18.1 -m "Version 0.18.1"`
+
+#### Testing
+- check ``pd.test()`` is clean (as this will use the released version)
+- ``conda build conda.recipe``; install and test.
+- verify testing on windows
 - Double check everything. Once you push the commit there's no changing history.
+
+#### Push
 - Push the commits ``git push https://github.com/pydata/pandas.git master``
 - Push the tag! ``git push --tags https://github.com/pydata/pandas.git master``. 
-- This will cause a new release on [github](https://github.com/pydata/pandas/releases), which will cause folks (grokhle) to create the windows binaries and (matthew brett) to generate mac wheels. Edit the release to have the ANN message, then publish it. You may have to re-edit to have the correct doc pointers (to release docs)
+- This will cause a new release on [github](https://github.com/pydata/pandas/releases), which will cause folks (grokhle) to create the windows binaries and (matthew brett) to generate mac wheels. Inform conda that their is a new release. Edit the release to have the ANN message, then publish it. You may have to re-edit to have the correct doc pointers (to release docs)
+
+#### Upload
 - Windows Builds
   - Built automatically when the release is published (takes a couple of hours)
   - Download from [here](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pandas)
