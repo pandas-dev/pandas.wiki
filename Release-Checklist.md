@@ -65,7 +65,7 @@ cython is not required for installation from tarball/pypi (now also part of trav
 
 #### Testing
 - check ``pd.test()`` is clean (as this will use the released version)
-- ``conda build conda.recipe``; install and test.
+- ``conda build conda.recipe --numpy 1.11 --python 2.7``; install and test.
 - verify testing on windows
 - Double check everything. Once you push the commit there's no changing history.
 
