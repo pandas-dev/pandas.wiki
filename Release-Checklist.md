@@ -128,6 +128,7 @@ commit to start the new cycle.
 - Include links to pypi, binaries, docs, whatsnew and full release notes.
 - Include a Thanks section
 - Samples here: 
+  * [0.18.1](https://mail.google.com/mail/u/0/#inbox/1547e5240f7071e7)
   * [0.18.0](https://groups.google.com/forum/#!topic/pydata/VXPVa4QVVMI)
   * [0.17.1](https://groups.google.com/forum/#!topic/pydata/dyZsC4SiolQ)
   * [0.17.0](https://groups.google.com/forum/#!topic/pydata/2nUh2UenY_o)
