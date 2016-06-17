@@ -64,9 +64,21 @@ cython is not required for installation from tarball/pypi (now also part of trav
 - Tag using an annotated tag. `git tag -a v0.18.2 -m "Version 0.18.2"`
 
 #### Testing
+Create an actual conda package for the build; install into a clean environment, and use
+``pd.test()``. If anything comes up as failing then this should be addressed. Note that 
+if you are tagged at this point (so this runs as the ``release``), and you have to fix
+something then delete the tag and start over (DO NOT delete the tag if you have pushed!!!!!).
+
+You can also 'simulate' the release run by: ``pd.test(raise_warnings='release')``.
+
 ```
+# fresh conda env
 conda create -n pandas_0.18.2_test python=2.7 pandas nose
+
+# build and install into that env
 conda install -n pandas_0.18.2_test `(conda build conda.recipe --numpy 1.11 --python 2.7 -q --output)`
+
+# switch to that env & test
 source activate pandas_0.18.2_test
 import pandas as pd
 pd.test()
