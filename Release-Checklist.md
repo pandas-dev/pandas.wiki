@@ -97,7 +97,7 @@ pd.test()
   - Download from [here](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pandas)
 - Mac & manylinux Wheels
   - Rerun the travis build to create the mac/manylinux wheels [here](https://travis-ci.org/MacPython/pandas-wheels)
-  - Download mac/manylinux wheels from [here](http://wheels.scikit-image.org/)
+  - Download mac/manylinux wheels from [here](http://wheels.scipy.org/)
   - Original reference to this process [here](https://groups.google.com/forum/#!topic/pydata/Bx8oiSAZwOc)
 - Upload new docs to website server, archive a copy of the new version in the appropriate dir.
 - Update pandas-website with blurbs and links, push to GH, upload to website server.
