@@ -4,7 +4,6 @@
 - [Devel Version Docs](http://pandas.pydata.org/pandas-docs/dev) | [What's new](http://pandas.pydata.org/pandas-docs/dev/whatsnew.html) 
 
 ### Reference
-- [Pandas Cookbook](/pydata/pandas/wiki/Cookbook)
 - [Time Series Manipulation](/pydata/pandas/wiki/Time-Series-Manipulation)
 - [Frequency constants](/pydata/pandas/wiki/Proposed-Frequency-Conventions)
 
