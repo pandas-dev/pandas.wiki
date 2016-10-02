@@ -73,11 +73,14 @@ something then delete the tag and start over (DO NOT delete the tag if you have 
 You can also 'simulate' the release run by: ``pd.test(raise_warnings='release')``.
 
 ```
+# build a conda package
+conda build ./conda.recipe --numpy 1.11 --python 2.7 -q --output
+
 # fresh conda env
 conda create -n pandas_0.18.2_test python=2.7 pandas nose
 
 # build and install into that env
-conda install -n pandas_0.18.2_test `(conda build conda.recipe --numpy 1.11 --python 2.7 -q --output)`
+conda install -n pandas_0.18.2_test
 
 # switch to that env & test
 source activate pandas_0.18.2_test
