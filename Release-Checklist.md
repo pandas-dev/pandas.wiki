@@ -99,7 +99,7 @@ pd.test()
 - Inform conda that their is a new release.
 - Edit the github release to have the ANN message, then publish it. You may have to re-edit to have the correct doc pointers (to release docs)
 
-#### Upload
+#### Upload (binary) distributions
 - Source distribution:
   - Create with ``build_dist.sh`` (this does ``python setup.py sdist --formats=zip,gztar``, but ensures you have a clean repo)
   - Upload to pypi (this automatically makes a new release on PyPI. You may want to hide the release until all others wheels/conda packages are ready): ``twine upload dist/* --skip-existing``
@@ -114,6 +114,10 @@ pd.test()
   - you can use ``twine upload *`` to upload tarballs and all of the wheels
   - Hide the release until the windows binaries are available, then show it.
 - Upload binaries/wheels (when available) to PyPi & github.
+- `conda-forge` packages:
+  - Create conda-forge packages for the new release
+  - PR to https://github.com/conda-forge/pandas-feedstock with an update of the version string/build number/sha256 string (see eg https://github.com/conda-forge/pandas-feedstock/commit/48e3d6760f49666588d8ba7e398822465fca6716)
+  - The sha256 can be generated locally by downloading the tarball from github and running `openssl dgst -sha256 <path to archive>`
 
 #### Update the docs
 
