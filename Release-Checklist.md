@@ -55,14 +55,16 @@ cython is not required for installation from tarball/pypi (now also part of trav
 #### Update documentation
 - Get commits since last release:  
   `git log v0.18.1.. --format='%an#%s' | grep -v Merge > commits`
-- Include a summary by contributor in release notes:  
+- Include a summary by contributor in release notes (`release.rst`):  
   `cat commits | gawk -F '#' '{ print "- " $1 }' | sort | uniq`
-- Stats run [release_stats.sh](https://github.com/pydata/pandas/blob/master/release_stats.sh)
+- Run [release_stats.sh](https://github.com/pydata/pandas/blob/master/release_stats.sh) to get number of contributors and commits.
 - In release notes/whatsnew, update release date.
+- Update release notes (`release.rst` with highlights of whatsnew).
 
 #### Tagging
 - Make an empty commit: `git commit --allow-empty -m "RLS: v0.18.2"`
 - Tag using an annotated tag. `git tag -a v0.18.2 -m "Version 0.18.2"`
+- Test (see below) before pushing the tag!
 
 #### Testing
 Create an actual conda package for the build; install into a clean environment, and use
@@ -80,7 +82,7 @@ conda build ./conda.recipe --numpy 1.11 --python 2.7 -q --output
 conda create -n pandas_0.18.2_test python=2.7 pandas nose
 
 # build and install into that env
-conda install -n pandas_0.18.2_test
+conda install -n pandas_0.18.2_test pandas --use-local
 
 # switch to that env & test
 source activate pandas_0.18.2_test
@@ -90,40 +92,41 @@ pd.test()
 - verify testing on windows
 - Double check everything. Once you push the commit there's no changing history.
 
-#### Push
+#### Push / github release
 - Push the commits ``git push https://github.com/pydata/pandas.git master``
 - Push the tag! ``git push --tags https://github.com/pydata/pandas.git master``. 
-- This will cause a new release on [github](https://github.com/pydata/pandas/releases), which will cause folks (grokhle) to create the windows binaries and (matthew brett) to generate mac wheels. Inform conda that their is a new release. Edit the release to have the ANN message, then publish it. You may have to re-edit to have the correct doc pointers (to release docs)
+- This will cause a new release on [github](https://github.com/pydata/pandas/releases), which will cause folks (grokhle) to create the windows binaries.
+- Inform conda that their is a new release.
+- Edit the github release to have the ANN message, then publish it. You may have to re-edit to have the correct doc pointers (to release docs)
 
 #### Upload
-- Windows Builds
+- Source distribution:
+  - Create with ``build_dist.sh`` (this does ``python setup.py sdist --formats=zip,gztar``, but ensures you have a clean repo)
+  - Upload to pypi (this automatically makes a new release on PyPI. You may want to hide the release until all others wheels/conda packages are ready): ``twine upload dist/* --skip-existing``
+- Windows wheels
   - Built automatically when the release is published (takes a couple of hours)
   - Download from [here](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pandas)
-- Mac & manylinux Wheels
+- Mac & manylinux wheels
   - Rerun the travis build to create the mac/manylinux wheels [here](https://travis-ci.org/MacPython/pandas-wheels)
   - Download mac/manylinux wheels from [here](http://wheels.scipy.org/)
   - Original reference to this process [here](https://groups.google.com/forum/#!topic/pydata/Bx8oiSAZwOc)
-- Upload new docs to website server, archive a copy of the new version in the appropriate dir.
-- Update pandas-website with blurbs and links, push to GH, upload to website server.
-- Make sure the pdf and zipped HTML links on the documentation front page are available.
-  - Check that the version string are correct. 
-  - check that the pdf bookmarks are correct (latex requires multiple passes).
-- Create, this generates a ``dist/`` with the built *.c and files
-  - ``build_dist.sh``.
 - Upload
   - you can use ``twine upload *`` to upload tarballs and all of the wheels
   - Hide the release until the windows binaries are available, then show it.
 - Upload binaries/wheels (when available) to PyPi & github.
 
-#### Finish
-- Close the Milestone on github
+#### Update the docs
 
-#### Start the new cycle
-- Setup up a new empty ``doc/v0.18.2.txt`` for the next expected version. and make a new
-commit to start the new cycle.
-- Update for new version strings in ``ci/appveyor.recipe/meta.yaml``
+- Upload new docs to website server, archive a copy of the new version in the appropriate dir.
+- See https://github.com/pydata/pandas/wiki/Building-and-uploading-the-official-documentation how to upload the docs.
+- Make sure the pdf and zipped HTML links on the documentation front page are available.
+  - Check that the version string are correct. 
+  - check that the pdf bookmarks are correct (latex requires multiple passes).
 
 #### Update pandas-website
+
+Update pandas-website with blurbs and links, push to GH, upload to website server.
+
 - clone ``pandas-website``
 - update ``_static\pydata\layout.html`` to include the new versions
 - update ``index.rst`` to highlite the new release
@@ -144,6 +147,7 @@ commit to start the new cycle.
 - Include links to pypi, binaries, docs, whatsnew and full release notes.
 - Include a Thanks section
 - Samples here: 
+  * [0.19.0](https://groups.google.com/forum/#!topic/pydata/czhBNkQZGFA)
   * [0.18.1](https://groups.google.com/forum/#!topic/pydata/VCvVVI0dKOM)
   * [0.18.0](https://groups.google.com/forum/#!topic/pydata/VXPVa4QVVMI)
   * [0.17.1](https://groups.google.com/forum/#!topic/pydata/dyZsC4SiolQ)
@@ -160,6 +164,15 @@ commit to start the new cycle.
   * [0.13.0](https://groups.google.com/forum/#!searchin/pydata/ANN/pydata/7RT82JwDmbg/Pdw3MssGN3gJ)
   * [0.11.0](https://groups.google.com/forum/#!searchin/pydata/pandas$20release/pydata/g-8q58WZNvs/La7b5FvPP04J)
 - send announcements to pydata@googlegroups.com, numpy-discussion@scipy.org, python-announce-list@python.org, scipy-user@scipy.org, pandas-dev@python.org
+
+
+#### Finish
+- Close the Milestone on github
+
+#### Start the new cycle
+- Setup up a new empty ``doc/v0.19.1.txt`` for the next expected version. and make a new
+commit to start the new cycle.
+- Update for new version strings in ``ci/appveyor.recipe/meta.yaml``
 
 ### Release engineering 
 - Before a major release, we do an RC. 
