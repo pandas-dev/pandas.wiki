@@ -8,15 +8,16 @@ Example of the creation of such an environment using conda:
 
 ```
 conda create -n docs --file requirements.txt
+source activate docs
 conda install setuptools
 cd pandas # the folder with your local git clone of pandas
 python setup.py develop
-easy_install rpy2
+conda install rpy2 -c r
 sudo apt-get install dvipng
 ```
 Notes:
 
-* `rpy2` and `dvipng` couldn't be installed with conda, but both are needed for building the docs.
+* `dvipng` couldn't be installed with conda, but is needed for building the docs.
 * The requirements.txt I used looks like:
 
   ```
@@ -40,6 +41,7 @@ xlwt
 xlsxwriter
 sqlalchemy
 statsmodels
+nbconvert
 ```
 
 ### Checkout the released version
@@ -54,6 +56,8 @@ python setup.py build_ext -i
 ### Build the docs
 
 Note: an internet connection is needed (for interlinks, and certain examples) when building the docs.
+
+Note: you need a jupyter kernel named `python2` or `python3` to have the styling notebook to be converted well.
 
 If the environment is OK, the correct version is checked out and built, the docs can be built:
 
