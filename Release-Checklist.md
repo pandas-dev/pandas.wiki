@@ -135,11 +135,18 @@ Update pandas-website with blurbs and links, push to GH, upload to website serve
 - update ``_static\pydata\layout.html`` to include the new versions
 - update ``index.rst`` to highlite the new release
 - commit and push
+
+Update online:
+
 - login ``pandas.pydata.org``
 - pull in the changes
 - build the docs ``python make.py html``
 - restart web service ``python upload.py`` from ``~/www``
 
+You can also build locally and push:
+
+- ``python make.py``
+- ``python upload.py``
 #### The announcement
 - Make sure everything is in place
   - pypi binaries for windows, mac wheels, source
