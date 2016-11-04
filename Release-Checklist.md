@@ -118,6 +118,7 @@ pd.test()
   - Create conda-forge packages for the new release
   - PR to https://github.com/conda-forge/pandas-feedstock with an update of the version string/build number/sha256 string (see eg https://github.com/conda-forge/pandas-feedstock/commit/48e3d6760f49666588d8ba7e398822465fca6716)
   - The sha256 can be generated locally by downloading the tarball from github and running `openssl dgst -sha256 <path to archive>`
+  - Don't forget to check if you need to rerender: `conda update conda-smithy` and `conda smithy rerender`
 
 #### Update the docs
 
