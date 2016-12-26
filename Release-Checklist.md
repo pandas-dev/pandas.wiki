@@ -92,7 +92,7 @@ pd.test()
 - verify testing on windows
 - Double check everything. Once you push the commit there's no changing history.
 
-#### Push / github release
+#### Push tag / github release
 - Push the commits ``git push https://github.com/pydata/pandas.git master``
 - Push the tag! ``git push --tags https://github.com/pydata/pandas.git master``. 
 - This will cause a new release on [github](https://github.com/pydata/pandas/releases), which will cause folks (grokhle) to create the windows binaries.
@@ -101,8 +101,9 @@ pd.test()
 
 #### Upload (binary) distributions
 - **Source distribution**:
-  - Create with ``build_dist.sh`` (this does ``python setup.py sdist --formats=zip,gztar``, but ensures you have a clean repo)
-  - Upload to pypi (this automatically makes a new release on PyPI. You may want to hide the release until all others wheels/conda packages are ready): ``twine upload dist/* --skip-existing``
+  - Create with ``build_dist.sh`` (this does ``python setup.py sdist --formats=gztar``, but ensures you have a clean repo)
+  - Upload to pypi (this automatically makes a new release on PyPI. You may want to hide the release until all others wheels/conda packages are ready): ``twine upload dist/* --skip-existing``  
+    Only one source dist format is allowed on PyPI (see https://www.python.org/dev/peps/pep-0527/), we upload the `.tar.gz`?
 - **Windows wheels**
   - Built automatically when the release is published (takes a couple of hours)
   - Download from [here](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pandas)
@@ -148,6 +149,7 @@ You can also build locally and push:
 
 - ``python make.py``
 - ``python upload.py``
+
 #### The announcement
 - Make sure everything is in place
   - pypi binaries for windows, mac wheels, source
