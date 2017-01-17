@@ -1,6 +1,6 @@
 ### Whatsnew 
 
-When adding a new feature or fixing a bug, it is much appreciated to document what you did with a compact reference in the whatsnew docs for that version, in ``doc/source/vx.y.z.rst`` (where x, y, z form the current development version of pandas). Please reference the issue or pull request you can do it like so: ``:issue:`12345` `` where `12345` is the issue/pull request number. 
+When adding a new feature or fixing a bug, it is much appreciated to document what you did with a compact reference in the whatsnew docs for that version, in <code>doc/source/whatsnew/v<var>X.Y.Z</var>.rst</code> (where <code><var>X.Y.Z</var></code> denotes the current development version of pandas). Please reference the issue or pull request you can do it like so: ``:issue:`12345` `` where `12345` is the issue/pull request number. 
 
 When adding a new feature or fixing a long-standing bug, it is good practice to let users know *when* this feature was added (or bug fixed).
 
