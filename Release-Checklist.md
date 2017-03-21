@@ -109,7 +109,7 @@ pd.test()
   - Download from [here](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pandas)
 - **Mac & manylinux wheels**
   - Rerun the travis build to create the mac/manylinux wheels [here](https://travis-ci.org/MacPython/pandas-wheels)
-  - Download mac/manylinux wheels from [here](http://wheels.scipy.org/); Note that our *daily* dev builds are also hosted here.
+  - Download mac/manylinux wheels from [here](http://wheels.scipy.org/); Note that our *daily* dev builds are also hosted [here](http://8b8c47f30575e674b56d-47bd50c35cd79bd838daf386af554a83.r59.cf2.rackcdn.com/)
   - Original reference to this process [here](https://groups.google.com/forum/#!topic/pydata/Bx8oiSAZwOc)
 - Upload
   - you can use ``twine upload *`` to upload tarballs and all of the wheels
