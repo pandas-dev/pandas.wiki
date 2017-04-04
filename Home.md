@@ -29,6 +29,7 @@
 
 ### For maintainers
 - [Merging Commits](/pydata/pandas/wiki/Merging-Commits)
+- [Backporting](/pydata/pandas/wiki/Backporting)
 - [Release Checklist](/pydata/pandas/wiki/Release-Checklist)
 - [Building and uploading the official documentation](https://github.com/pydata/pandas/wiki/Building-and-uploading-the-official-documentation)
 - [Regenerating CONTRIBUTING.md](/pydata/pandas/wiki/Regenerating-CONTRIBUTING.md)
