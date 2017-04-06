@@ -7,6 +7,8 @@ Original Backporting issues is [here](https://github.com/pandas-dev/pandas/issue
   - PR tagged with 0.19.1 still targets master, but is written as it is for 0.19.1 (whatsnew notice in the 0.19.1 file, mentioning this release number where needed)
   - PR is merged into master
 - Backport to 0.19.x branch:
+  - Backport branch 0.19.x can be branched of master just before the point the first commit is added to master that should not be included in the bugfix release
+    - **After branching, master should be tagged with 0.20.0.dev, to ensure correct version number ordering.** (see https://github.com/pandas-dev/pandas/issues/14352#issuecomment-292335463)
   - The one resulting commit of the PR is backported to the 0.19.x branch using cherry-pick and fix conflicts when needed (in practice this was almost never needed for the 0.19.x releases). So I mainly did:
   
     ```
