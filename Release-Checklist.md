@@ -32,8 +32,7 @@ cython is not required for installation from tarball/pypi (now also part of trav
 - Make an empty commit: `git commit --allow-empty -m 'RLS: v0.18.0rc2'`
 - Tag the commit using an annotated tag. `git tag -a v0.18.0rc2 -m "Version 0.18.0rc2"`
 - Build locally to test the tag
-- push the RLS commit!
-- Push the tag! ``git push --tags https://github.com/pydata/pandas.git master``.
+- Push the RLS commit and tags: ``git push upstream master --follow-tags``
 - ``build_dist.sh`` & generate windows binaries. / generate conda packages
 - Create a new github release: https://github.com/pydata/pandas/releases, and upload
 - Send out a release candidate announcement similar to below (except for the python-announce list)
