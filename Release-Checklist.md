@@ -19,7 +19,7 @@ cython is not required for installation from tarball/pypi (now also part of trav
   This should be at least a few days to a week before the release.
 
 ### Updating pandas-website
-- clone the repo: ``https://github.com/pydata/pandas-website.git``
+- clone the repo: ``https://github.com/pandas-dev/pandas-website.git``
 - update the ``.rst`` files and ``_themes/pydata/layout.html`` when adding a new version
 - commit and push
 - on the ``pydata.org`` server (can also push/pull from the server):
@@ -34,7 +34,7 @@ cython is not required for installation from tarball/pypi (now also part of trav
 - Build locally to test the tag
 - Push the RLS commit and tags: ``git push upstream master --follow-tags``
 - ``build_dist.sh`` & generate windows binaries. / generate conda packages
-- Create a new github release: https://github.com/pydata/pandas/releases, and upload
+- Create a new github release: https://github.com/pandas-dev/pandas/releases, and upload
 - Send out a release candidate announcement similar to below (except for the python-announce list)
 - Samples:
   * [0.18rc2](https://groups.google.com/forum/#!topic/pydata/XiyF7kpozqk)
@@ -56,7 +56,7 @@ cython is not required for installation from tarball/pypi (now also part of trav
   `git log v0.18.1.. --format='%an#%s' | grep -v Merge > commits`
 - Include a summary by contributor in release notes (`release.rst`):  
   `cat commits | gawk -F '#' '{ print "- " $1 }' | sort | uniq`
-- Run [release_stats.sh](https://github.com/pydata/pandas/blob/master/release_stats.sh) to get number of contributors and commits.
+- Run [release_stats.sh](https://github.com/pandas-dev/pandas/blob/master/release_stats.sh) to get number of contributors and commits.
 - In release notes/whatsnew, update release date.
 - Update release notes (`release.rst` with highlights of whatsnew).
 
@@ -92,9 +92,9 @@ pd.test()
 - Double check everything. Once you push the commit there's no changing history.
 
 #### Push tag / github release
-- Push the commits ``git push https://github.com/pydata/pandas.git master``
-- Push the tag! ``git push --tags https://github.com/pydata/pandas.git master``. 
-- This will cause a new release on [github](https://github.com/pydata/pandas/releases), which will cause folks (grokhle) to create the windows binaries.
+- Push the commits ``git push https://github.com/pandas-dev/pandas.git master``
+- Push the tag! ``git push --tags https://github.com/pandas-dev/pandas.git master``. 
+- This will cause a new release on [github](https://github.com/pandas-dev/pandas/releases), which will cause folks (grokhle) to create the windows binaries.
 - Inform conda that their is a new release.
 - Edit the github release to have the ANN message, then publish it. You may have to re-edit to have the correct doc pointers (to release docs)
 
@@ -123,7 +123,7 @@ pd.test()
 #### Update the docs
 
 - Upload new docs to website server, archive a copy of the new version in the appropriate dir.
-- See https://github.com/pydata/pandas/wiki/Building-and-uploading-the-official-documentation how to upload the docs.
+- See https://github.com/pandas-dev/pandas/wiki/Building-and-uploading-the-official-documentation how to upload the docs.
 - Make sure the pdf and zipped HTML links on the documentation front page are available.
   - Check that the version string are correct. 
   - check that the pdf bookmarks are correct (latex requires multiple passes).
