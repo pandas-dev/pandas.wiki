@@ -190,9 +190,18 @@ You can also build locally and push:
 - Close the Milestone on github
 
 #### Start the new cycle
-- Setup up a new empty ``doc/v0.19.1.txt`` for the next expected version. and make a new
-commit to start the new cycle.
-- Update for new version strings in ``ci/appveyor.recipe/meta.yaml``
+
+When finishing a major release we have a few extra steps to ensure that
+the development version is always ahead of the backports version.
+
+- Create a backports branch off the release commmit, e.g. `git checkout -b 0.20.x`
+- Push that to upstream: `git push -u upstream 0.20.x`
+- Switch back to master and make a new commit to start the next cycle
+    - `git checkout master`
+    - `git commit --allow-empty -m 'DEV: Start 0.21 cycle'`
+    - `git tag -a v0.21.0.dev -m 'Version 0.21.0 start'`
+    - `git push upstream master --follow-tags`
+- Ensure that a whatsnew file is available for the next major and minor releases
 
 ### Release engineering 
 - Before a major release, we do an RC. 
