@@ -98,27 +98,34 @@ pd.test()
 - Inform conda that their is a new release.
 - Edit the github release to have the ANN message, then publish it. You may have to re-edit to have the correct doc pointers (to release docs)
 
-#### Upload (binary) distributions
-- **Source distribution**:
-  - Create with ``build_dist.sh`` (this does ``python setup.py sdist --formats=gztar``, but ensures you have a clean repo)
-  - Upload to pypi (this automatically makes a new release on PyPI. You may want to hide the release until all others wheels/conda packages are ready): ``twine upload dist/* --skip-existing``  
-    Only one source dist format is allowed on PyPI (see https://www.python.org/dev/peps/pep-0527/), we upload the `.tar.gz`?
+### Build Source Distributions
+
+- Create with ``build_dist.sh`` (this does ``python setup.py sdist --formats=gztar``, but ensures you have a clean repo)
+
+#### Start Binary Builds
+
 - **Windows wheels**
   - Built automatically when the release is published (takes a couple of hours)
   - Download from [here](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pandas)
+
 - **Mac & manylinux wheels**
-  - Rerun the travis build to create the mac/manylinux wheels [here](https://travis-ci.org/MacPython/pandas-wheels)
+  - Rerun the travis build to create the mac/manylinux wheels [here](https://travis-ci.org/MacPython/pandas-wheels) and [here](https://github.com/MacPython/pandas-wheels/pull/14/commits/abf18f2daa1bfdf40221c8bd3062586a62e6cceb) for an example
   - Download mac/manylinux wheels from [here](http://wheels.scipy.org/); Note that our *daily* dev builds are also hosted [here](http://8b8c47f30575e674b56d-47bd50c35cd79bd838daf386af554a83.r59.cf2.rackcdn.com/)
-  - Original reference to this process [here](https://groups.google.com/forum/#!topic/pydata/Bx8oiSAZwOc)
-- Upload
-  - you can use ``twine upload *`` to upload tarballs and all of the wheels
-  - Hide the release until the windows binaries are available, then show it. You must also unhide the previous release
-- Upload binaries/wheels (when available) to PyPi & github.
+
 - **`conda-forge` packages**:
   - Create conda-forge packages for the new release
   - PR to https://github.com/conda-forge/pandas-feedstock with an update of the version string/build number/sha256 string (see eg https://github.com/conda-forge/pandas-feedstock/commit/48e3d6760f49666588d8ba7e398822465fca6716)
   - The sha256 can be generated locally by downloading the tarball from github and running `openssl dgst -sha256 <path to archive>`
+  - Ensure that the build number is reset to 0
   - Don't forget to check if you need to rerender: `conda update conda-smithy` and `conda smithy rerender`
+
+
+#### Upload distributions to PyPI
+  - Only upload to PyPI when Mac, Linux, and Windows wheels are all available.
+  - Copy the source distributions ``.tar.g`` and all of the Mac, Linux, and Windows wheels into a folder (e.g. `dist`)
+  - Upload to PyPI with ``twine upload dist/*``
+  - Hide the release until ready to announce (make sure to Unhide the prior release)
+  - Original reference to this process [here](https://groups.google.com/forum/#!topic/pydata/Bx8oiSAZwOc)
 
 #### Update the docs
 
