@@ -112,7 +112,7 @@ pd.test()
   - Original reference to this process [here](https://groups.google.com/forum/#!topic/pydata/Bx8oiSAZwOc)
 - Upload
   - you can use ``twine upload *`` to upload tarballs and all of the wheels
-  - Hide the release until the windows binaries are available, then show it.
+  - Hide the release until the windows binaries are available, then show it. You must also unhide the previous release
 - Upload binaries/wheels (when available) to PyPi & github.
 - **`conda-forge` packages**:
   - Create conda-forge packages for the new release
