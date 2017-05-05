@@ -105,7 +105,7 @@ pd.test()
 #### Start Binary Builds
 
 - **Windows wheels**
-  - Built automatically when the release is published (takes a couple of hours)
+  - Built automatically when the release is published to Github (takes a couple of hours)
   - Download from [here](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pandas)
 
 - **Mac & manylinux wheels**
