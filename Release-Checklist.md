@@ -199,7 +199,7 @@ the development version is always ahead of the backports version.
 - Switch back to master and make a new commit to start the next cycle
     - `git checkout master`
     - `git commit --allow-empty -m 'DEV: Start 0.21 cycle'`
-    - `git tag -a v0.21.0.dev -m 'Version 0.21.0 start'`
+    - `git tag -a v0.21.0.dev0 -m 'Version 0.21.0 start'`
     - `git push upstream master --follow-tags`
 - Ensure that a whatsnew file is available for the next major and minor releases
 
