@@ -101,6 +101,7 @@ pd.test()
 ### Build Source Distributions
 
 - Create with ``build_dist.sh`` (this does ``python setup.py sdist --formats=gztar``, but ensures you have a clean repo)
+- Upload the source .tar.gz to the Github release, and use this URL for conda-forge packages, rather than the one automatically created by Github. The Github may have its SHA changed if the release page is edited.
 
 #### Start Binary Builds
 
