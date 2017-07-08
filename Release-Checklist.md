@@ -67,7 +67,7 @@ To be done just before tagging the commit. This is optional for release-candidat
 Some local sanity tests before pushing, making the release official
 
 - [ ] Build the release
-    + Conda:
+  + Conda:
 ```
 # build a conda package
 conda build ./conda.recipe --numpy 1.11 --python 2.7 -q --output
@@ -83,7 +83,8 @@ source activate pandas_0.18.2_test
 import pandas as pd
 pd.test()
 ```
-    + Pip
+  + Pip
+
 ```
 # build the wheel
 python setup.py bdist wheel
@@ -192,7 +193,9 @@ python make.py upload 0.20.2
   * [0.13.1](https://groups.google.com/forum/#!topic/pydata/bp8bioTbDWM)
   * [0.13.0](https://groups.google.com/forum/#!searchin/pydata/ANN/pydata/7RT82JwDmbg/Pdw3MssGN3gJ)
   * [0.11.0](https://groups.google.com/forum/#!searchin/pydata/pandas$20release/pydata/g-8q58WZNvs/La7b5FvPP04J)
+
 ** Release Candidates **
+
   * [0.20.0rc1](https://groups.google.com/d/msg/pydata/je6H3GvVzng/v9JLLIm-AQAJ)
   * [0.18rc2](https://groups.google.com/forum/#!topic/pydata/XiyF7kpozqk)
   * [0.18rc1](https://groups.google.com/forum/#!topic/pydata/izaTcjLmY1g)
