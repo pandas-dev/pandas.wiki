@@ -27,14 +27,14 @@ This template can be copied into the RLS issue for a release and checked off as 
 
 These are items that must be done for an RC. See the respective sections for details.
 
-- [ ] [Tag the Release](#Tag-The-Release)
-- [ ] [Release on Github](#Release-on-Github)
-- [ ] [Build Wheels](#Build-Binary-Distributions)
+- [ ] [Tag the Release](#tag-the-release)
+- [ ] [Release on Github](#release-on-github)
+- [ ] [Build Wheels](#build-binary-distributions)
 - [ ] RC Conda Packages (waiting on conda-forge for full solution)
-- [ ] [Upload to PyPI](#Upload-to-PyPI)
-- [ ] [Build the Docs](#Build-and-Upload-the-Docs)
-- [ ] [Update the Website](#Update-the-Website)
-- [ ] [Announce](#Announce)
+- [ ] [Upload to PyPI](#upload-to-PyPI)
+- [ ] [Build the Docs](#build-and-upload-the-docs)
+- [ ] [Update the Website](#update-the-website)
+- [ ] [Announce](#announce)
 
 ### RC Conda Packages
 
