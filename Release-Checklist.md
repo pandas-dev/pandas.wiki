@@ -1,5 +1,7 @@
 # Release Checklist
 
+This template can be copied into the RLS issue for a release and checked off as you go.
+
 ## Pre-Release
 
 - [ ] Open a pre-release issue and mention related parties. (A few weeks before release) with this template.
@@ -41,7 +43,7 @@ Conda-forge doesn't support release candidates yet. We build them ourselves.
 - [ ] Setup Windows Environment
 - [ ] Setup Linux Environment
 
-## THe Release
+## The Release
 
 ### Final Pre-Release
 
