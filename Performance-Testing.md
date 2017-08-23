@@ -1,1 +1,1 @@
-Pandas is using asv to benchmark and contributing documentation can be found here: http://pandas-docs.github.io/pandas-docs-travis/contributing.html#running-the-performance-test-suite
+Pandas is using asv to benchmark and contributing documentation can be found here: http://pandas.pydata.org/pandas-docs/stable/contributing.html#running-the-performance-test-suite
