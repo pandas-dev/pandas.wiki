@@ -33,3 +33,4 @@
 - [Release Checklist](/pydata/pandas/wiki/Release-Checklist)
 - [Building and uploading the official documentation](https://github.com/pydata/pandas/wiki/Building-and-uploading-the-official-documentation)
 - [Regenerating CONTRIBUTING.md](/pydata/pandas/wiki/Regenerating-CONTRIBUTING.md)
+- [Benchmark Machine](/pydata/pandas/wiki/Benchmark-Machine.md)
