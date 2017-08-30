@@ -21,3 +21,4 @@
 - [Merging Commits](/pydata/pandas/wiki/Merging-Commits)
 - [Release Checklist](/pydata/pandas/wiki/Release-Checklist)
 - [Building and uploading the official documentation](https://github.com/pydata/pandas/wiki/Building-and-uploading-the-official-documentation)
+- [Benchmark Machine](/pydata/pandas/wiki/Benchmark-Machine)
