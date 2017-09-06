@@ -1,4 +1,5 @@
 Wes purchased a dedicated machine for running the benchmarks. Ask him or Tom for SSH access if needed.
+The results are published to http://pandas.pydata.org/speed/pandas/
 
 ## Configuration
 
