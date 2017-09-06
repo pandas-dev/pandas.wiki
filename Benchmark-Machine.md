@@ -6,7 +6,7 @@ The machine can be configured with the [Ansible](http://docs.ansible.com/ansible
 
 ## Publishing
 
-The results are published to another Github repository, https://github.com/tomaugspurger/asv-collection. Finally, we have a cron job on our docs server to pull from https://github.com/tomaugspurger/asv-collection, to serve them from `/speed`.
+The results are published to another Github repository, https://github.com/tomaugspurger/asv-collection. Finally, we have a cron job on our docs server to pull from https://github.com/tomaugspurger/asv-collection, to serve them from `/speed`. Ask Tom or Joris for access to the webserver.
 
 ## Debugging
 
