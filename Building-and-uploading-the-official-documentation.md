@@ -22,7 +22,7 @@ Notes:
 
 ```
 numpy==1.8
-dateutil
+python-dateutil
 pytz
 numexpr
 cython
@@ -32,9 +32,9 @@ ipython
 matplotlib
 scipy
 lxml
-beautiful-soup
+beautifulsoup
 html5lib
-pytables
+tables
 openpyxl==1.8.5
 xlrd
 xlwt
