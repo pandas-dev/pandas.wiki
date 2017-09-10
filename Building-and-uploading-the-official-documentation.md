@@ -20,7 +20,7 @@ Notes:
 * `dvipng` couldn't be installed with conda, but is needed for building the docs.
 * The requirements.txt I used looks like:
 
-    ```
+```
 numpy==1.8
 dateutil
 pytz
@@ -42,7 +42,7 @@ xlsxwriter
 sqlalchemy
 statsmodels
 nbconvert
-    ```
+```
 
 ### Checkout the released version
 
