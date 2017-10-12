@@ -9,7 +9,7 @@ This template can be copied into the RLS issue for a release and checked off as 
 - [ ] Run an ASV: `cd asv_bench; asv continuous -f 1.1 $(git describe --abbrev=0)..HEAD``
 - [ ] Review deprecations from previous releases [here](https://github.com/pandas-dev/pandas/issues/6581)
 - [ ] Review experimental features from previous releases [here](https://github.com/pandas-dev/pandas/issues/5049)
-- [ ] Clean up release.rst and whatsnew.rst, make sure no all needed commits are documented.
+- [ ] Clean up release.rst and whatsnew.rst, make sure all needed commits are documented.
 - [ ] Clean up release.rst (contributors and stats will be done later)
 - [ ] Clean up whatsnew.rst
 - [ ]  Run a full doc build and make sure everything is clean
