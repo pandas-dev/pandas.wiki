@@ -154,8 +154,10 @@ python make.py upload 0.20.2
 ## Update the Website
 
 - [ ] clone the repo: ``https://github.com/pandas-dev/pandas-website.git``
-- [ ] Update `index.rst` to have the most recent release, and the prior *major* release.
-- [ ] Update `_tehems/pydata/layout.html` to have the most recent minor release of each major version
+- [ ] *major only*: Move `latest.rst` to `previous.rst`
+- [ ] Update `latest.rst`
+- [ ] Update `releases.json` and `pre_release.json` (if RC, add to pre_release.json, else make it blank)
+- [ ] Update `_themes/pydata/layout.html` to have the most recent minor release of each major version
 - [ ] commit and push
 - [ ] build: `python make.py html`
 - [ ] upload: `python upload.py`  # TODO: verify this works
