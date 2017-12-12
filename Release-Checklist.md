@@ -86,7 +86,7 @@ pd.test()
 
 ```
 # build the wheel
-python setup.py bdist wheel
+python setup.py bdist_wheel
 
 # activate another environment
 workon pandas-test
