@@ -148,7 +148,7 @@ workflows, if they trigger an update but don't have a C-complier
 ```
 cd docs;
 ./make.py clean; ./make.py; ./make.py zip_html;  ./make.py latex_forced
-python make.py upload 0.20.2
+python make.py upload_previous 0.20.2
 ```
 
 ## Update the Website
