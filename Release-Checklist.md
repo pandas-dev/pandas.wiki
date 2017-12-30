@@ -151,6 +151,9 @@ cd docs;
 python make.py upload_previous 0.20.2
 ```
 
+- [ ] Update stable symlink: `ln -sfn version/0.22.0 stable`
+- [ ] Update the minor symlink: `ln -sfn 0.22.0 0.22`
+
 ## Update the Website
 
 - [ ] clone the repo: ``https://github.com/pandas-dev/pandas-website.git``
