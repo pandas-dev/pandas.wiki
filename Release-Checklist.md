@@ -164,6 +164,7 @@ python make.py upload_previous 0.20.2
 - [ ] commit and push
 - [ ] build: `python make.py html`
 - [ ] upload: `python upload.py`  # TODO: verify this works
+- [ ] Verify the cheatsheets at `/Pandas_Cheet_Sheet.{pdf,pptx}` are up to date (TODO: automate)
 - [ ] Verify it updated (maybe in an incognito browser to avoid caching)
 
 ## Announce 
