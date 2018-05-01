@@ -106,7 +106,7 @@ This is where things become final. **No going back once the tagged commit is pus
   
 ### Build Source Distribution
 
-- [ ] `python setup.py sdist --formats=gztar` (TODO: update build_dist.sh to handle maintenance branches)
+- [ ] `git clean -xdf && python setup.py sdist --formats=gztar` (TODO: update build_dist.sh to handle maintenance branches)
 
 ### Release on Github
 
