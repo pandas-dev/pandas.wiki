@@ -162,8 +162,8 @@ python make.py upload_previous 0.20.2
 - [ ] Update `releases.json` and `pre_release.json` (if RC, add to pre_release.json, else make it blank)
 - [ ] Update `_themes/pydata/layout.html` to have the most recent minor release of each major version
 - [ ] commit and push
-- [ ] build: `python make.py html`
-- [ ] upload: `python upload.py`  # TODO: verify this works
+- [ ] build: `make html`
+- [ ] upload: `make upload`  (this requires an SSH key for the docs server)
 - [ ] Verify the cheatsheets at `/Pandas_Cheet_Sheet.{pdf,pptx}` are up to date (TODO: automate)
 - [ ] Verify it updated (maybe in an incognito browser to avoid caching)
 
