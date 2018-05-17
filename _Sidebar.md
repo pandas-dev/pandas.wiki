@@ -18,6 +18,7 @@
 - [Specialities](https://github.com/pydata/pandas/wiki/Specialities)
 
 ### For maintainers
+- [Maintainer Overview](/pandas-dev/pandas/wiki/Maintainer-Overview)
 - [Merging Commits](/pydata/pandas/wiki/Merging-Commits)
 - [Release Checklist](/pydata/pandas/wiki/Release-Checklist)
 - [Building and uploading the official documentation](https://github.com/pydata/pandas/wiki/Building-and-uploading-the-official-documentation)
