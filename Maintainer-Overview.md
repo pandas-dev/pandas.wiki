@@ -1,5 +1,7 @@
 General overview of how to be a maintainer.
 
+Make sure you're signed up for the mailing list https://mail.python.org/mailman/listinfo/pandas-dev.
+
 ## Issues
 
 Feel free to tag. If it’s a bug / enhancement and seems reasonable mark as next major release. Regressions we can tag with current one. If it’s a duplicate (and do search as lots of new issues are); reference and tag as such (and close). Encourage PRs to fix from the reporter.
