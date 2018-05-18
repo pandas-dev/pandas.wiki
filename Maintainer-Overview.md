@@ -8,6 +8,10 @@ Feel free to tag. If it’s a bug / enhancement and seems reasonable mark as nex
 
 Feel free to look at older issues and look for duplicates, update tags etc.
 
+## Pushing to Master
+
+Don't.
+
 ## Pull Requests
 
 Feel free to review anything, but pay particular attention to your "specialization" if you have one.
