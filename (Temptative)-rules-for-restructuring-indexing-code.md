@@ -11,7 +11,7 @@ The following principles should inspire refactoring of indexing code. I (toobaz)
 
 3) **Execution of positional indexing must never involve labels** (as currently, sadly, happens). That is, the code flow of a getter call (or a setter call in which the right hand side is non-indexed) to ``.iloc`` should never involve the axes of the object in any way.
 
-4) **Indexing must never involve accessing/modifying actual values of an object more than once.** The following steps must hence be clearly decoupled:
+4) **Indexing must never involve accessing/modifying values** (i.e., act on ``._data`` or ``.values``) **more than once.** The following steps must hence be clearly decoupled:
 
     i) find positions we need to access/modify on each axis
 
