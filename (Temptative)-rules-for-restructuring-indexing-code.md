@@ -24,6 +24,7 @@ The following principles should inspire refactoring of indexing code. I (toobaz)
 5) As a corollary to the decoupling between 4.i and 4.iii, **any code which deals on how data is stored** (including any combination of handling multiple dtypes, and sparse storage, categoricals, third-party types) **must be independent from code that deals with identifying affected rows/columns**, and take place only once step 4.i is completed.
 
     i) In particular, such code should most probably not live in ``pandas/core/indexing.py``
+
     ii) ... and must not depend in any way on the type(s) of axes (e.g. no ``MultiIndex`` special cases)
 
 6) As a corollary to point 1.i, **``Index`` (sub)classes must provide separate methods for any desired validity check of label(s) which does not involve actual lookup**, on the one side, and for any required conversion/adaptation/lookup of label(s), on the other.
