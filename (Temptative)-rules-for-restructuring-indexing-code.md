@@ -7,7 +7,7 @@ The following principles should inspire refactoring of indexing code. I (toobaz)
     ii) reuse the result for the actual indexing.
 
 2) **With the possible exception of ``.ix``, indexers must never rely on an explicit call to other indexers.**
-  For instance, it is OK to have some internal method of ``.loc`` call some internal method of ``__getitem__`` (or of their common base class), but never in the code flow of ``.loc`` should ``self.obj[something]`` appear.
+  For instance, it is OK to have some internal method of ``.loc`` call some internal method of ``__getitem__`` (or of their common base class), but never in the code flow of ``.loc`` should ``the_obj[something]`` appear.
 
 3) **Execution of positional indexing must never involve labels** (as currently, sadly, happens). That is, the code flow of a getter call (or a setter call in which the right hand side is non-indexed) to ``.iloc`` should never involve the axes of the object in any way.
 
