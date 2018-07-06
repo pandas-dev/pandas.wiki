@@ -58,3 +58,17 @@ you can ping me if u r unsure who should have a look (of course u can ping multi
 we have so many issues and PRs it’s really a matter of triaging a lot of the time
 
 but certainly you can pick and choose what to work on 
+
+## Milestones
+
+Label & milestone blockers / regressions immediately when the issue or PR is opened.
+
+Otherwise, wait until the PR is close to being ready.
+
+## Backporting
+
+We should be conservative with backports. They can introduce new regressions.
+
+Performance improvements shouldn't be backported.
+
+New features shouldn't be backported.
