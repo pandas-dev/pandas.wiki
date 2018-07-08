@@ -30,11 +30,17 @@ Further built-in extension arrays for, e.g. Strings and nested data, will wait f
 
 *Concrete Plan*
 
-Release 0.24.0 in September 2018. This will be a relatively normal release with a mix of improvements and bug fixes. There will be an unusually high number of deprecations in 0.24, as we prepare for 1.0
+* Release 0.24.0 in September 2018.
 
-Release 0.25.0 in December 2018. *This release will not remove any previously deprecated features*. The hope is for developers to upgrade to 0.25 with little effort, fix any warnings, and easily upgrade to 1.0.
+   This will be a relatively normal release with a mix of improvements and bug fixes. There will be an unusually high number of deprecations in 0.24, as we prepare for 1.0
 
-Release 1.0.0 in January 2019. This release will remove all previously deprecated features. Otherwise, it should be essentially the same as 0.25.0. We want transitioning from 0.25 to 1.0.0 to be as easy as possible.
+* Release 0.25.0 in December 2018.
+ 
+   *This release will not remove any previously deprecated features*. The hope is for developers to upgrade to 0.25 with little effort, fix any warnings, and easily upgrade to 1.0.
+
+* Release 1.0.0 in January 2019.
+
+   This release will remove all previously deprecated features. Otherwise, it should be essentially the same as 0.25.0. We want transitioning from 0.25 to 1.0.0 to be as easy as possible.
 
 ## Future Pandas
 
