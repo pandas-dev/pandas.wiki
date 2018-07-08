@@ -22,7 +22,7 @@ Prior to 1.0, we have a bit of work to do. The biggest changes are
 2. Removal of ix
 3. *Possibly* dropping Python 2.7 (depends on whether 1.0 happens before or after January 1, 2019)
 
-Beyond that, we have some TODOs around fixing a few inconsistencies in the API (including additional deprecations), [removing currently deprecated things](https://github.com/pandas-dev/pandas/issues/6581), and finalizing the concept of `.values`. We're making all of pandas custom dtypes (Interval, Period, Datetime with TZ, Sparse), actual ExtensionArrays.
+Beyond that, we have some TODOs around fixing a few inconsistencies in the API ([groupby relabeling](https://github.com/pandas-dev/pandas/issues/18366), [filter / select](https://github.com/pandas-dev/pandas/issues/12401), [rename / relabel](https://github.com/pandas-dev/pandas/issues/14829)), [removing currently deprecated things](https://github.com/pandas-dev/pandas/issues/6581), and finalizing the concept of `.values`. We're making all of pandas custom dtypes (Interval, Period, Datetime with TZ, Sparse), actual ExtensionArrays.
 
 Additionally, we’re implementing IntegerNA as an extension array, fixing one of the longest-standing complaints about pandas’ type system. We think IntegerNA should be optional for pandas 1.0, to receive feedback from users.
 
