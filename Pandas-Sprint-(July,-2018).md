@@ -48,4 +48,4 @@ It's likely that pandas will depend on pyarrow for certain dtypes, e.g. strings,
 
 Aside from the pandas 1.0 and beyond discussions, we discussed the maintainer workflow, project governance, and a documentation overhaul.
 
-The documentation will be updated with a new theme and a new structural organization (in additional to the usual content improvements).
+The documentation will be updated with a [new theme](https://github.com/pandas-dev/pandas/issues/15556) and a [new structural organization](https://github.com/pandas-dev/pandas/issues/6000) (in additional to the usual content improvements).
