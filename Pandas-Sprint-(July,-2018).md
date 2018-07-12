@@ -44,11 +44,9 @@ Further built-in extension arrays for, e.g. Strings and nested data, will wait f
 
 ## Future Pandas
 
-Roughly speaking, you can think of "future pandas" as a pandas with full control over its internal memory format (likely built atop Apache Arrow). Currently, the details of pandas being built on top of NumPy is exposed directly to the user.
+Currently, the details of pandas being built on top of NumPy is exposed directly to the user, most often via `.values` but in other ways as well. NumPy's memory layout and type system isn't ideal for pandas. Historically, we've hacked in workarounds (e.g. Datetime with TZ, Categorical). More recently we've standardized these "hacks" with ExtensionDtype and ExtensionArray. This is a confusing state of affairs for users (and developers). It's worth asking whether pandas should take fuller control over its internal data representation.
 
-The exact timeline and shape of these changes are less clear to us. There’s a lot of internal cleanup before we could even really think about swapping out the memory format for something else (Simplify / remove BlockManager, implement copy on write, etc.).
-
-It's likely that pandas will depend on pyarrow for certain dtypes, e.g. strings, before going entirely to arrow.
+Fixing all this, however, is a large project. It's not exactly clear what a fix will look like, and there's a lot of work to do before we can even get there. A future version of pandas will likely have more ownership over its internal memory, but this isn't a goal for 1.0
 
 ## Other Items
 
