@@ -1,3 +1,5 @@
+- [Pandas sprint (July 2018) recap](/pydata/pandas/wiki/Pandas-Sprint-(July,-2018))
+
 ### External links
 - [Website](http://pandas.pydata.org/)
 - [Stable Version Docs](http://pandas.pydata.org/pandas-docs/stable) | [What's new](http://pandas.pydata.org/pandas-docs/stable/whatsnew.html) | [API reference](http://pandas.pydata.org/pandas-docs/stable/api.html)
