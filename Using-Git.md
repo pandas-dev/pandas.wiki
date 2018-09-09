@@ -4,16 +4,16 @@ http://pcottle.github.io/learnGitBranching/
 
 ### Create a fork and a local clone
 
-You will need your own fork to work on the code. Go to the https://github.com/pydata/pandas and hit the ``Fork`` button (top-right). The repository is forked under your account. Then, move to your account page and forked repository. You can clone your fork to your machine using URL displayed in ``SSH clone url`` on right. Note that URL must include your account name rather than ``pydata`` in below example:
+You will need your own fork to work on the code. Go to the https://github.com/pandas-dev/pandas and hit the ``Fork`` button (top-right). The repository is forked under your account. Then, move to your account page and forked repository. You can clone your fork to your machine using URL displayed in ``SSH clone url`` on right. Note that URL must include your account name rather than ``pandas-dev`` in below example:
 
 ```sh
-git clone git@github.com:pydata/pandas.git
+git clone git@github.com:pandas-dev/pandas.git
 ```
 
 ### add the pandas remote repository to your fork and name it upstream
 
 ```sh
-git remote add upstream git://github.com/pydata/pandas
+git remote add upstream git://github.com/pandas-dev/pandas
 ```
 
 ### pull in the latest upstream changes without merging
