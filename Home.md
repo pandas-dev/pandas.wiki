@@ -14,7 +14,8 @@
 - [Sphinx Nuances](/pydata/pandas/wiki/Sphinx-Nuances)
 
 ### For Developers
-- [Contributing](http://pandas.pydata.org/pandas-docs/stable/contributing.html)
+Be aware that section is being moved. The complete documentation for developers is located: https://pandas.pydata.org/pandas-docs/stable/development/
+
 - [Testing](/pydata/pandas/wiki/Testing)
 - [Performance Testing](/pydata/pandas/wiki/Performance-Testing)
 - [Documenting new features and bug fixes](/pydata/pandas/wiki/Documenting-new-features-and-bug-fixes)
