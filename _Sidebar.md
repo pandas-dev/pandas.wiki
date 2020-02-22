@@ -3,7 +3,7 @@
 - [Sphinx Nuances](/pydata/pandas/wiki/Sphinx-Nuances)
 
 ### For Developers
-- [Contributing](/pydata/pandas/wiki/Contributing)
+- [Contributing](http://pandas.pydata.org/pandas-docs/stable/contributing.html)
 - [Code Style and Conventions](/pydata/pandas/wiki/Code-Style-and-Conventions)
 - [Testing](/pydata/pandas/wiki/Testing)
 - [Performance Testing](/pydata/pandas/wiki/Performance-Testing)
