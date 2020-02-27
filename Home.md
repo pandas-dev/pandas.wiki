@@ -24,7 +24,6 @@ Be aware that section is being moved. The complete documentation for developers 
 - [Tips &amp; Tricks for pandas dev](/pydata/pandas/wiki/Tips-&-Tricks-for-pandas-dev)
 - [A quick overview of `pandas.util`](/pydata/pandas/wiki/A-quick-overview-of-pandas.util)
 - [Git Workflows](/pydata/pandas/wiki/Git-Workflows)
-- [Pandas Development FAQ](/pydata/pandas/wiki/Pandas-Development-FAQ)
 - [Windows](/pydata/pandas/wiki/Building-On-Windows)
 - [Specialities](https://github.com/pydata/pandas/wiki/Specialities)
 - [Google Summer of Code](https://github.com/pydata/pandas/wiki/Google-Summer-of-Code)
