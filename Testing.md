@@ -2,8 +2,7 @@ First off - thank you for writing test cases - they're really important in devel
 
 ### Typical Imports
 ```python
-import nose
-import unittest
+import pytest
 import pandas.util.testing as tm
 from pandas.util.testing import makeCustomDataframe as mkdf
 ```
@@ -13,16 +12,16 @@ from pandas.util.testing import makeCustomDataframe as mkdf
 `pandas` committers run test cases after every change (as does Travis), so it's important that you make your tests well-behaved. Balancing that, it's important that your test cases cover the functionality of your addition, so that when others make changes, they can be confident that they aren't introducing errors in your code.  This includes:
 
 1. marking network-using test cases with `@network` (see below).
-2. marking slow tests with `@slow`
+2. marking slow tests with `@pytest.mark.slow`
 3. using smaller test cases where it makes sense (for example, if you're testing a `numexpr` evaluation, you can generally just set `expr._MIN_ELEMENTS = 0` and go ahead, rather than needing to test on a frame of at least 10K elements).
 4. making sure to skip tests (or even test files) if a required import is not available.
 
-In addition, stylistically, the preference is to group multiple related tests under one test function and *not* to use the generator functionality of nose in order to keep the actual # of tests small.
+In addition, stylistically, the preference is to use `pytest.mark.parametrize` or `pytest` fixtures to group multiple related tests under one test function to keep the functionality tested in any one test function specific and clear.
 
 E.g.:
 
 ```python
-@slow
+@pytest.mark.slow
 def test_million_element_arithmetic():
     df = mkdf(100000, 100000)
     tm.assert_frame_equal(df.mod(df) * df * 0, df * 0)
@@ -30,9 +29,7 @@ def test_million_element_arithmetic():
 
 #### Additional imports
 
-When creating a subclass of `unittest.TestCase` there are useful instance methods such as `self.assertEqual(a, b)` that allow you to test the equality of two objects. These are not available *as functions* in the Python standard library. However, these methods are available as functions in the `nose.tools` module. To use `self.assertEqual(a, b)` in a function you would put `from nose.tools import assert_equal` somewhere in the file and then call it wherever you need it.
-
-Important: make sure to document failure conditions (and use the `assertRaisesRegexp` where necessary to make it clearer *which* exception you want to get). Testing for `Exception` is strongly discouraged.
+Important: make sure to document failure conditions (and use the `pytest.raises` where necessary to make it clearer *which* exception you want to get). Testing for `Exception` is strongly discouraged.
 
 ### Testing using a File
 
@@ -47,12 +44,12 @@ with tm.ensure_clean('my_file_path') as path:
 
 Generally, it's not acceptable to just check that something raises `Exception`, because that tends to mask a lot of errors. For example, if a function's signature changes between releases, you could be catching the wrong kind of error altogether. Going forward, the goal is to have no test cases that pass if `Exception` or a subclass is raised (we're not quite there yet).
 
-Another element that is helpful is to use `assertRaisesRegexp` from `pandas.util.testing`. It lets you be very explicit with what you expect (and prevents hiding errors like changing signatures, etc.)
+Another element that is helpful is to use `pytest.raises(..., match=regexp)`. It lets you be very explicit with what you expect (and prevents hiding errors like changing signatures, etc.)
 
 ```python
-with tm.assertRaises(ValueError):
+with pytest.raises(ValueError, match="an error"):
    raise ValueError("an error")
-with tm.assertRaisesRegexp(TypeError, 'invalid literal'):
+with pytest.raises(TypeError, match="invalid literal"):
    int('abc')
 ```
 
