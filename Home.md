@@ -35,3 +35,4 @@ Be aware that section is being moved. The complete documentation for developers 
 - [Building and uploading the official documentation](https://github.com/pydata/pandas/wiki/Building-and-uploading-the-official-documentation)
 - [Regenerating CONTRIBUTING.md](/pydata/pandas/wiki/Regenerating-CONTRIBUTING.md)
 - [Benchmark Machine](/pydata/pandas/wiki/Benchmark-Machine)
+- [Adding new maintainers](/pydata/pandas/wiki/Adding-new-maintainers)
