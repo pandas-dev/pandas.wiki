@@ -21,7 +21,6 @@ Be aware that section is being moved. The complete documentation for developers 
 - [Documenting new features and bug fixes](/pydata/pandas/wiki/Documenting-new-features-and-bug-fixes)
 - [Using Git](/pydata/pandas/wiki/Using-Git)
 - [Choosing Exceptions to Raise](/pydata/pandas/wiki/Choosing-Exceptions-to-Raise)
-- [Tips &amp; Tricks for pandas dev](/pydata/pandas/wiki/Tips-&-Tricks-for-pandas-dev)
 - [A quick overview of `pandas.util`](/pydata/pandas/wiki/A-quick-overview-of-pandas.util)
 - [Git Workflows](/pydata/pandas/wiki/Git-Workflows)
 - [Windows](/pydata/pandas/wiki/Building-On-Windows)
