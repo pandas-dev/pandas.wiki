@@ -1,7 +1,3 @@
-### For Documentation Authors
-- [Contributing](https://github.com/pydata/pandas/blob/master/doc/README.rst)
-- [Sphinx Nuances](/pydata/pandas/wiki/Sphinx-Nuances)
-
 ### For Developers
 - [Contributing](http://pandas.pydata.org/pandas-docs/stable/contributing.html)
 - [Code Style and Conventions](/pydata/pandas/wiki/Code-Style-and-Conventions)
